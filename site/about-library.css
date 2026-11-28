@@ -67,7 +67,7 @@
 .library-page-error { position: absolute; top: 20px; left: 20px; right: 20px; font-size: .875rem; }
 .library-page-link { position: absolute; }
 .library-page-link:is(:hover, :focus-visible) { background: #3476c41a; outline: 1px solid #245fa6; }
-.library-tools { flex: none; display: flex; align-items: center; justify-content: flex-end; gap: 1px; padding: 4px 12px; background: #211e1c; color: #eee9df; }
+.library-tools { flex: none; display: flex; align-items: center; justify-content: center; gap: 1px; padding: 4px 12px; background: #211e1c; color: #eee9df; }
 .library-control { display: grid; place-items: center; flex: none; width: 44px; height: 44px; padding: 0; border: 0; background: transparent; color: inherit; text-decoration: none; font: 1.125rem/1 var(--body); }
 .library-control > span { display: grid; place-items: center; width: 28px; height: 28px; }
 .library-control:hover:not(:disabled) > span { text-decoration: underline; text-underline-offset: .2em; }
