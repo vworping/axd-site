@@ -130,9 +130,9 @@ test('following a www redirect returns the canonical page and current experience
     const content = await response.text();
     assert.ok(content.includes(`rel="canonical" href="https://mindofaxd.com${path}"`));
     assert.ok(content.includes(`property="og:url" content="https://mindofaxd.com${path}"`));
-    assert.match(content, /2026 — NOW<\/dt><dd><h3>Operations Lead, Product Strategy &amp; Marketing \(part-time\)<\/h3><p>ATLA Innovations/);
-    assert.match(content, /2023 — 2025<\/dt><dd><h3>Research Data Operations Lead<\/h3><p>Boston University/);
-    assert.match(content, /2021 — NOW<\/dt><dd><h3>Freelance Photographer &amp; Visual Designer/);
+    assert.match(content, /2026 — NOW<\/dt><dd><h3>Co-Founder; Chief Operating and Creative Officer \(Part-Time\)<\/h3><p>ATLA Innovations/);
+    assert.match(content, /2023 — 2025<\/dt><dd><h3>Research Data Operations Analyst<\/h3><p>Boston University/);
+    assert.match(content, /2021 — NOW<\/dt><dd><h3>Freelance Photographer, Visual Designer &amp; Creative Technologist/);
     assert.ok(!content.includes('Research Data Manager'));
   }
 });

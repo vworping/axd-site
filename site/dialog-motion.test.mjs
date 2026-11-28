@@ -42,7 +42,7 @@ function page({ reduced = false, paused = false, animation = true } = {}) {
   const media = new Node();
   media.matches = reduced;
   const window = new Node();
-  const context = { document, window, matchMedia: () => media, ResizeObserver: class { observe() {} } };
+  const context = { document, window, location: new URL('http://localhost/about'), URLSearchParams, matchMedia: () => media, ResizeObserver: class { observe() {} } };
   runInNewContext(motionSource, context);
   runInNewContext(pageSource, context);
   if (paused) {

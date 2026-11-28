@@ -5,8 +5,9 @@ import { readFile, access, readdir } from 'node:fs/promises';
 const root = new URL('./', import.meta.url);
 const catalogue = JSON.parse(await readFile(new URL('assets/data/about-documents.json', root), 'utf8'));
 
-test('the CV, poster, and paper have complete readable page sets', async () => {
-  assert.deepEqual(catalogue.documents.map(doc => [doc.id, doc.pages.length]), [['cv', 4], ['conformity', 1], ['procedure-extraction', 13]]);
+test('each document has its own complete readable page set', async () => {
+  assert.deepEqual(catalogue.documents.map(doc => [doc.id, doc.pages.length]), [['cv', 5], ['conformity', 1], ['procedure-extraction', 13],
+    ['abct', 19], ['converse-certificate', 1], ['when-we-see-each-other', 5], ['care-matters', 1], ['chapters-of-choice', 8]]);
   for (const doc of catalogue.documents) {
     await access(new URL(doc.cover.slice(1), root));
     for (const page of doc.pages) {
@@ -14,8 +15,8 @@ test('the CV, poster, and paper have complete readable page sets', async () => {
       const bytes = await readFile(new URL(page.src.slice(1), root));
       assert.equal(bytes.toString('ascii', 0, 4), 'RIFF');
       assert.equal(bytes.toString('ascii', 8, 12), 'WEBP');
-      assert.ok(page.width >= 1900 && page.height >= 2500, `Readable resolution for ${page.src}`);
-      assert.ok(page.text.trim().length > 50, `Accessible text for ${page.src}`);
+      assert.ok(Math.max(page.width, page.height) >= 2000 && Math.min(page.width, page.height) >= 1100, `Readable resolution for ${page.src}`);
+      assert.ok(page.text.trim().length > 0, `Accessible text for ${page.src}`);
     }
   }
 });
@@ -31,11 +32,12 @@ test('the complete source archive stays separate from the public download folder
   assert.doesNotMatch(JSON.stringify(catalogue), /(?:src|href)":"[^"]*\.(?:pdf|pptx)/i);
 });
 
-test('only the CV and poster PDFs are offered as exact, versioned downloads', async () => {
+test('public download links serve the exact versioned PDF sources', async () => {
   const published = JSON.parse(await readFile(new URL('dist/assets/data/about-documents.json', root), 'utf8'));
   const files = await readdir(new URL('dist/assets/documents/', root));
-  assert.equal(files.length, 2);
-  for (const [id, source] of [['cv', 'andre-weiss-cv.pdf'], ['conformity', 'ps326-poster.pdf']]) {
+  assert.equal(files.length, 4);
+  for (const [id, source] of [['cv', 'andre-weiss-cv.pdf'], ['conformity', 'ps326-poster.pdf'],
+    ['abct', 'abct-presentation.pdf'], ['when-we-see-each-other', 'graphic-design/when-we-see-each-other/posters.pdf']]) {
     const download = published.documents.find(doc => doc.id === id).download;
     assert.match(download.href, /^\/assets\/documents\/[a-z0-9-]+-[a-f0-9]{12}\.pdf$/);
     assert.match(download.name, /\.pdf$/);

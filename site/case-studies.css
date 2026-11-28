@@ -74,6 +74,9 @@
 
 /* PET's live device leads; hardware, cards, and code share the story. */
 .pet-intro { display: grid; grid-template-columns: minmax(0, 480px) minmax(0, 350px); gap: clamp(32px, 5vw, 64px); align-items: center; padding-block: 30px 40px; }
+@media (min-width: 1000px) {
+  .pet-intro { justify-content: space-between; }
+}
 .pet-intro #pet-title { font-size: clamp(4rem, 6.5vw, 6rem); margin: 12px 0 24px; }
 .pet-intro-copy .lead { font-size: clamp(1.5rem, 2.6vw, 2.3rem); line-height: 1.16; letter-spacing: -.045em; }
 .pet-intro-copy > p:not(.lead):not(.eyebrow) { max-width: 40ch; margin-top: 12px; font-size: .9375rem; line-height: 1.65; }

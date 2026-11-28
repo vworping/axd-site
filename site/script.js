@@ -149,6 +149,7 @@
     imageIndex = 0;
     returnFocus = trigger;
     dialog.dataset.project = project.slug;
+    $('converse-certificate-link').hidden = project.slug !== 'converse-all-star';
     dialog.style.setProperty('--project-accent', project.accent || project.palette?.[0]?.hex || '#bec9d7');
     dialog.style.setProperty('--project-wash', project.wash || project.palette?.[1]?.hex || '#344151');
     $('dialog-index').textContent = `${pad(projects.indexOf(project) + 1)} / ${pad(projects.length)}`;
@@ -208,12 +209,31 @@
       link.addEventListener('click', (event) => {
         if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
         event.preventDefault();
+        const url = new URL(location.href);
+        url.searchParams.set('project', project.slug);
+        history.pushState(history.state, '', url);
         openProject(project, link);
       });
     });
   }
+  const linkedProject = () => new URLSearchParams(location.search).get('project');
+  const followProject = () => {
+    const project = location.pathname === '/collaborations' && projects.find(item => item.slug === linkedProject());
+    if (project && (!dialog.open || project !== activeProject)) {
+      openProject(project, projectLinks.find(link => link.dataset.project === project.slug));
+    } else if (!project && dialog.open) window.AXDDialogs.close(dialog);
+  };
+  window.addEventListener('popstate', followProject);
+  followProject();
   $('dialog-dismiss').addEventListener('click', () => window.AXDDialogs.close(dialog));
-  dialog.addEventListener('close', () => returnFocus?.focus({ preventScroll: true }));
+  dialog.addEventListener('close', () => {
+    if (linkedProject() === activeProject?.slug) {
+      const url = new URL(location.href);
+      url.searchParams.delete('project');
+      history.replaceState(history.state, '', url);
+    }
+    returnFocus?.focus({ preventScroll: true });
+  });
   $('gallery-prev').addEventListener('click', () => updateGallery(-1));
   $('gallery-next').addEventListener('click', () => updateGallery(1));
   $('expanded-prev').addEventListener('click', () => updateGallery(-1));

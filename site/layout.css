@@ -891,7 +891,7 @@ html[data-input="pointer"] :focus { outline: none !important; }
 .connect-socials svg { width: 23px; height: 23px; }
 .connect-footer {
  position: relative;
- top: -12px;
+ top: 0;
  display: flex;
  flex: none;
  flex-wrap: wrap;
@@ -904,6 +904,9 @@ html[data-input="pointer"] :focus { outline: none !important; }
  text-align: right;
  color: #424b58;
  font-size: .6875rem;
+}
+@media (min-width: 701px) and (min-height: 601px) and (pointer: fine) {
+ .horizontal-layout .connect-section { padding-bottom: 8px; }
 }
 .connect-footer > span { white-space: nowrap; }
 .connect-footer .motion-controls { flex: 0 0 auto; justify-content: flex-end; gap: 18px; }
