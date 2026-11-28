@@ -37,7 +37,7 @@ Direct links on `https://mindofaxd.com` (or the local preview origin):
 
 Opening a tab or research card updates the address bar to its direct link.
 Each document scrolls continuously inside a reader matching the kitchen window.
-Research previews fill the shelf in their original proportions. Inset bottom-right
+Research previews fill the shelf in their original proportions. Centered bottom
 controls provide zoom, fit-to-window, the current page number, and CV/poster PDF
 downloads. Pinch or Control-scroll to zoom, double-click to zoom/reset, or focus
 the pages and use `+`, `-`, and `0`. Extracted text stays available to screen readers
