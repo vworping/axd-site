@@ -22,6 +22,7 @@
   let index = 0;
   let scrollFrame;
   let navigationReady = false;
+  let settlingArrival = true;
   let railWidth = 0;
   const buttonAnimations = new Map();
 
@@ -87,7 +88,10 @@
     });
     const panel = panels[index];
     if (Math.abs(track.scrollLeft - index * track.getBoundingClientRect().width) < 2) {
-      if (location.pathname !== routeOf(panel) || location.hash) history.replaceState(null, '', routeOf(panel) + location.search);
+      // Layout and scroll snapping can briefly report Home during a deep-linked arrival.
+      if ((!settlingArrival || index === initialPosition) && (location.pathname !== routeOf(panel) || location.hash)) {
+        history.replaceState(null, '', routeOf(panel) + location.search);
+      }
       document.title = panel.dataset.title;
       document.querySelector('link[rel="canonical"]').href = location.origin + routeOf(panel);
       if (lastChapter !== panel) {
@@ -99,7 +103,10 @@
 
   function goTo(target, instant = false, addHistory = false) {
     const position = Math.max(0, Math.min(panels.length - 1, target));
-    if (addHistory) history.pushState(null, '', routeOf(panels[position]));
+    if (addHistory) {
+      settlingArrival = false;
+      history.pushState(null, '', routeOf(panels[position]));
+    }
     track.scrollTo({ left: position * track.getBoundingClientRect().width, behavior: instant || reduced.matches ? 'instant' : 'smooth' });
     if (instant) sync();
   }
@@ -118,11 +125,14 @@
   navigationReady = true;
   // Settle the requested chapter after initial fragment scrolling and scroll snap.
   // This also lets standalone project pages return directly to the Work chapter.
-  window.addEventListener('load', () => requestAnimationFrame(() => goTo(initialPosition, true)), { once: true });
+  window.addEventListener('load', () => requestAnimationFrame(() => {
+    if (settlingArrival) goTo(initialPosition, true);
+    settlingArrival = false;
+  }), { once: true });
   document.addEventListener('click', (event) => {
     const link = event.target.closest('a[href]');
     if (!link || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
-    if (link.origin !== location.origin || link.target || link.hasAttribute('download')) return;
+    if (link.search || event.defaultPrevented || link.origin !== location.origin || link.target || link.hasAttribute('download')) return;
     const position = panels.findIndex(panel => link.hash ? link.hash === `#${panel.dataset.section}` : link.pathname === routeOf(panel));
     if (position < 0) {
       const panel = link.closest('.project-chapter');

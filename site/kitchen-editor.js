@@ -7,6 +7,10 @@
   const status = document.getElementById('kitchen-form-status');
   const connection = document.getElementById('kitchen-editor-status');
   const existingSelect = document.getElementById('kitchen-existing');
+  const orderForm = document.getElementById('kitchen-order');
+  const position = document.getElementById('kitchen-position');
+  const moveButton = orderForm.querySelector('button');
+  const orderStatus = document.getElementById('kitchen-order-status');
   const submit = form.querySelector('[type="submit"]');
   const channel = 'BroadcastChannel' in window ? new BroadcastChannel('axd-kitchen') : null;
   const allowed = ['image/jpeg', 'image/png', 'image/webp', 'video/mp4', 'video/webm'];
@@ -23,8 +27,46 @@
   longFields.forEach(input => input.addEventListener('input', validateText));
 
   function populate() {
-    existingSelect.replaceChildren(new Option('New dish', ''), ...entries.map(entry => new Option(entry.title, entry.id)));
+    existingSelect.replaceChildren(new Option('New dish', ''), ...entries.map((entry, i) => new Option(`${i + 1}. ${entry.title}`, entry.id)));
   }
+  function showPosition() {
+    orderForm.hidden = !editing || entries.length < 2;
+    if (orderForm.hidden) return;
+    const others = entries.filter(entry => entry.id !== editing.id);
+    const options = others.map((entry, i) => new Option(`${i + 1} · Before ${entry.title}`, entry.id));
+    position.replaceChildren(...options, new Option(`${entries.length} · Last`, ''));
+    position.selectedIndex = entries.findIndex(entry => entry.id === editing.id);
+    moveButton.disabled = true;
+  }
+  position.addEventListener('change', () => {
+    moveButton.disabled = entries[position.selectedIndex]?.id === editing.id;
+    orderStatus.textContent = '';
+  });
+  orderForm.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (!editing || fields.disabled || moveButton.disabled) return;
+    const data = new FormData();
+    data.set('action', 'move');
+    data.set('entryId', editing.id);
+    data.set('before', position.value);
+    fields.disabled = existingSelect.disabled = position.disabled = moveButton.disabled = true;
+    try {
+      const response = await fetch('/__local/kitchen', { method: 'POST', headers: { 'X-Kitchen-Token': token }, body: data });
+      const result = await response.json();
+      if (!response.ok) throw new Error(result.error || 'Could not save the new position.');
+      entries = result.entries;
+      populate();
+      existingSelect.value = editing.id;
+      showPosition();
+      orderStatus.textContent = `Moved “${editing.title}” to position ${position.selectedIndex + 1}.`;
+      channel?.postMessage({ updated: editing.id });
+    } catch (error) {
+      orderStatus.textContent = error.message;
+      moveButton.disabled = false;
+    } finally {
+      fields.disabled = existingSelect.disabled = position.disabled = false;
+    }
+  });
   async function connect() {
     try {
       const response = await fetch('/__local/kitchen', { cache: 'no-store' });
@@ -77,6 +119,8 @@
     status.textContent = '';
     submissionId = null;
     editing = entries.find(entry => entry.id === existingSelect.value);
+    orderStatus.textContent = '';
+    showPosition();
     mediaInput.required = !editing;
     mediaInput.setCustomValidity('');
     for (const name of ['title', 'kind', 'description', 'alt', 'ingredients', 'method']) {
@@ -155,6 +199,7 @@
     if (editing) data.set('entryId', editing.id);
     fields.disabled = true;
     existingSelect.disabled = true;
+    orderForm.inert = true;
     form.setAttribute('aria-busy', 'true');
     try {
       const info = [];
@@ -185,6 +230,7 @@
     } finally {
       fields.disabled = false;
       existingSelect.disabled = false;
+      orderForm.inert = false;
       form.removeAttribute('aria-busy');
     }
   });

@@ -20,8 +20,8 @@
     },
     {
       "id": "00617ae8-0719-49ba-9bca-a9297c055e6b",
-      "submissionId": "1b6d4014-3236-4891-bdbe-5acc317b9d9c",
-      "title": "une tarte à la pâte sucrée",
+      "submissionId": "acb4e93e-526e-4d02-8e18-cdf953d339c3",
+      "title": "des tartes à la pâte sucrée",
       "description": "pastry tarts (pâte sucrée)\n1. cream 180g unsalted butter, 110g powdered sugar and ½ tsp salt on low until smooth\n2. whisk 65g (4) egg yolks, 26g (2 tbsp) water and optional vanilla; gradually mix into butter\n3. slowly add 350g flour on low until dough forms clumps\n4. wrap dough and refrigerate for 1 hour\n5. roll chilled dough between parchment to ⅛-inch thickness\n6. cut separate bottoms and side strips, slightly taller than the tart rings\n7. line rings, prick bottoms with a fork and freeze for 30 minutes\n8. trim edges and bake frozen at 350°F convection with rings on for 25–30 minutes until lightly golden\n9. brush with egg wash and bake another 5 minutes until golden brown\n10. cool completely before filling; store unfilled shells airtight at room temperature overnight if needed\n\nchocolate ganache filling\n1. finely chop 300g 70% dark chocolate into a bowl\n2. heat 300g heavy cream, 2 tsp espresso powder, 1 tsp water and 1½ tsp vanilla bean paste until simmering\n3. pour hot cream over chocolate and stir until smooth\n4. mix in 45g softened unsalted butter until glossy\n5. pour warm ganache into cooled tart shells\n6. refrigerate for 30–40 minutes until set; bring to room temperature before adding meringue\nswiss meringue\n1. whisk 155g (about 6) egg whites with 300g sugar until foamy\n2. place over a double boiler and whisk continuously until 160°F and sugar is fully dissolved\n3. transfer to stand mixer and whip on high until thick, glossy and stiff peaks form\n4. continue whipping until meringue cools to 68–77°F\n5. pipe onto filled tarts and optionally toast with a kitchen torch\n\nvanilla pastry cream\n1. heat 530g whole milk with 52g sugar until steaming\n2. whisk 80g (5–6) egg yolks with remaining 53g sugar, 35g cornstarch and 2g salt\n3. gradually whisk ⅓ of hot milk into yolks, then return mixture to saucepan\n4. cook over medium heat, whisking constantly until thick and bubbling; continue for 2 minutes\n5. remove from heat and whisk in 15g vanilla bean paste and 45g cold unsalted butter\n6. strain into shallow container, press plastic wrap directly onto surface and refrigerate at least 3 hours\n7. whisk chilled cream until smooth before filling cooled tart shells\nwhite chocolate moisture seal\n1. melt 60g real white chocolate in 15-second microwave bursts, stirring until smooth (105–110°F maximum preferred)\n2. mix in 1 tsp neutral oil to thin\n3. brush a thin layer inside fully cooled tart shells\n4. allow chocolate to set completely before adding wet fillings",
       "kind": "baking",
       "createdAt": "2026-11-20T20:00:55.046Z",
@@ -41,31 +41,7 @@
           "alt": "tart tart tart choccy or fwuit"
         }
       ],
-      "updatedAt": "2026-11-21T16:51:34.185Z"
-    },
-    {
-      "id": "8dfdb298-42bb-4bd4-ba86-4da67ad66320",
-      "submissionId": "8dfdb298-42bb-4bd4-ba86-4da67ad66320",
-      "title": "chicken katsu curry",
-      "description": "1. thinly slice 2 onions and caramelize in 1 tbsp oil for 20–25 minutes\n2. add 2 chopped carrots and cook for 4–5 minutes\n3. add 3–4 minced garlic cloves and 1 tsp ginger; cook for 1 minute\n4. add 2 cups beef stock and simmer for 15–20 minutes\n5. dissolve 1 full pack of S&B Golden Curry (medium hot), blend until smooth and strain\n6. halve 12 baby yellow potatoes and boil for 8–12 minutes\n7. add potatoes, ¼–½ cup heavy cream and ½–1½ cups water to the curry until desired consistency\n8. butterfly and flatten 2 chicken breasts\n9. season with 1 tsp garlic powder, ½ tsp onion powder, ¾ tsp salt and ½ tsp black pepper\n10. coat in ½ cup cornstarch, 2 beaten eggs and 2 cups panko breadcrumbs\n11. fry at 350°F until golden and cooked through (165°F internally)\n12. slice chicken and serve over steamed rice with curry and 2–3 chopped green onions",
-      "kind": "cooking",
-      "createdAt": "2026-11-20T19:45:48.509Z",
-      "media": [
-        {
-          "type": "image",
-          "src": "/assets/media/kitchen/8dfdb298-42bb-4bd4-ba86-4da67ad66320-1.webp",
-          "width": 1185,
-          "height": 1185,
-          "alt": "chimken + rice + egg + curry"
-        },
-        {
-          "type": "image",
-          "src": "/assets/media/kitchen/8dfdb298-42bb-4bd4-ba86-4da67ad66320-2.webp",
-          "width": 920,
-          "height": 946,
-          "alt": "chimken + rice + egg + curry"
-        }
-      ]
+      "updatedAt": "2026-11-28T16:22:02.531Z"
     },
     {
       "id": "72fe5927-bf54-46ad-8667-d37de17bccd5",
@@ -93,10 +69,247 @@
       "updatedAt": "2026-11-20T19:44:36.518Z"
     },
     {
+      "id": "7b9b1ff3-7f19-4f76-8533-82eaced68afd",
+      "submissionId": "50298178-c703-4f34-b2e2-22b2a0285278",
+      "title": "basil & spinach pesto for any pasta",
+      "description": "1. wash and thoroughly dry 60 g fresh basil and 60 g spinach\n2. pulse basil, spinach and 3 garlic cloves in a food processor\n3. add 60 g freshly grated parmesan\n4. add 1–2 tbsp fresh lemon juice\n5. gradually incorporate 100 mL extra virgin olive oil while blending\n6. season with salt and black pepper\n7. prepare pasta (using pappardelle in the image) or gnocchi and reserve ½ cup pasta water\n8. toss cooked pasta with pesto off heat\n9. gradually incorporate reserved pasta water until creamy\n10. finish with freshly grated parmesan and protein of choice (beef sausage in the image)",
+      "kind": "cooking",
+      "createdAt": "2026-11-28T16:51:02.487Z",
+      "media": [
+        {
+          "type": "image",
+          "src": "/assets/media/kitchen/7b9b1ff3-7f19-4f76-8533-82eaced68afd-1.webp",
+          "width": 1249,
+          "height": 1249,
+          "alt": "yummy greens"
+        }
+      ],
+      "updatedAt": "2026-11-28T16:53:33.893Z"
+    },
+    {
+      "id": "fadf0033-58ff-4529-86d7-4c45e3de9941",
+      "submissionId": "fadf0033-58ff-4529-86d7-4c45e3de9941",
+      "title": "cheeseburgers",
+      "description": "1. thinly slice onions and sauté in butter or oil over medium heat until browned\n2. slice fresh tomatoes and wash and dry lettuce\n3. toast or air fry burger buns until lightly crisp\n4. spread kewpie mayonnaise on one half of each bun and ketchup on the other\n5. season beef patties with salt and black pepper\n6. cook patties in a cast-iron pan over medium-high heat until the internal temperature reaches 160°F\n7. place a slice of cheese of choice over each patty toward the end of cooking\n8. briefly cover pan to melt cheese\n9. layer bottom bun, sautéed onions, sliced tomatoes, cheeseburger patty and lettuce\n10. finish with the top bun and serve immediately",
+      "kind": "cooking",
+      "createdAt": "2026-11-28T16:58:51.636Z",
+      "media": [
+        {
+          "type": "image",
+          "src": "/assets/media/kitchen/fadf0033-58ff-4529-86d7-4c45e3de9941-1.webp",
+          "width": 1013,
+          "height": 1800,
+          "alt": "chezbugah"
+        }
+      ]
+    },
+    {
+      "id": "e72e4ff0-103f-4efc-a710-26b7f4425296",
+      "submissionId": "e72e4ff0-103f-4efc-a710-26b7f4425296",
+      "title": "thanksgiving dinner",
+      "description": "Garlic-herb roasted turkey\n1. completely thaw a 16 lb butterball turkey\n2. soften 226 g butter\n3. mix butter with 8 minced garlic cloves, 1½ tbsp rosemary, 1½ tbsp thyme, 1 tbsp sage and 1 tsp black pepper\n4. remove giblets and pat turkey dry\n5. loosen skin around the breast and thighs\n6. distribute herb butter underneath the skin and over the exterior\n7. place turkey in a roasting pan with 2 cups chicken stock\n8. roast at 325°F for approximately 3¾–4¼ hours, tenting with foil if browning too quickly\n9. cook until the breast and innermost portions of the thigh and wing reach at least 165°F\n10. rest under loosely tented foil for 30–45 minutes before carving\n\ngarlic-onion chicken gravy\n1. melt 6 tbsp butter in a saucepan\n2. finely chop and sauté ½ onion\n3. add 3 minced garlic cloves and cook until fragrant\n4. whisk in 4 tbsp flour\n5. cook roux for 2–3 minutes\n6. gradually whisk in 2 cups regular chicken stock and 2 cups unsalted chicken stock\n7. season with black pepper\n8. simmer for 10–15 minutes until thickened\n9. immersion blend until smooth\n10. adjust salt, pepper and thickness\n\nroasted garlic mashed potatoes\n1. slice the top off 1 whole head of garlic\n2. drizzle with extra virgin olive oil, wrap in foil and roast at 400°F for 35–45 minutes\n3. peel and chop 3 large yukon gold potatoes\n4. boil in salted water for 15–20 minutes until fork-tender\n5. drain and allow excess moisture to evaporate\n6. mash potatoes with 3 tbsp butter\n7. squeeze in the entire head of roasted garlic\n8. gradually incorporate ¼–½ cup warmed heavy cream\n9. season with salt and black pepper\n\nfall salad\n1. wash and dry 5 oz arugula and 5 oz spinach\n2. thinly slice 2 apples and ½ red onion\n3. peel and shred 2 carrots\n4. combine apples, onion, carrots, arugula and spinach\n5. toss with balsamic vinaigrette immediately before serving\n\nhoney balsamic vinaigrette\n1. mix 3 tbsp balsamic vinegar, 1 tbsp honey and 1 tsp dijon mustard\n2. mix in 1 small finely minced garlic clove\n3. gradually whisk in 6 tbsp extra virgin olive oil\n4. season with ¼ tsp salt and ¼ tsp black pepper\n5. shake or whisk until emulsified\n6. adjust honey or balsamic vinegar to taste",
+      "kind": "cooking",
+      "createdAt": "2026-11-28T16:53:21.098Z",
+      "media": [
+        {
+          "type": "image",
+          "src": "/assets/media/kitchen/e72e4ff0-103f-4efc-a710-26b7f4425296-1.webp",
+          "width": 1350,
+          "height": 1800,
+          "alt": "yummy but hell on earth"
+        }
+      ]
+    },
+    {
+      "id": "cda0ee76-73f6-45fa-9425-0181f7dcc655",
+      "submissionId": "cda0ee76-73f6-45fa-9425-0181f7dcc655",
+      "title": "classic caramel flan",
+      "description": "1. heat 1½ cups white sugar with 3 tbsp water and ½ tsp lime juice until deep amber\n2. immediately pour caramel into a large flan pan and coat the bottom\n3. gently whisk 8 eggs without incorporating excessive air\n4. mix in two 14 oz cans condensed milk and two 12 oz cans evaporated milk\n5. mix in 2 tsp vanilla extract and a pinch of salt\n6. strain custard mixture twice\n7. pour custard over hardened caramel\n8. cover pan with aluminum foil\n9. place inside a larger baking dish and fill halfway up the flan pan with hot water\n10. bake at 325°F for 1 hour and 20 minutes, or until the center is just set and slightly jiggly\n11. remove from water bath and let cool\n12. refrigerate overnight\n13. loosen the edges and invert onto a serving plate",
+      "kind": "baking",
+      "createdAt": "2026-11-28T16:51:32.679Z",
+      "media": [
+        {
+          "type": "image",
+          "src": "/assets/media/kitchen/cda0ee76-73f6-45fa-9425-0181f7dcc655-1.webp",
+          "width": 1800,
+          "height": 1752,
+          "alt": "jiggle"
+        }
+      ]
+    },
+    {
+      "id": "5b520e98-f4fc-4808-bf4b-ef993244015c",
+      "submissionId": "5c7d9719-d22b-4c66-8a49-a9f9c9296ff5",
+      "title": "tiramisu & gluten-free strawberry tres leches",
+      "description": "a doozy to make for my birthday...\n\ntiramisu in an 8 × 8-inch pan\n1. prepare 360 mL strong espresso cold brew and let cool\n2. optionally mix in 1 tbsp white sugar and 2 tbsp alcohol\n3. whisk 4 egg yolks and 100 g white sugar over a gentle double boiler until mixture reaches 160°F\n4. remove from heat, continue whisking briefly and let cool\n5. mix in 226 g mascarpone, 1 tsp vanilla extract and a pinch of salt\n6. whip 240 mL cold heavy cream until firm peaks form\n7. gently fold whipped cream into mascarpone mixture\n8. dip 12–15 ladyfingers into espresso for approximately 1 second per side and arrange in a single layer\n9. spread half the mascarpone cream over the ladyfingers\n10. repeat with another 12–15 ladyfingers and remaining cream\n11. cover and refrigerate for 12–24 hours\n12. dust evenly with 2–3 tbsp unsweetened cocoa powder immediately before serving\n\ngluten-free strawberry tres leches in a 9 × 13-inch pan\na. sponge-cake\n1. separate 5 eggs into yolks and whites\n2. whisk egg yolks with 100 g white sugar until pale and fluffy\n3. mix in ⅓ cup milk and 1½ tsp vanilla extract\n4. fold in 115–120 g gluten-free 1:1 flour, 1½ tsp baking powder and ¼ tsp salt\n5. separately whip egg whites with 50 g white sugar until stiff peaks form\n6. gently fold egg whites into batter in three batches\n7. transfer into a greased 9 × 13-inch pan\n8. bake at 350°F for 23–28 minutes\n9. cool completely and poke holes throughout the cake\nb. tres leches soak\n1. mix one 12 oz can evaporated milk, one 14 oz can condensed milk and ¾ cup milk\n2. mix in 1 tsp vanilla extract and a pinch of salt\n3. gradually pour milk mixture over the cake in several passes\n4. cover and refrigerate for 4–6 hours or overnight\nc. strawberry reduction\n1. chop 227 g fresh strawberries\n2. combine with 2 tbsp white sugar, 1 tsp lemon juice and a pinch of salt\n3. simmer for 10–15 minutes until thick and jam-like\n4. mash or blend until smooth\n5. refrigerate until completely cold\nd. strawberry mascarpone frosting\n1. mix 113 g mascarpone, ⅓ cup powdered sugar and 1 tsp vanilla extract\n2. gradually incorporate 480 mL cold heavy cream\n3. mix in 3–4 tbsp cooled strawberry reduction\n4. whip until medium-firm peaks form\n5. spread evenly over the chilled cake\n6. decorate with freshly sliced strawberries\n7. refrigerate until serving",
+      "kind": "baking",
+      "createdAt": "2026-11-28T17:00:52.336Z",
+      "media": [
+        {
+          "type": "image",
+          "src": "/assets/media/kitchen/5b520e98-f4fc-4808-bf4b-ef993244015c-1.webp",
+          "width": 1013,
+          "height": 1800,
+          "alt": "soonbee in love"
+        }
+      ],
+      "updatedAt": "2026-11-28T17:15:53.435Z"
+    },
+    {
+      "id": "b1adb69e-50b0-4dc5-b589-a9cf8f1838f4",
+      "submissionId": "b1adb69e-50b0-4dc5-b589-a9cf8f1838f4",
+      "title": "churros with chocolate ganache filling",
+      "description": "churros\n1. bring 2 cups water and 113 g butter to a gentle boil\n2. add 250 g flour and stir vigorously over low heat until dough pulls away from the sides\n3. remove from heat and let cool slightly\n4. incorporate 2 eggs, one at a time\n5. transfer dough into a piping bag fitted with a star-shaped tip\n6. heat neutral oil in a Dutch oven to 350–360°F\n7. pipe short churros directly into the oil, cutting with kitchen scissors\n8. fry in small batches until golden brown and cooked through\n9. drain on a wire rack\n10. mix 100 g white sugar and 2 tsp cinnamon\n11. roll warm churros in cinnamon sugar\n12. allow to cool slightly before piping chocolate ganache into the centers\n\nchocolate ganache\n1. finely chop 227 g semisweet chocolate (chocolate chips can substitute)\n2. heat ⅔ cup heavy cream until steaming\n3. pour over chocolate and let sit for 2–3 minutes\n4. stir until completely smooth\n5. mix in approximately 2 tbsp sweetened condensed milk\n6. refrigerate in a sealed container\n7. gently warm to a pipeable consistency before filling churros",
+      "kind": "baking",
+      "createdAt": "2026-11-28T16:46:19.843Z",
+      "media": [
+        {
+          "type": "image",
+          "src": "/assets/media/kitchen/b1adb69e-50b0-4dc5-b589-a9cf8f1838f4-1.webp",
+          "width": 1320,
+          "height": 1537,
+          "alt": "sugary churros"
+        }
+      ]
+    },
+    {
+      "id": "7ba42abb-e2b9-48f9-aff9-2583761dcd3a",
+      "submissionId": "7ba42abb-e2b9-48f9-aff9-2583761dcd3a",
+      "title": "gorilla banana bread",
+      "description": "1. cream together 113 g unsalted butter and 100 g white sugar\n2. mix in 2 eggs and scrape down the bowl\n3. mash and incorporate 3 very ripe medium bananas\n4. fold in 240 g flour and 1 tsp baking soda\n5. fold in ½ cup chopped honey-roasted peanuts or other nuts and ⅓ cup semisweet chocolate chips\n6. transfer into a greased 8½ × 4½-inch or 9 × 5-inch loaf pan\n7. bake at 350°F for 1 hour\n8. cool before removing from the pan",
+      "kind": "baking",
+      "createdAt": "2026-11-28T16:45:38.909Z",
+      "media": [
+        {
+          "type": "video",
+          "src": "/assets/media/kitchen/7ba42abb-e2b9-48f9-aff9-2583761dcd3a-1.mp4",
+          "width": 718,
+          "height": 870,
+          "alt": "gorilla"
+        }
+      ]
+    },
+    {
+      "id": "1c5112f1-beaf-4cbc-944e-8bda19696f24",
+      "submissionId": "1c5112f1-beaf-4cbc-944e-8bda19696f24",
+      "title": "kimchi fried rice",
+      "description": "1. prepare 3 cups cooked rice and spread out to dry for 10–15 minutes\n2. chop 12 oz sausage, ½ white onion and 3 garlic cloves\n3. mix 2½ tbsp low-sodium soy sauce, 3 tbsp kimchi juice, 1 tbsp mirin, 1 tsp brown sugar and 1 tsp sesame oil\n4. brown sausage in a large pan and set aside\n5. sauté onion, garlic and ½ cup corn\n6. add 2–2½ cups chopped kimchi and sauté for 3–4 minutes\n7. add rice and prepared sauce, mixing thoroughly\n8. press rice against the pan and leave undisturbed for 3–4 minutes at a time, repeating until sufficiently crisp\n9. reincorporate sausage\n10. fold in ½–1 cup cucumber kimchi near the end\n11. turn off heat and mix in 1 tsp sesame oil\n12. finish with sesame seeds and seaweed flakes",
+      "kind": "cooking",
+      "createdAt": "2026-11-28T16:42:09.242Z",
+      "media": [
+        {
+          "type": "video",
+          "src": "/assets/media/kitchen/1c5112f1-beaf-4cbc-944e-8bda19696f24-1.mp4",
+          "width": 720,
+          "height": 720,
+          "alt": "fry fry fry"
+        }
+      ]
+    },
+    {
+      "id": "4d414f73-44f7-4e9a-a21d-34b32cb398f0",
+      "submissionId": "4d414f73-44f7-4e9a-a21d-34b32cb398f0",
+      "title": "carrot cake",
+      "description": "cake\n1. whisk together 3 eggs, 150 g brown sugar and 100 g white sugar\n2. mix in 180 mL neutral oil and 2 tsp vanilla extract\n3. fold in 250 g flour, 1 tsp baking powder, 1 tsp baking soda, ½ tsp salt, 2 tsp cinnamon and ¼ tsp nutmeg\n4. fold in 300 g freshly grated carrots\n5. divide batter between two lined 8-inch cake pans\n6. bake at 350°F for 30–35 minutes\n7. cool completely before frosting\n\ncream cheese frosting\n1. beat 113 g softened butter with 150 g powdered sugar\n2. mix in 227 g cream cheese, 1 tsp vanilla extract and a pinch of salt\n3. refrigerate briefly if frosting is too soft\n4. frost between the layers and around the cake\n5. refrigerate before slicing",
+      "kind": "baking",
+      "createdAt": "2026-11-28T16:45:00.883Z",
+      "media": [
+        {
+          "type": "image",
+          "src": "/assets/media/kitchen/4d414f73-44f7-4e9a-a21d-34b32cb398f0-1.webp",
+          "width": 1320,
+          "height": 1079,
+          "alt": "feliz."
+        },
+        {
+          "type": "image",
+          "src": "/assets/media/kitchen/4d414f73-44f7-4e9a-a21d-34b32cb398f0-2.webp",
+          "width": 1320,
+          "height": 1320,
+          "alt": "feliz."
+        }
+      ]
+    },
+    {
+      "id": "ac0a430c-dfb4-462b-863b-dbe1b1d17c34",
+      "submissionId": "ac0a430c-dfb4-462b-863b-dbe1b1d17c34",
+      "title": "croissants",
+      "description": "1. mix 500 g flour, 50 g sugar, 10 g salt and 7 g instant yeast\n2. add 140 mL milk, 140 mL water and 40 g softened butter\n3. knead until smooth, cover and refrigerate for 1–2 hours\n4. flatten 250 g cold butter into a square between parchment paper\n5. roll out dough and completely enclose butter\n6. roll into a rectangle and perform a letter fold\n7. refrigerate for 30–60 minutes\n8. repeat rolling, folding and chilling twice more\n9. refrigerate laminated dough for another 30–60 minutes\n10. roll dough to approximately 4 mm thick and cut into triangles\n11. roll triangles from the base toward the tip\n12. proof for 2–3 hours at room temperature until visibly puffy and slightly jiggly\n13. brush with egg wash\n14. bake at 400°F for 10 minutes, then 375°F for 10–15 minutes\n15. cool on a wire rack\n\n*if short on time: wrap and refrigerate the initial dough after step 3 or the laminated dough after step 9 overnight & resume the following morning",
+      "kind": "baking",
+      "createdAt": "2026-11-28T16:44:09.494Z",
+      "media": [
+        {
+          "type": "image",
+          "src": "/assets/media/kitchen/ac0a430c-dfb4-462b-863b-dbe1b1d17c34-1.webp",
+          "width": 1320,
+          "height": 1738,
+          "alt": "cwoissantz (pre- and post-baked)"
+        }
+      ]
+    },
+    {
+      "id": "6242202f-973c-4311-8777-6972a7c017e3",
+      "submissionId": "6242202f-973c-4311-8777-6972a7c017e3",
+      "title": "white chocolate matcha tiramisu",
+      "description": "1. whisk 3 tsp matcha into 300 mL hot water\n2. mix in 2 tbsp white sugar and ½ tsp vanilla extract, then let cool\n3. heat 45 mL heavy cream and pour over 57 g white chocolate\n4. stir until smooth and let ganache cool\n5. mix 227 g mascarpone with cooled ganache, 3 tbsp powdered sugar, 1 tsp vanilla extract and a pinch of salt\n6. whip 405 mL cold heavy cream until medium-stiff peaks form\n7. gently fold whipped cream into mascarpone mixture\n8. briefly dip 12 ladyfingers into matcha soak and arrange in a single layer\n9. spread half the mascarpone cream over the ladyfingers\n10. repeat with another 12 ladyfingers and remaining cream\n11. cover and refrigerate overnight\n12. dust with 1–2 tsp matcha powder immediately before serving",
+      "kind": "baking",
+      "createdAt": "2026-11-28T16:43:14.829Z",
+      "media": [
+        {
+          "type": "image",
+          "src": "/assets/media/kitchen/6242202f-973c-4311-8777-6972a7c017e3-1.webp",
+          "width": 1013,
+          "height": 1800,
+          "alt": "matcherrrr"
+        }
+      ]
+    },
+    {
+      "id": "d4e1eee3-00d0-4948-ae23-b0db0e16555d",
+      "submissionId": "d4e1eee3-00d0-4948-ae23-b0db0e16555d",
+      "title": "red velvet cookies",
+      "description": "cream cheese filling\n1. mix 113 g cream cheese, 15 g powdered sugar, ½ tsp vanilla extract and a pinch of salt\n2. divide into small dollops and freeze for 45–60 minutes\n\ncookies\n1. brown 113 g butter and let cool slightly\n2. mix in 85 g white sugar and 55 g brown sugar\n3. mix in 1 egg, 1 tsp vanilla extract, ½ tsp vinegar and 1–2 tsp red food coloring\n4. fold in 185 g flour, 15 g cocoa powder, ½ tsp baking soda and ½ tsp salt\n5. fold in 75 g white chocolate\n6. refrigerate dough for 15–30 minutes\n7. divide dough into balls and flatten each\n8. place frozen cream cheese filling in the center and seal completely\n9. refrigerate assembled cookies for 30–60 minutes\n10. bake at 350°F for 15–18 minutes\n11. cool on the baking sheet for 5–10 minutes before transferring to a wire rack",
+      "kind": "baking",
+      "createdAt": "2026-11-28T16:42:38.998Z",
+      "media": [
+        {
+          "type": "image",
+          "src": "/assets/media/kitchen/d4e1eee3-00d0-4948-ae23-b0db0e16555d-1.webp",
+          "width": 1320,
+          "height": 1740,
+          "alt": "reeeeeed"
+        }
+      ]
+    },
+    {
+      "id": "8dfdb298-42bb-4bd4-ba86-4da67ad66320",
+      "submissionId": "8dfdb298-42bb-4bd4-ba86-4da67ad66320",
+      "title": "chicken katsu curry",
+      "description": "1. thinly slice 2 onions and caramelize in 1 tbsp oil for 20–25 minutes\n2. add 2 chopped carrots and cook for 4–5 minutes\n3. add 3–4 minced garlic cloves and 1 tsp ginger; cook for 1 minute\n4. add 2 cups beef stock and simmer for 15–20 minutes\n5. dissolve 1 full pack of S&B Golden Curry (medium hot), blend until smooth and strain\n6. halve 12 baby yellow potatoes and boil for 8–12 minutes\n7. add potatoes, ¼–½ cup heavy cream and ½–1½ cups water to the curry until desired consistency\n8. butterfly and flatten 2 chicken breasts\n9. season with 1 tsp garlic powder, ½ tsp onion powder, ¾ tsp salt and ½ tsp black pepper\n10. coat in ½ cup cornstarch, 2 beaten eggs and 2 cups panko breadcrumbs\n11. fry at 350°F until golden and cooked through (165°F internally)\n12. slice chicken and serve over steamed rice with curry and 2–3 chopped green onions",
+      "kind": "cooking",
+      "createdAt": "2026-11-20T19:45:48.509Z",
+      "media": [
+        {
+          "type": "image",
+          "src": "/assets/media/kitchen/8dfdb298-42bb-4bd4-ba86-4da67ad66320-1.webp",
+          "width": 1185,
+          "height": 1185,
+          "alt": "chimken + rice + egg + curry"
+        },
+        {
+          "type": "image",
+          "src": "/assets/media/kitchen/8dfdb298-42bb-4bd4-ba86-4da67ad66320-2.webp",
+          "width": 920,
+          "height": 946,
+          "alt": "chimken + rice + egg + curry"
+        }
+      ]
+    },
+    {
       "id": "417a5481-d2ce-4bf5-b998-4305547b77c5",
-      "submissionId": "d924c622-fbc1-4cb8-ab7f-57b88e048859",
+      "submissionId": "e059d4ea-3286-413e-b51c-59837f88bcda",
       "title": "chocolate chip chunk cookies",
-      "description": "1. brown 113 g salted butter and let cool slightly\n2. mix in 60 g brown sugar and 45 g white sugar\n3. mix in 1 medium egg and 1½ tsp vanilla extract\n4. fold in 175 g flour and ½ tsp baking soda\n5. fold in 45 g chocolate chips and 45 g chopped chocolate\n6. refrigerate for 30–45 minutes\n7. divide into 8 balls and flatten slightly\n8. bake at 375°F for 12–15 minutes\n9. cool on the baking sheet for 5–8 minutes, wire rack for 10 minutes",
+      "description": "1. brown 113 g salted butter and let cool slightly\n2. mix in 60 g brown sugar and 45 g white sugar\n3. mix in 1 medium egg and 1½ tsp vanilla extract\n4. fold in 175 g flour and ½ tsp baking soda\n5. fold in 45 g chocolate chips and 45 g chopped chocolate\n6. refrigerate for 30–45 minutes\n7. divide into 8 balls and flatten slightly\n8. bake at 375°F for 12–15 minutes\n9. cool on the baking sheet for 5–8 minutes, wire rack for 10 minutes\n10. while still hot, shove in a some chocolate chunks",
       "kind": "baking",
       "createdAt": "2026-11-20T06:17:42.155Z",
       "media": [
@@ -108,7 +321,24 @@
           "alt": "choccy chip cookie"
         }
       ],
-      "updatedAt": "2026-11-20T19:42:08.430Z"
+      "updatedAt": "2026-11-28T16:25:05.774Z"
+    },
+    {
+      "id": "381f0f6a-2b36-4d32-994f-2474344377a1",
+      "submissionId": "381f0f6a-2b36-4d32-994f-2474344377a1",
+      "title": "apple cider donut loaf",
+      "description": "loaf\n1. reduce 1 cup apple cider to ⅓ cup and let cool\n2. brown 113 g butter and let cool slightly\n3. mix in ½ cup white sugar and ¼ cup brown sugar\n4. mix in 2 eggs, 1 tsp vanilla extract, reduced apple cider and 3 tbsp milk\n5. fold in 220 g flour, 1½ tsp baking powder, ¼ tsp baking soda, ½ tsp salt, 2 tsp cinnamon and ¼ tsp nutmeg\n6. peel and chop 140–160 g apples into ⅓–½-inch pieces\n7. toss apples in 1 tsp flour and ¼ tsp cinnamon, then fold into batter\n8. transfer into a lined 9 × 5-inch loaf pan\n9. sprinkle with 1½ tbsp white sugar, 1 tbsp brown sugar and ½ tsp cinnamon\n10. bake at 350°F for 55–65 minutes\n11. cool in the pan for 5–8 minutes before removing\n12. brush the warm sides with 1½ tbsp melted butter\n13. coat with 2 tbsp white sugar, 1 tbsp brown sugar and ¾ tsp cinnamon\n14. cool completely before glazing\n\napple cider glaze\n1. mix 90 g powdered sugar, 1 tbsp unreduced apple cider, ½ tsp lemon juice and a pinch of cinnamon\n2. gradually add another 1–2 tsp apple cider until thick but pourable\n3. drizzle over the cooled loaf\n4. allow glaze to set for 20–30 minutes",
+      "kind": "baking",
+      "createdAt": "2026-11-28T16:40:38.503Z",
+      "media": [
+        {
+          "type": "image",
+          "src": "/assets/media/kitchen/381f0f6a-2b36-4d32-994f-2474344377a1-1.webp",
+          "width": 1320,
+          "height": 1320,
+          "alt": "yummiest fall loaf"
+        }
+      ]
     }
   ]
 }

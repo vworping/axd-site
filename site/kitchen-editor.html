@@ -14,10 +14,15 @@
   <main class="kitchen-editor-shell">
     <header class="kitchen-editor-nav"><a href="/about?kitchen=1" target="_blank" rel="noopener">Open the kitchen</a><span>AXD / LOCAL EDITOR</span></header>
     <h1>A nibble on the side.</h1>
-    <p class="kitchen-editor-intro">Photos, little stories, and the occasional recipe. Choose a saved dish below to edit it. This editor is only available on your computer; changes go live the next time you publish.</p>
+    <p class="kitchen-editor-intro">Photos, little stories, and the occasional recipe. Choose a saved dish to edit it or move it to a new position. This editor is only available on your computer; changes go live the next time you publish.</p>
       <section class="kitchen-editor" id="kitchen-editor" aria-labelledby="kitchen-editor-title">
         <div class="kitchen-editor-heading"><h3 id="kitchen-editor-title">What’s cooking?</h3><span>A little something for the collection.</span></div>
         <label class="kitchen-existing">Start something new or update a dish<select id="kitchen-existing"><option value="">New dish</option></select></label>
+        <form id="kitchen-order" class="kitchen-order" hidden>
+          <label>Position in kitchen<select id="kitchen-position"></select></label>
+          <button type="submit">Move dish</button>
+        </form>
+        <p id="kitchen-order-status" role="status"></p>
         <form id="kitchen-form">
           <fieldset id="kitchen-fields" disabled>
             <legend class="sr-only">Add a dish to the kitchen</legend>

@@ -9,31 +9,383 @@
       "detail": "Education, research, and experience.",
       "pages": [
         {
-          "src": "/assets/images/about-documents/cv/page-01-257b24dfde.webp",
+          "src": "/assets/images/about-documents/cv/page-01-89b215b980.webp",
           "width": 2010,
           "height": 2600,
-          "text": "Andre Weiss\nLocation: Allston, MA Email: axdreweiss@gmail.com Phone: (617) 953-4879 LinkedIn: axdreweiss\nWebsite: mindofaxd.com GitHub: vworping Languages: English | Spanish\nEducation\nBoston University, College of Arts and Sciences May 2025\nB.A. in Mathematics and Psychology; Minors in Chemistry and Computer ScienceGPA: 3.57/4.00\nSelected Coursework\n◦ Psychology:Experimental Design (PS 211), Cognitive Psychology (PS 336), Experimental Psychology:\nSocial (PS 326), Social Psychology (PS 261), Neuropsychology (PS 338), Physiological Psychology (PS\n231), Psychopathology (PS 371).\n◦ Mathematics:Multivariable Calculus (MA 225), Linear Algebra (MA 242), Differential Equations (MA\n226), Analysis I–II (MA 511–512), Methods of Applied Mathematics I–II (MA 561–562), Probability\n(MA 581), Mathematical Statistics (MA 582), Stochastic Methods and Algorithms (MA 586).\n◦ Computer Science:Introduction to Computer Science I–II (CS 111–112), Software Engineering (CS\n411), Introduction to Databases (CS 105), Databases (CS 460).\nResearch Interests\nHuman–computer interaction; tangible and alternative interfaces; human memory and cognition; personal\ninformatics. I am particularly interested in how alternative interface designs shape users’ relationships with\nmemory and how interactive systems can support the capture, organization, and recollection of personal\nand shared experiences.\nResearch Experience\nResearch Data Operations Analyst Sep 2023 – May 2025\nQuantitative Psychopathology Lab, Boston University Boston, MA\n◦ Supported the Social Communication in Depression study through participant recruitment, scheduling,\ninformed consent, research sessions, and IRB documentation.\n◦ Aided the development of Python and R workflows using OpenFace, openSMILE, and NLP tools to\nprocess facial-expression, audio, and transcript data from over 1,000 recorded conversations.\n◦ Documented data cleaning and validation procedures; assisted with setting up research desktops,\nconfiguring remote access, and troubleshooting computing environments in collaboration with BU IT.\n◦ Received UROP funding for independent research examining facial expressions in video journaling and\ntheir associations with symptoms of depression; presented findings at the 2024 ABCT Student SIG\nResearch Symposium.\nResearch Intern, Musculoskeletal Informatics Group Apr 2023 – Aug 2024\nBoston Children’s Hospital Boston, MA\n◦ Contributed to clinical research investigating NLP and large language models for extracting structured\ninformation from orthopedic records.\n◦ Assisted with clinical note annotation, data validation, literature review, and analysis alongside physicians\nand researchers.\n◦ Co-authored a peer-reviewed study on zero-shot procedure extraction and contributed to research\npresented at the Orthopaedic Research Society Annual Meeting."
+          "text": "Andre Weiss\nLocation: Allston, MA Email: axdreweiss@gmail.com Phone: (617) 953-4879 LinkedIn: axdreweiss\nWebsite: mindofaxd.com GitHub: vworping Languages: English | Spanish\nEducation\nBoston University, College of Arts and Sciences May 2025\nB.A. in Mathematics and Psychology; Minors in Chemistry and Computer ScienceGPA: 3.57/4.00\nResearch Interests\nHuman–computer interaction; tangible and alternative interfaces; human memory and cognition; personal\ninformatics. I am particularly interested in how alternative interface designs shape users’ relationships with\nmemory and how interactive systems can support the capture, organization, and recollection of personal\nand shared experiences.\nResearch Experience\nResearch Data Operations Analyst Sep 2023 – May 2025\nQuantitative Psychopathology Lab, Boston University Boston, MA\n◦ Supported the Social Communication in Depression study through participant recruitment, scheduling,\ninformed consent, research sessions, and IRB documentation.\n◦ Contributed to Python and R workflows using OpenFace, openSMILE, and NLP tools to process\nfacial-expression, acoustic, and linguistic data from over 1,000 recorded conversations.\n◦ Documented data cleaning and validation protocols and helped configure research computing environ-\nments and remote access in coordination with BU IT.\n◦ Secured UROP funding for independent research on facial expressions during video journaling and\ndepressive symptoms; used linear mixed-effects models and Tukey post hoc tests, and conducted a priori\npower analysis and sample size calculations to inform subsequent Social Communication in Depression\nanalyses; delivered anoral paper presentation at the 2024 ABCT Student SIG Research Symposium.\nResearch Intern, Musculoskeletal Informatics Group Apr 2023 – Aug 2024\nBoston Children’s Hospital Boston, MA\n◦ Conducted clinical research on NLP and large language models for extracting structured information\nfrom orthopedic records.\n◦ Performed clinical note annotation, dataset quality assurance, and literature review alongside physicians\nand researchers.\n◦ Independently sought opportunities to draft manuscript sections, co-authoring apeer-reviewed study\nand contributing to ORS conference research.\nLead Researcher & First Author 2024\nPS 326: Experimental Psychology (Social), Boston University Boston, MA\n◦ Designed a three-condition experiment involving 113 participants to investigate social influence on\npurchasing decisions; created original video stimuli independently and conducted a priori power analysis\nand sample size calculations.\n◦ Used ANOVA, chi-square tests, and correlations to identify greater purchase intentions and willingness\nto pay following positive messaging (p < . 001), but no significant association between peer-pressure\nscores and changes in purchase intentions (r=−.01,p=.95); presented a poster at NEPA 2024.\nPeer-Reviewed Publications\nWilliamson, A., Tavabi, N., Kalepalli, N., Lavoie-Gagné, O.,Weiss, A., Owens, B., Sibley, A., García\nAndújar, R. A., Santos, A., Kim, A., Hassan, M. M., & Kiapour, A. M. (2026). Large Language Models\nfor Zero-Shot Procedure Extraction in Orthopedic Surgery: A Comparative Evaluation.Scientific\nReports. DOI:10.1038/s41598-026-52928-3.",
+          "links": [
+            {
+              "url": "mailto:axdreweiss@gmail.com",
+              "label": "axdreweiss@gmail.com",
+              "bounds": [
+                0.362422,
+                0.08517,
+                0.163557,
+                0.014396
+              ]
+            },
+            {
+              "url": "tel:+16179534879",
+              "label": "(617) 953-4879",
+              "bounds": [
+                0.566946,
+                0.083592,
+                0.108165,
+                0.016673
+              ]
+            },
+            {
+              "url": "https://linkedin.com/in/axdreweiss",
+              "label": "axdreweiss",
+              "bounds": [
+                0.714044,
+                0.083655,
+                0.078546,
+                0.013466
+              ]
+            },
+            {
+              "url": "https://mindofaxd.com",
+              "label": "mindofaxd.com",
+              "bounds": [
+                0.316864,
+                0.102819,
+                0.111779,
+                0.014692
+              ]
+            },
+            {
+              "url": "https://github.com/vworping",
+              "label": "vworping",
+              "bounds": [
+                0.469092,
+                0.102907,
+                0.068417,
+                0.015679
+              ]
+            },
+            {
+              "url": "https://mindofaxd.com/about?library=abct",
+              "label": "oral paper presentation",
+              "bounds": [
+                0.288149,
+                0.529808,
+                0.184727,
+                0.015951
+              ]
+            },
+            {
+              "url": "https://mindofaxd.com/about?library=procedure-extraction",
+              "label": "peer-reviewed study",
+              "bounds": [
+                0.755364,
+                0.664167,
+                0.15892,
+                0.015952
+              ]
+            },
+            {
+              "url": "https://mindofaxd.com/about?library=conformity",
+              "label": "poster",
+              "bounds": [
+                0.697315,
+                0.828457,
+                0.051435,
+                0.016794
+              ]
+            },
+            {
+              "url": "https://doi.org/10.1038/s41598-026-52928-3",
+              "label": "10.1038/s41598-026-52928-3.",
+              "bounds": [
+                0.228142,
+                0.929769,
+                0.220229,
+                0.016793
+              ]
+            }
+          ]
         },
         {
-          "src": "/assets/images/about-documents/cv/page-02-a7866ec44c.webp",
+          "src": "/assets/images/about-documents/cv/page-02-5b2afd706f.webp",
           "width": 2010,
           "height": 2600,
-          "text": "Lead Researcher & First Author 2024\nCourse-based research, Boston University Boston, MA\n◦ Designed a three-condition study involving 113 participants to examine the effects of social media\nmessaging on purchasing decisions, including the creation of original video stimuli.\n◦ Analyzed findings using ANOVA, chi-square tests, and correlations; presented aresearch poster at the\nNew England Psychological Association conference.\nPeer-Reviewed Publications\nWilliamson, A., Tavabi, N., Kalepalli, N., Lavoie-Gagné, O.,Weiss, A., Owens, B., Sibley, A., García\nAndújar, R. A., Santos, A., Kim, A., Hassan, M. M., & Kiapour, A. M. (2026). Large Language Models for\nZero-Shot Procedure Extraction in Orthopedic Surgery: A Comparative Evaluation.Scientific Reports.\nDOI: 10.1038/s41598-026-52928-3.\nConference Presentations & Abstracts\nTavabi, N., Williamson, A.,Weiss, A., Yen, Y.-M., Matheney, T., Millis, M., Kim, Y.-J., Novais, E.-N., &\nKiapour, A. (2025). Identifying Predictors of Repeat Hip Preservation Procedures in Pediatric and Young\nAdult Patients: Insights from a Large-Scale Analysis at a Tertiary-Care Children’s Hospital.Orthopaedic\nResearch Society Annual Meeting, Phoenix, AZ.\nTavabi, N., Williamson, A.,Weiss, A., Yen, Y.-M., Matheney, T., Millis, M., Kim, Y.-J., Novais, E.-N., &\nKiapour, A. (2025). Sex Differences in Common Hip Disorders and Preservation Procedures Among\nPediatric and Young Adult Patients: A NLP Analysis of 8,328 Patients.Orthopaedic Research Society\nAnnual Meeting, Phoenix, AZ.\nWeiss, A.(2024). Facial Expressions in Video Journaling and Their Associations with Symptoms of\nDepression. Presentation at theABCT Student SIG Research Symposium.\nWeiss, A., Mello-Goldner, D., et al. (2024).Consumer Behavior & Social Media Research. Poster\npresented at theNew England Psychological Association Conference.\nSelected Projects\nPET 2026 – Present\nIndependent project — Tangible interfaces\n◦ Developed a portable prototype exploring how physical interfaces might support introductions, informa-\ntion sharing, and the recollection of social encounters.\n◦ Experimented with touchscreen interactions, ESP-based firmware, NFC, QR codes, and a 3D-printed\nenclosure.\n◦ Shared the prototype in informal testing and networking settings to identify opportunities for further\niteration.\nPalette Constellation 2026\nIndependent project — Computational photography\n◦ Developed an interactive visualization of 150 personal photographs using Python, k-means clustering,\nand CIELAB color space.\n◦ Compared palette similarity measures, including Wasserstein distance, and experimented with t-SNE,\nUMAP, and multidimensional scaling.\n◦ Explored how computational representations of color can offer alternative ways of navigating a personal\nphotographic archive."
+          "text": "Conference Presentations & Abstracts\nTavabi, N., Williamson, T.,Weiss, A., et al. (2025).Identifying Predictors of Repeat Hip Preservation\nProcedures in Pediatric and Young Adult Patients: Insights from a Large-Scale Analysis at a\nTertiary-Care Children’s Hospital.Orthopaedic Research Society Annual Meeting, Phoenix, AZ.\nTavabi, N., Williamson, T.,Weiss, A., et al. (2025).Sex Differences in Common Hip Disorders and\nPreservation Procedures Among Pediatric and Young Adult Patients: A NLP Analysis of 8,328\nPatients.Orthopaedic Research Society Annual Meeting, Phoenix, AZ.\nWeiss, A.(2024). Facial Expressions in Video Journaling and Their Associations with Symptoms of\nDepression. Oral paper presentation at theABCT Student SIG Research Symposium.\nWeiss, A., et al. (2024).Conformity and Its Impact on Purchasing Decisions on Social Media. Poster\npresented at theNew England Psychological Association Conference.\nSelected Projects\nPET (Personal Engagement Tool) 2026\nIndependent project: Tangible interfaces\n◦ Conceived and developed a portable interactive device exploring how tangible interfaces facilitate\nintroductions, information sharing, and recollection of social encounters.\n◦ Built a functional touchscreen prototype integrating ESP-based firmware, NFC, QR codes, and a custom\n3D-printed enclosure.\n◦ Conducted informal peer testing and networking demonstrations, identifying limitations in handling\nsimultaneous introductions to inform subsequent iterations.\nPalette Constellation 2026\nIndependent project: Computational photography\n◦ Initiated a computational study of 150 personal photographs (2020–2025) to investigate recurring color\npatterns using Python, k-means clustering, and CIELAB color space.\n◦ Measured similarities between five-color palettes using Wasserstein distance; evaluated MDS, UMAP,\nand t-SNE to construct a perceptually meaningful 2D map for interactive exploration. t-SNE performed\nbest, preserving 57.1% of top-three nearest neighbors under Wasserstein distance.\n◦ Identified recurring dark tones and single-hue palettes and investigated how preprocessing influenced\nphotographic similarity measurements.\nUrbano Project: Collaborative Arts & Design 2021–2022, 2025\nYouth Art Projects (Participating artist) Boston, MA\n◦ When We See Each Other (2021; Sam Richardson): Created photographic posters and accompanying\ntext exploring creative collaboration and the documentation of everyday life during the COVID-19\npandemic.\n◦ Care Matters: Media Tools for Urban Kinship (2021; Mark Anthony Hernández Motaghy): Designed a\nposter informed by youth advocacy and created the E and F glyphs of a collective typeface in Photoshop,\ndrawing on mathematical notation.\n◦ Calling Home (2022; Krystle Brown): Authored a personal narrative on gentrification in Allston for a\ntelephone-based audio installation; helped select its location in Dorchester.\n◦ Chapters of Choice (2025; Maria Fong): Combined photography and illustration in an autobiographical\ncomic reflecting on interdisciplinary development and life after graduation; exhibited at the ICA’s\nCrossroadsexhibition.",
+          "links": [
+            {
+              "url": "https://www.ors.org/wp-content/uploads/AM25/24.pdf",
+              "label": "Identifying Predictors of Repeat Hip Preservation",
+              "bounds": [
+                0.510462,
+                0.078394,
+                0.403162,
+                0.016793
+              ]
+            },
+            {
+              "url": "https://www.ors.org/wp-content/uploads/AM25/24.pdf",
+              "label": "Procedures in Pediatric and Young Adult Patients: Insights from a Large-Scale Analysis at a",
+              "bounds": [
+                0.113113,
+                0.096515,
+                0.800511,
+                0.015951
+              ]
+            },
+            {
+              "url": "https://www.ors.org/wp-content/uploads/AM25/24.pdf",
+              "label": "Tertiary-Care Children’s Hospital.",
+              "bounds": [
+                0.113113,
+                0.113793,
+                0.265585,
+                0.015952
+              ]
+            },
+            {
+              "url": "https://www.ors.org/wp-content/uploads/AM25/1018.pdf",
+              "label": "Sex Differences in Common Hip Disorders and",
+              "bounds": [
+                0.510462,
+                0.134777,
+                0.403162,
+                0.016793
+              ]
+            },
+            {
+              "url": "https://www.ors.org/wp-content/uploads/AM25/1018.pdf",
+              "label": "Preservation Procedures Among Pediatric and Young Adult Patients: A NLP Analysis of 8,328",
+              "bounds": [
+                0.113113,
+                0.152896,
+                0.800511,
+                0.015951
+              ]
+            },
+            {
+              "url": "https://www.ors.org/wp-content/uploads/AM25/1018.pdf",
+              "label": "Patients.",
+              "bounds": [
+                0.113113,
+                0.170176,
+                0.066982,
+                0.015951
+              ]
+            },
+            {
+              "url": "https://mindofaxd.com/about?library=abct",
+              "label": "Facial Expressions in Video Journaling and Their Associations with Symptoms of",
+              "bounds": [
+                0.238105,
+                0.191158,
+                0.67552,
+                0.016793
+              ]
+            },
+            {
+              "url": "https://mindofaxd.com/about?library=abct",
+              "label": "Depression.",
+              "bounds": [
+                0.113113,
+                0.209279,
+                0.087431,
+                0.015951
+              ]
+            },
+            {
+              "url": "https://1a812b7f-01db-43fd-b528-3a2cdc1be9c4.filesusr.com/ugd/3a1e4b_5e6a9725dc5c4a239c2248e22eb3f264.pdf#page=11",
+              "label": "ABCT Student SIG Research Symposium.",
+              "bounds": [
+                0.455013,
+                0.209279,
+                0.325801,
+                0.015951
+              ]
+            },
+            {
+              "url": "https://mindofaxd.com/about?library=conformity",
+              "label": "Conformity and Its Impact on Purchasing Decisions on Social Media.",
+              "bounds": [
+                0.29059,
+                0.230261,
+                0.539498,
+                0.016793
+              ]
+            },
+            {
+              "url": "https://mindofaxd.com/PET",
+              "label": "PET (Personal Engagement Tool)\nIndependent project: Tangible interfaces",
+              "bounds": [
+                0.086376,
+                0.296449,
+                0.3074,
+                0.019794
+              ]
+            },
+            {
+              "url": "https://mindofaxd.com/constellation",
+              "label": "Palette Constellation\nIndependent project: Com",
+              "bounds": [
+                0.086376,
+                0.446819,
+                0.192477,
+                0.019794
+              ]
+            },
+            {
+              "url": "https://mindofaxd.com/about?library=when-we-see-each-other",
+              "label": "When We See Each Other",
+              "bounds": [
+                0.113113,
+                0.65454,
+                0.207593,
+                0.016793
+              ]
+            },
+            {
+              "url": "https://urbanoproject.org/when-we-see-each-other",
+              "label": "Sam Richardson)",
+              "bounds": [
+                0.377557,
+                0.65454,
+                0.129922,
+                0.016793
+              ]
+            },
+            {
+              "url": "https://mindofaxd.com/about?library=care-matters",
+              "label": "Care Matters: Media Tools for Urban Kinship",
+              "bounds": [
+                0.113113,
+                0.708891,
+                0.362544,
+                0.016793
+              ]
+            },
+            {
+              "url": "https://urbanoproject.org/care-matters-media-tools-for-urban-kinship",
+              "label": "Mark Anthony Hernández Motaghy)",
+              "bounds": [
+                0.530361,
+                0.708891,
+                0.280716,
+                0.016793
+              ]
+            },
+            {
+              "url": "https://mindofaxd.com/about?library=calling-home",
+              "label": "Calling Home",
+              "bounds": [
+                0.113113,
+                0.763244,
+                0.109717,
+                0.016793
+              ]
+            },
+            {
+              "url": "https://urbanoproject.org/calling-home",
+              "label": "Krystle Brown)",
+              "bounds": [
+                0.279384,
+                0.763244,
+                0.117095,
+                0.016793
+              ]
+            },
+            {
+              "url": "https://mindofaxd.com/about?library=chapters-of-choice",
+              "label": "Chapters of Choice",
+              "bounds": [
+                0.113113,
+                0.800316,
+                0.152314,
+                0.016793
+              ]
+            },
+            {
+              "url": "https://urbanoproject.org/chapters-of-choice",
+              "label": "Maria Fong)",
+              "bounds": [
+                0.320529,
+                0.800316,
+                0.093109,
+                0.016793
+              ]
+            },
+            {
+              "url": "https://www.icaboston.org/exhibitions/crossroads/",
+              "label": "Crossroads",
+              "bounds": [
+                0.113113,
+                0.835715,
+                0.087296,
+                0.015952
+              ]
+            }
+          ]
         },
         {
-          "src": "/assets/images/about-documents/cv/page-03-41e10fcdcf.webp",
+          "src": "/assets/images/about-documents/cv/page-03-5115fef3e2.webp",
           "width": 2010,
           "height": 2600,
-          "text": "Converse All Star Creative 2021 – 2022\nConverse — Documentary photography and film\n◦Selected to document Abel Teclemariam’s jersey designs for the 2022 Celebrity All-Star Game.\n◦ Produced a documentary video and photographic story; later invited to join Converse’s All Star Creative\nCommunity.\nProfessional & Creative Experience\nProduct Strategy & Creative Operations Lead Jul 2026 – Present\nATLA Innovations — Early-stage startup Boston, MA\n◦Collaborate with a small team developing early concepts for medical education technology.\n◦ Contribute to competitive research, visual identity development, and initial product concepts forThe\nA-Scope, a proposed stethoscope-based learning system.\nFreelance Photographer, Visual Designer & Creative Technologist Jun 2021 – Present\nIndependent creative practice Boston, MA\n◦ Produce portrait, event, and documentary work for individuals and organizations, including Converse,\nthe Institute of Contemporary Art, and the City of Boston.\n◦Design and maintain mindofaxd.com, a portfolio of photographic, visual, and interactive work.\nConsultant, Search Quality Aug 2025 – May 2026\nTundra Technical Solutions — On assignment at Meta Remote\n◦Evaluated search results for relevance, factual accuracy, and consistency with established guidelines.\n◦Documented ambiguous cases and recurring quality concerns across search evaluation projects.\nTeaching, Mentorship & Educational Outreach\nUndergraduate Teaching Assistant, Organic Chemistry Sep 2024 – May 2025\nDepartment of Chemistry, Boston University Boston, MA\n◦Led discussion sections, office hours, and exam reviews for CH 203, CH 204, and CH 174.\n◦Assisted faculty with instructional materials, examinations, and course administration.\nPeer Tutor Mentor Jul 2024 – May 2025\nEducational Resource Center, Boston University Boston, MA\n◦Mentored peer tutors through observations, feedback, meetings, and instructional materials.\n◦Assisted with tutor onboarding and facilitated open tutoring sessions.\nLearning Assistant, GGM@BU Aug 2023 – Aug 2024\nBoston University Boston, MA\n◦ Assisted in teaching cryptography, Markov chains, game theory, and group theory to high-school students.\n◦Supported lesson planning, student assessment, and individualized instruction.\nPeer Tutor Feb 2023 – May 2025\nEducational Resource Center, Boston University Boston, MA\n◦ Tutored undergraduates in calculus, linear algebra, differential equations, and general/organic chemistry.\nStudio Programs Assistant Feb 2022 – Oct 2023\nInstitute of Contemporary Art, Boston Boston, MA\n◦Ran the museum’s Art Lab and family-oriented studio programs developed by Boston-based artists.\n◦Assisted visitors and artists with participatory art activities, materials, and studio operations."
+          "text": "Converse All Star Creative 2021 – 2022\nConverse (Documentary photography and film)\n◦ Nominated at age 18 by the Institute of Contemporary Art’s Director of Teen Programs and selected\nfor a commission documenting Abel Teclemariam’s jersey designs for the 2022 Celebrity All-Star Game.\n◦ Independently produced a documentary film and photographic spread, conducting artist interviews and\ndirecting cinematography, narrative development, and post-production over the course of a year.\n◦ Refined the documentary through mentorship and iterative feedback from Adam Cohn at Converse,\nhighlighting the artist’s experience as a young creative.\n◦ Photographic work appeared on Converse’s social media; subsequently invited to join theConverse All\nStar Creative Community.\nProfessional & Creative Experience\nCo-Founder; Chief Operating and Creative Officer (Part-Time) Jul 2026 – Present\nATLA Innovations LLC Boston, MA\n◦ Joined the founding team of a creative research incubator; proposed a parent-company structure to\nsupport future subsidiary ventures. Lead operational planning, team coordination, and meetings.\n◦ Established collaborative infrastructure across Google Workspace, Trello, Figma, and GitHub; engaged\nDelilah Brown of Brown and Firm as a legal consultant to assist with the operating agreement; developing\ndocumentation and project management workflows.\n◦ Created the company’s logo, visual identity, endorsed brand architecture, and comprehensive brand\nguidelines; namedThe A-Scopeand its internal project, EAR (Educational Auscultation Repository).\n◦ Contributed to SWOT and competitive analyses that informed the education-focused positioning and\nproposed proprietary functionality ofThe A-Scope, a stethoscope-based learning system.\nFreelance Photographer, Visual Designer & Creative Technologist Jun 2021 – Present\nIndependent creative practice Boston, MA\n◦ Complete portrait, event, and documentary photography commissions for individuals and organizations,\nincluding Converse and returning institutional clients such as the Institute of Contemporary Art and\nthe City of Boston.\n◦ Independently manage client acquisition, compensation negotiations, project scoping, and creative\ndirection; developed proficiency in Adobe Photoshop and Lightroom through self-directed learning.\n◦ Apply geometric principles to photographic composition and psychological insights to rapport-building\nin portrait sessions, integrating academic training with creative practice.\n◦ Independently designed and iteratively developedmindofaxd.com using HTML, CSS, and JavaScript\nwith OpenAI Codex for AI-assisted coding, integrating photographic, design, and data visualization\nprojects through custom interactions inspired by camera shutter mechanics.\nConsultant, Data Quality Analyst Aug 2025 – May 2026\nTundra Technical Solutions (On assignment at Meta) Remote\n◦Evaluated search results for relevance, factual accuracy, and consistency with established guidelines.\n◦Documented ambiguous cases and recurring quality concerns across search evaluation projects.\nPhotography Apprentice Jul 2021 – Aug 2021\nA Priori Photography (Gretjen Helene) Boston, MA\n◦ Photographed and independently edited images from eightBoston Children’s Chorus events, working\nboth independently and alongside Helene to meet client expectations.\n◦ Refined event photography, client-facing communication, and time-sensitive editing workflows through\nprofessional critique and iterative feedback.",
+          "links": [
+            {
+              "url": "https://mindofaxd.com/about?library=converse-certificate",
+              "label": "Converse All",
+              "bounds": [
+                0.811196,
+                0.202879,
+                0.102428,
+                0.015951
+              ]
+            },
+            {
+              "url": "https://mindofaxd.com/about?library=converse-certificate",
+              "label": "Star Creative Community.",
+              "bounds": [
+                0.113113,
+                0.220157,
+                0.204879,
+                0.015952
+              ]
+            },
+            {
+              "url": "https://mindofaxd.com",
+              "label": "mindofaxd.com",
+              "bounds": [
+                0.510776,
+                0.641942,
+                0.12209,
+                0.015952
+              ]
+            },
+            {
+              "url": "https://www.aprioriphotography.com/p835120757",
+              "label": "Boston Children’s Chorus events,",
+              "bounds": [
+                0.581946,
+                0.814184,
+                0.258475,
+                0.015951
+              ]
+            }
+          ]
         },
         {
-          "src": "/assets/images/about-documents/cv/page-04-dae0b684c3.webp",
+          "src": "/assets/images/about-documents/cv/page-04-038c277b3e.webp",
           "width": 2010,
           "height": 2600,
-          "text": "Assistant Program Director Jan 2022 – Jun 2023\nOne Bead Boston, MA\n◦Facilitated civic-engagement programming for Boston Public Schools students in grades 1–8.\n◦Guided students in developing advocacy projects addressing issues in their communities.\nPhotography Program Coordinator Jan 2021 – Aug 2021\nCenter for Teen Empowerment Boston, MA\n◦ Led a youth photography and storytelling program centered on identity, community, and art as activism.\n◦ Supported collaborative photography, video, and music projects while coordinating program materials\nand weekly sessions.\nHonors, Awards & Funding\n◦Menino Scholarship, Boston University (2021–2025):Full-tuition undergraduate scholarship.\n◦Menino Scholars Keynote Speaker (2024):Invited to speak to current scholarship recipients.\n◦ Undergraduate Research Opportunities Program (2024):Funding for independent research on\nfacial expressions and depression.\n◦Dean’s List:Spring 2023, Fall 2023, Spring 2024.\n◦Hispanic Scholarship Fund Alumni.\nResearch & Technical Skills\nResearch Methods:Experimental design, human-subjects research, survey development, research inter-\nviews, statistical analysis, literature review, data visualization.\nProgramming & Data Analysis:Python, R, SQL/MySQL, HTML/CSS/JavaScript, Pandas, Tidyverse,\nSPSS, OpenFace, openSMILE, Qualtrics, REDCap, Git, LaTeX.\nDesign & Prototyping:Figma, Photoshop, Lightroom, photography, documentary video, interface\nprototyping, NFC, ESP-based microcontrollers, 3D printing."
+          "text": "Teaching, Mentorship & Educational Outreach\nUndergraduate Teaching Assistant, Organic Chemistry Sep 2024 – May 2025\nDepartment of Chemistry, Boston University Boston, MA\n◦Led discussion sections, office hours, and exam reviews for CH 203, CH 204, and CH 174.\n◦Assisted faculty with instructional materials, examinations, and course administration.\nPeer Tutor Mentor Jul 2024 – May 2025\nEducational Resource Center, Boston University Boston, MA\n◦Mentored peer tutors through observations, feedback, meetings, and instructional materials.\n◦Assisted with tutor onboarding and facilitated open tutoring sessions.\nLearning Assistant, GGM@BU Aug 2023 – Aug 2024\nBoston University Boston, MA\n◦ Assisted in teaching cryptography, Markov chains, game theory, and group theory to high-school students.\n◦Supported lesson planning, student assessment, and individualized instruction.\nPeer Tutor Feb 2023 – May 2025\nEducational Resource Center, Boston University Boston, MA\n◦ Tutored undergraduates in calculus, linear algebra, differential equations, and general/organic chemistry.\nStudio Programs Assistant Feb 2022 – Oct 2023\nInstitute of Contemporary Art, Boston Boston, MA\n◦Ran the museum’s Art Lab and family-oriented studio programs developed by Boston-based artists.\n◦Assisted visitors and artists with participatory art activities, materials, and studio operations.\nAssistant Program Director Jan 2022 – Jun 2023\nOne Bead Boston, MA\n◦Facilitated civic-engagement programming for Boston Public Schools students in grades 1–8.\n◦Guided students in developing advocacy projects addressing issues in their communities.\nPhotography Program Coordinator Jan 2021 – Aug 2021\nCenter for Teen Empowerment Boston, MA\n◦ Led a youth photography and storytelling program centered on identity, community, and art as activism.\n◦ Supported collaborative photography, video, and music projects while coordinating program materials\nand weekly sessions.\nHonors, Awards & Funding\n◦Menino Scholarship, Boston University (2021–2025):Full-tuition undergraduate scholarship.\n◦Menino Scholars Keynote Speaker (2024):Invited to speak to current scholarship recipients.\n◦ Undergraduate Research Opportunities Program (2024):$1,500 funding for independent\nresearch on facial expressions and depression.\n◦Dean’s List:Spring 2023, Fall 2023, Spring 2024.\n◦Hispanic Scholarship Fund Alumni."
+        },
+        {
+          "src": "/assets/images/about-documents/cv/page-05-ec1685e53c.webp",
+          "width": 2010,
+          "height": 2600,
+          "text": "Research & Technical Skills\nResearch Methods:Experimental design, human-subjects research, survey and stimulus development,\nparticipant recruitment, informed consent, literature review, a priori power analysis, sample size estima-\ntion, data cleaning and validation, missing-data handling, imputation, outlier detection, normalization,\nstandardization.\nApplied Statistical Methods:Descriptive statistics, confidence intervals, hypothesis testing, one-sample,\nindependent-samples and paired-samplest-tests, one-way, two-way and repeated-measures ANOVA, Tukey\npost hoc tests, chi-square tests, Pearson and Spearman correlations, linear and logistic regression, polynomial\nand regularized regression, mixed-effects models, Cronbach’s alpha.\nComputational Methods:Exploratory data analysis, data visualization, principal component analysis\n(PCA),k-means clustering, t-SNE, UMAP, multidimensional scaling (MDS), Wasserstein distance.\nProgramming & Libraries:Python (NumPy, SciPy, pandas, scikit-learn, scikit-image, OpenCV, Mat-\nplotlib, Seaborn); R (tidyverse, ggplot2, dplyr, readr); Java, SQL/MySQL, HTML/CSS/JavaScript.\nResearch Software & Technical Tools:SPSS, Qualtrics, REDCap, OpenFace, openSMILE, Jupyter, R\nMarkdown, LaTeX; Git (branches, pull requests), Bash, PowerShell, SSH, remote computing environments;\nrelational database design, SQL joins, aggregation, subqueries, normalization; REST APIs (coursework).\nDesign & Prototyping:Figma, Adobe Photoshop, Lightroom, Premiere Pro, photography, documentary\nvideo, visual identity development, interface prototyping, ESP-based microcontrollers, 3D printing, I2C,\nBluetooth, NFC, Wi-Fi.\nSelected Coursework\nPsychology:Experimental Design (PS 211), Cognitive Psychology (PS 336), Experimental Psychology:\nSocial (PS 326), Social Psychology (PS 261), Neuropsychology (PS 338), Physiological Psychology (PS 231),\nPsychopathology (PS 371).\nMathematics:Multivariable Calculus (MA 225), Linear Algebra (MA 242), Differential Equations (MA\n226), Analysis I–II (MA 511–512), Methods of Applied Mathematics I–II (MA 561–562), Probability (MA\n581), Mathematical Statistics (MA 582), Stochastic Methods and Algorithms (MA 586).\nComputer Science:Introduction to Computer Science I–II (CS 111–112), Software Engineering (CS 411),\nIntroduction to Databases (CS 105), Databases (CS 460)."
         }
       ],
-      "cover": "/assets/images/about-documents/cv/cover-257b24dfde.webp"
+      "cover": "/assets/images/about-documents/cv/cover-89b215b980.webp"
     },
     {
       "id": "conformity",
@@ -138,6 +490,260 @@
         }
       ],
       "cover": "/assets/images/about-documents/procedure-extraction/cover-8d40dfb1c0.webp"
+    },
+    {
+      "id": "abct",
+      "collection": "research",
+      "title": "Facial Expressions in Video Journaling and their Associations with Symptoms of Depression",
+      "label": "Symposium presentation",
+      "detail": "2024 ABCT Student SIG Research Symposium · Boston University",
+      "pages": [
+        {
+          "src": "/assets/images/about-documents/abct/page-01-c6c9e1ee0f.webp",
+          "width": 2000,
+          "height": 1126,
+          "text": "Facial Expressions in Video \nJournaling and their \nAssociations with Symptoms of \nDepression\nAndre Weiss, Boston University, May 31st"
+        },
+        {
+          "src": "/assets/images/about-documents/abct/page-02-a05d860759.webp",
+          "width": 2000,
+          "height": 1126,
+          "text": "Introduction & \nBackground\n01"
+        },
+        {
+          "src": "/assets/images/about-documents/abct/page-03-c928d878d7.webp",
+          "width": 2000,
+          "height": 1126,
+          "text": "Emotional Expression\nFacial action units (FAUs) \nare a taxonomic description \nof facial muscle \nmovements, help offer a \nnuanced perspective into \nhow people express \nemotions\nUsage of video journaling \nprovides convenient ways\nto capture and analyze \nexpressions in real time\nDepression is a pervasive \nmental health disorder \ncharacterized by persistent \nsadness, loss of interest, \nand a variety of other \nproblems\nFAUs Video Journaling Depression & \nExpression"
+        },
+        {
+          "src": "/assets/images/about-documents/abct/page-04-081029e90f.webp",
+          "width": 2000,
+          "height": 1126,
+          "text": "A grid of photographs compares a neutral face with individual facial action units."
+        },
+        {
+          "src": "/assets/images/about-documents/abct/page-05-f8d0c1b317.webp",
+          "width": 2000,
+          "height": 1126,
+          "text": "This research aims to investigate the \nrelationship between facial expressions \nand depressive symptomsusing video \njournaling as a medium.\nCombining Everything…"
+        },
+        {
+          "src": "/assets/images/about-documents/abct/page-06-4d7b5a1d78.webp",
+          "width": 2000,
+          "height": 1126,
+          "text": "Method\n02"
+        },
+        {
+          "src": "/assets/images/about-documents/abct/page-07-3291071291.webp",
+          "width": 2000,
+          "height": 1126,
+          "text": "Method\nParticipants\n❏ n = 95\n❏ Primarily East Asian (68%; 7% South Asian, 14% Southeast \nAsian, 2% other, 8% not recorded/refused to answer)\n❏ Primarily female (79%)\n❏ Average age of 24 (SD = 5.98)\nProcedure\n❏ Participants were selected to download and use a video-\njournaling app\n❏ Completed a consent form and answered demographic \nquestions\n❏ Error detection → baseline condition → Video journaling \nprompts → emotion-conditioned questions (counterbalanced)"
+        },
+        {
+          "src": "/assets/images/about-documents/abct/page-08-66d75cfdcf.webp",
+          "width": 2000,
+          "height": 1126,
+          "text": "Emotions from FAUs\n❏ Happiness: 6 + 12\n❏ Sadness: 1 + 4 + 15\n❏ Fear: 1 + 2 + 4 + 5 + 7 + 20 + 26\n❏ Anger: 4 + 5 + 7 + 23\nDisgust: 9 + 15 + 17\n❏ Surprise: 1 + 2 + 5 + 26\nMethod, con’t.\nMeasures\n❏ Inventory of Depression and Anxiety Symptoms (IDAS-II): \n99-item multidimensional instrument; assesses \ndepressive symptoms and related anxiety disorders\n(only subscale for depression was used)\n❏ OpenFace: extracts FAUs, both intensity and presence\n❏ Obtain emotion (happiness, sadness, fear, anger, disgust, \nsurprise) scores from FAUs\nAnalytic Plan\n❏ Linear regression to investigate main effects of stimuli \nconditions and depressive symptoms on mean and \nstandard deviationsof emotion expressions"
+        },
+        {
+          "src": "/assets/images/about-documents/abct/page-09-7fcd7005f2.webp",
+          "width": 2000,
+          "height": 1126,
+          "text": "Results\n03"
+        },
+        {
+          "src": "/assets/images/about-documents/abct/page-10-b4790a2a9b.webp",
+          "width": 2000,
+          "height": 1126,
+          "text": "❏ Less expressionsof sadness (p = \n0.0224) and surprise (p = 0.0205) \nwere seen with greater age\n❏ Similarly, less variability in \nexpressions of all emotions (ps < \n0.05) were noted with greater age\nAge and Gender Effects\n❏ Women demonstrated less \nvariabilityin expressions of \nsadness (p = 0.0328) and \nfear (p = 0.0383) than men\nAge Gender"
+        },
+        {
+          "src": "/assets/images/about-documents/abct/page-11-37eafa285c.webp",
+          "width": 2000,
+          "height": 1126,
+          "text": "❏ Stimuli impacted both\nvariability of (p = .007) \nand mean (p = .031) \nexpressions, particularly in \nthe happy and sad\nconditions (for variability, \nbut only happy for mean)\n❏ Depressive symptomsdid \nnot impact expressions \n(mean: p = .84; variability: \np = .55)\nResults by Emotion\nHappiness Sadness\n❏ Stimuli impacted \nvariabilityof (p = .007) \nbut not mean (p = .897) \nexpressions, particularly in \nthe happy and sad\nconditions\n❏ Depressive symptoms did\nimpact expressions \n(mean: p = .045; \nvariability: p = .032), \nseeing an increase in \nboth (ps < 0.05)\n"
+        },
+        {
+          "src": "/assets/images/about-documents/abct/page-12-d684f79ce5.webp",
+          "width": 2000,
+          "height": 1126,
+          "text": "❏ Stimuli impacted \nvariabilityof (p = .0096) \nbut not mean (p = .498) \nexpressions, particularly in \nthe happy and sad\nconditions\n❏ Depressive symptoms \nonly impacted mean \nexpressions (p = .0497; \nvariability: p = .062), \nseeing an increase (p = \n.0497) in symptoms\nResults by Emotion, con’t.\nFear\n Anger\n❏ Stimuli impacted neither\nvariability of (p = .094) \nand mean (p = .82) \nexpressions\n❏ Depressive symptomsdid \nnot impact expressions \n(mean: p = .19; variability: \np = .14)"
+        },
+        {
+          "src": "/assets/images/about-documents/abct/page-13-13b5b2312a.webp",
+          "width": 2000,
+          "height": 1126,
+          "text": "Results by Emotion, con’t.\nDisgust Surprise\n❏ Stimuli impacted \nvariabilityof (p = .007) \nbut not mean (p = .37) \nexpressions, particularly in \nthe happy and sad\nconditions\n❏ Depressive symptomsdid \nnot impact expressions \n(mean: p = .083; \nvariability: p = .17)\n❏ Stimuli impacted \nvariabilityof (p = .012) \nbut not mean (p = .38) \nexpressions, particularly in \nthe happy and sad\nconditions\n❏ Depressive symptomsdid \nnot impact expressions \n(mean: p = .71; variability: \np = .72)"
+        },
+        {
+          "src": "/assets/images/about-documents/abct/page-14-23cd4dd025.webp",
+          "width": 2000,
+          "height": 1126,
+          "text": "Discussion & \nConclusion\n04"
+        },
+        {
+          "src": "/assets/images/about-documents/abct/page-15-f2819a42d6.webp",
+          "width": 2000,
+          "height": 1126,
+          "text": "Discussion\nFor anger, disgust, and surprise…\n❏ Disgust and surprise may be \ncontextually sensitive; although not \nassociated with depression, this does \nnot mean people with depression may \nnot experience it at varying levels \n(more probing is required)\n❏ Although anger was not significant for \ncondition, anger also tends to be \ncontextually sensitive; journaling \nprompts may not have provided any \ncapacity for expressions of anger\nFor age and gender effects…\n❏ Men may have a broader rangeof \nexpressions of sadness and fear in \ncomparison to women, possibly \nreflecting different socialization \npatterns between genders\n❏ Reduction in variability of emotion \nexpressions may be attributed to age-\nrelated emotional regulation changes"
+        },
+        {
+          "src": "/assets/images/about-documents/abct/page-16-f889441814.webp",
+          "width": 2000,
+          "height": 1126,
+          "text": "For happiness and fear…\n❏ Expressions of fear may be more \ndynamic with respect to context due \nto only seeing significance in variability\n❏ Happiness and fear appear to also be \ncontextually dependent\n❏ Increased depressive symptoms were \nassociated with expressions of fear, \npossibly due to fear arising as a \nconsequence of sadness(e.g. fear of \nnot performing well may be \nsynonymous with sadness)\nFor sadness…\n❏ Similar to other emotions, expressions \n(and variability thereof) are \ncontextually dependent\n❏ As expected, the mean and variability \nof sadness expressions increased \nwith more symptoms of depression\nDiscussion, con’t."
+        },
+        {
+          "src": "/assets/images/about-documents/abct/page-17-94a369051d.webp",
+          "width": 2000,
+          "height": 1126,
+          "text": "Overall…\n❏ Emotions, as expected, tend to be contextually dependent, where triggers will depend on \nthe environment, memories, particular social interactions, etc.\n❏ Sadness was a primary emotion in being related to symptoms of depression, accompanied \nonly by fear—diagnoses of anxiety and depression often go hand in hand (may probe in \nfuture studies how IDAS also looks other related anxiety disorders)\n❏ It appears as though expressions of other emotions may not be impacted by symptoms of \ndepression; further probing is required to truly deduce this\nDiscussion, con’t."
+        },
+        {
+          "src": "/assets/images/about-documents/abct/page-18-9b675ffc9a.webp",
+          "width": 2000,
+          "height": 1126,
+          "text": "Future Directions\n❏ Can we predict depression from one-\non-one social interactions?\n❏ Observing cultural, age, and gender \neffects, as mental health is a spectrum\n❏ Longitudinal studies—how can \nexpressions change over time\n❏ Do other emotionshave an impact? \n(e.g. guilt, pride, or empathy?)\n❏ Do other psychological constructs\nhave an impact? (e.g. anxiety, \npersonality traits, etc.)\nLimitations & Future Directions\nLimitations\n❏ Sample is primarily Asian, in their \n20s, and female\n❏ Cross-sectional design limits our \nability to make causal inferences\n❏ Self-report questionnaires can \nintroduce biasdue to, for example, \ninaccurate self perceptions\n❏ Hawthorne Effect:participants \nchange their behavior due to being \nobserved (video-journaling!)\n❏ Accuracy and reliabilityof the video \njournaling software may vary from \nparticipant to participant"
+        },
+        {
+          "src": "/assets/images/about-documents/abct/page-19-1a5c6cf987.webp",
+          "width": 2000,
+          "height": 1126,
+          "text": "Slidesgo Flaticon\nFreepik\nCREDITS: This presentation template was created by \nSlidesgo, and includes icons by Flaticon, and \ninfographics & images by Freepik\nThanks!\nAny questions?"
+        }
+      ],
+      "cover": "/assets/images/about-documents/abct/cover-c6c9e1ee0f.webp"
+    },
+    {
+      "id": "converse-certificate",
+      "collection": "converse",
+      "title": "Certificate for Converse All Star Participation",
+      "label": "Certificate",
+      "detail": "",
+      "pages": [
+        {
+          "src": "/assets/images/about-documents/converse-certificate/page-01-0825568ed2.webp",
+          "width": 2000,
+          "height": 1415,
+          "text": "CERTIFICA TE OF \nPARTICIPA TION\nThis certificate is proudly presented to\nIn recognition of your contribution and active participation in the Converse All Star Program.  \nWith this we acknowledge and celebrate your efforts, as your talent played a crucial role in  \ndriving forward creativity, pushing boundaries and inspiring the broader global All Star community.  \n \nThe All Star Program is a Converse initiative for emerging global creatives: those who are \nindependent enough not to follow, shaping what’s next and creating on their own terms.\nThe ConverseTeam\nAndre W eiss"
+        }
+      ],
+      "cover": "/assets/images/about-documents/converse-certificate/cover-0825568ed2.webp"
+    },
+    {
+      "id": "when-we-see-each-other",
+      "collection": "art-projects",
+      "title": "When We See Each Other",
+      "label": "Photo posters · 2021",
+      "detail": "Urbano Project · Sam Richardson",
+      "pages": [
+        {
+          "src": "/assets/images/about-documents/when-we-see-each-other/page-01-41fcf13ca2.webp",
+          "width": 1553,
+          "height": 2400,
+          "text": "Andre Weiss holds a camera in the Youth Photographers: Shooting During COVID-19 series."
+        },
+        {
+          "src": "/assets/images/about-documents/when-we-see-each-other/page-02-444eea7142.webp",
+          "width": 1553,
+          "height": 2400,
+          "text": "Jackie Tran holds a camera in the Youth Photographers: Shooting During COVID-19 series."
+        },
+        {
+          "src": "/assets/images/about-documents/when-we-see-each-other/page-03-9c92daaa80.webp",
+          "width": 1553,
+          "height": 2400,
+          "text": "Karen Dong holds a camera in the Youth Photographers: Shooting During COVID-19 series."
+        },
+        {
+          "src": "/assets/images/about-documents/when-we-see-each-other/page-04-81201a4dde.webp",
+          "width": 1553,
+          "height": 2400,
+          "text": "Will Hu holds a camera in the Youth Photographers: Shooting During COVID-19 series."
+        },
+        {
+          "src": "/assets/images/about-documents/when-we-see-each-other/page-05-66c9a8aef0.webp",
+          "width": 1553,
+          "height": 2400,
+          "text": "Regina Chiem holds a camera in the Youth Photographers: Shooting During COVID-19 series."
+        }
+      ],
+      "cover": "/assets/images/about-documents/when-we-see-each-other/cover-41fcf13ca2.webp"
+    },
+    {
+      "id": "care-matters",
+      "collection": "art-projects",
+      "title": "Care Matters: Media Tools for Urban Kinship",
+      "label": "Poster & type design · 2021",
+      "detail": "Urbano Project · Mark Anthony Hernández Motaghy",
+      "pages": [
+        {
+          "src": "/assets/images/about-documents/care-matters/page-01-622fa1ee21.webp",
+          "width": 1855,
+          "height": 2400,
+          "text": "Two black-and-white portraits with QR codes frame a quotation about gentrification and cultural survival."
+        }
+      ],
+      "cover": "/assets/images/about-documents/care-matters/cover-622fa1ee21.webp"
+    },
+    {
+      "id": "chapters-of-choice",
+      "collection": "art-projects",
+      "title": "Chapters of Choice",
+      "label": "Autobiographical comic · 2025",
+      "detail": "Urbano Project · Maria Fong",
+      "pages": [
+        {
+          "src": "/assets/images/about-documents/chapters-of-choice/page-01-868b1defb3.webp",
+          "width": 1313,
+          "height": 2100,
+          "text": "Snaps of Life. A drawn figure looks down at a camera."
+        },
+        {
+          "src": "/assets/images/about-documents/chapters-of-choice/page-02-4b8f0c9f6f.webp",
+          "width": 1313,
+          "height": 2100,
+          "text": "Autumn. A self-portrait and a thought bubble over an outdoor photograph."
+        },
+        {
+          "src": "/assets/images/about-documents/chapters-of-choice/page-03-cca584998e.webp",
+          "width": 1313,
+          "height": 2100,
+          "text": "ICA. An illustrated camera frames the view from the museum."
+        },
+        {
+          "src": "/assets/images/about-documents/chapters-of-choice/page-04-4641001019.webp",
+          "width": 1313,
+          "height": 2100,
+          "text": "Me. A drawing overlays a photograph of two framed portraits."
+        },
+        {
+          "src": "/assets/images/about-documents/chapters-of-choice/page-05-38bbb209ca.webp",
+          "width": 1313,
+          "height": 2100,
+          "text": "Friends. An illustrated moment among the trees."
+        },
+        {
+          "src": "/assets/images/about-documents/chapters-of-choice/page-06-6879eb2535.webp",
+          "width": 1313,
+          "height": 2100,
+          "text": "Mysticism. A photographer at work above a row of houses."
+        },
+        {
+          "src": "/assets/images/about-documents/chapters-of-choice/page-07-a81d81f1c8.webp",
+          "width": 1313,
+          "height": 2100,
+          "text": "Foreboding. A figure reflects on what comes next."
+        },
+        {
+          "src": "/assets/images/about-documents/chapters-of-choice/page-08-6b58d8afd2.webp",
+          "width": 1313,
+          "height": 2100,
+          "text": "Back cover. A collage of photographic portraits."
+        }
+      ],
+      "cover": "/assets/images/about-documents/chapters-of-choice/cover-868b1defb3.webp"
     }
   ]
 }

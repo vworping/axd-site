@@ -33,6 +33,7 @@ function library({ reduced = false } = {}) {
     return nodes.get(id);
   };
   get('library-fit').append(new Element('span'));
+  get('library-listening').hidden = true;
   get('library-reader').hidden = true;
   get('library-index').hidden = true;
   document = Object.assign(new Element(), { getElementById: get, createElement: tag => new Element(tag) });
@@ -80,7 +81,7 @@ test('initial opening waits for decoded content and uses only the outer shutter'
 test('research keeps its shelf visible until the incoming page is decoded, then shutters one fixed surface', async () => {
   const page = library();
   await page.get('research-open').emit('click');
-  page.get('library-index').children[0].emit('click'); await settle();
+  page.get('library-cards').children[0].emit('click'); await settle();
   assert.equal(page.get('library-index').hidden, false);
   assert.equal(page.get('library-reader').hidden, true);
   assert.equal(page.effects.length, 0);
@@ -100,7 +101,7 @@ test('research keeps its shelf visible until the incoming page is decoded, then 
 test('closing during a slow preview load cannot reopen the dialog', async () => {
   const page = library();
   await page.get('research-open').emit('click');
-  page.get('library-index').children[0].emit('click'); await settle();
+  page.get('library-cards').children[0].emit('click'); await settle();
   page.get('library-dismiss').emit('click');
   page.pending.get('/conformity.webp')(); await settle();
   assert.equal(page.get('about-library').open, false);
@@ -111,7 +112,7 @@ test('closing during a slow preview load cannot reopen the dialog', async () => 
 test('reduced motion swaps a ready document without shutter effects', async () => {
   const page = library({ reduced: true });
   await page.get('research-open').emit('click');
-  page.get('library-index').children[0].emit('click'); await settle();
+  page.get('library-cards').children[0].emit('click'); await settle();
   page.pending.get('/conformity.webp')(); await settle();
   assert.equal(page.get('library-reader').hidden, false);
   assert.equal(page.effects.length, 0);

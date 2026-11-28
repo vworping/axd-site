@@ -119,6 +119,25 @@ test('retrying a submission after a lost response does not duplicate it', async 
   assert.equal((await readdir(join(directory, 'assets/media/kitchen'))).length, 1);
 });
 
+test('moving a dish preserves its contents, concurrent additions and retry order', async t => {
+  const { post, read } = await setup(t);
+  const add = async title => (await (await post(dish({ title }))).json()).entry;
+  const first = await add('Pasta'), second = await add('Cake'), third = await add('Soup');
+  const move = new FormData();
+  move.set('action', 'move');
+  move.set('entryId', first.id);
+  move.set('before', third.id);
+  const [response, newest] = await Promise.all([post(move), add('Bread')]);
+  assert.equal(response.status, 200);
+  assert.equal((await post(move)).status, 200);
+  assert.deepEqual((await read()).entries, [newest, first, third, second]);
+  move.set('before', '');
+  assert.equal((await post(move)).status, 200);
+  move.set('before', randomUUID());
+  assert.equal((await post(move)).status, 400);
+  assert.deepEqual((await read()).entries, [newest, third, second, first]);
+});
+
 test('cross-origin writes, missing editor tokens, and rebinding hosts cannot change files', async t => {
   const { post, read, handler } = await setup(t);
   for (const headers of [{ Origin: 'https://other.example' }, { 'X-Kitchen-Token': '' }, { Host: 'other.example:6767' }, { 'Sec-Fetch-Site': 'cross-site' }]) {

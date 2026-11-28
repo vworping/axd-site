@@ -42,6 +42,28 @@ export function createKitchenHandler({ directory, origins }) {
     if (data.version !== 1 || !Array.isArray(data.entries)) throw new Error('Invalid kitchen data');
     return data;
   }
+  async function writeCollection(data) {
+    const temporary = `${dataPath}.${randomUUID()}.tmp`;
+    try {
+      await writeFile(temporary, JSON.stringify(data, null, 2) + '\n', { flag: 'wx' });
+      await rename(temporary, dataPath);
+    } catch (error) {
+      await unlink(temporary).catch(() => {});
+      throw error;
+    }
+  }
+  async function move(form) {
+    const data = await read();
+    const id = textField(form, 'entryId', 36, true);
+    const before = textField(form, 'before', 36);
+    const entry = data.entries.find(dish => dish.id === id);
+    const others = data.entries.filter(dish => dish.id !== id);
+    const position = before ? others.findIndex(dish => dish.id === before) : others.length;
+    if (!entry || position < 0) throw new InputError('The dish list has changed. Refresh the editor to choose a position.');
+    others.splice(position, 0, entry);
+    await writeCollection({ ...data, entries: others });
+    return { entries: others };
+  }
   async function save(form) {
     const title = textField(form, 'title', 100, true);
     const description = textField(form, 'description', 20000, true);
@@ -83,7 +105,6 @@ export function createKitchenHandler({ directory, origins }) {
     const entry = { id, submissionId, title, description, kind, createdAt: existing?.createdAt || new Date().toISOString(), media: [...previousMedia.map(item => ({ ...item, alt })), ...uploads.map(upload => upload.media)] };
     if (existing) entry.updatedAt = new Date().toISOString();
     if (ingredients || method) entry.recipe = { ingredients, method };
-    const temporary = `${dataPath}.${randomUUID()}.tmp`;
     const written = [];
     await mkdir(mediaDirectory, { recursive: true });
     try {
@@ -92,10 +113,9 @@ export function createKitchenHandler({ directory, origins }) {
         written.push(upload.path);
       }
       const entries = existing ? data.entries.map(dish => dish.id === id ? entry : dish) : [entry, ...data.entries];
-      await writeFile(temporary, JSON.stringify({ ...data, entries }, null, 2) + '\n', { flag: 'wx' });
-      await rename(temporary, dataPath);
+      await writeCollection({ ...data, entries });
     } catch (error) {
-      await Promise.allSettled([...written, temporary].map(path => unlink(path)));
+      await Promise.allSettled(written.map(path => unlink(path)));
       throw error;
     }
     return entry;
@@ -119,9 +139,10 @@ export function createKitchenHandler({ directory, origins }) {
     let form;
     try { form = await request.formData(); }
     catch { return json({ error: 'The upload could not be read. Please choose the files again.' }, 400); }
-    const pending = writes.then(() => save(form));
+    const moving = form.get('action') === 'move';
+    const pending = writes.then(async () => moving ? move(form) : { entry: await save(form) });
     writes = pending.catch(() => {});
-    try { return json({ entry: await pending }, 201); }
+    try { return json(await pending, moving ? 200 : 201); }
     catch (error) {
       return json({ error: error instanceof InputError ? error.message : 'The dish could not be saved. Your existing collection is unchanged; please try again.' }, error instanceof InputError ? 400 : 500);
     }

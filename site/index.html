@@ -138,25 +138,25 @@
       <section class="connect-section section-pad" id="about" data-section="about" data-route="/about" data-title="Palace: About" data-section-label="About & Say Hello" aria-labelledby="about-title">
         <div class="connect-layout">
           <figure class="portrait-card" role="group" aria-label="Portraits of Andre Weiss">
-            <div class="portrait-frame">
-              <div class="portrait-tabs" role="group" aria-label="More from Andre">
-              <button class="baking-tab about-cv-tab" id="cv-open" type="button" aria-label="Read CV" aria-haspopup="dialog" aria-controls="about-library" hidden>CV</button>
-              <button class="baking-tab about-research-tab" id="research-open" type="button" aria-label="Explore research" aria-haspopup="dialog" aria-controls="about-library" hidden>research</button>
-              <button class="baking-tab" id="baking-open" type="button" aria-label="Kitchen: baking and cooking" aria-haspopup="dialog" aria-controls="baking-dialog" hidden>
-                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 9a4 4 0 0 1-4-4 4 4 0 0 1-4-3 10 10 0 1 0 11 11 4 4 0 0 1-3-4Z"/><path d="m8 7 .01 0M6 13h.01M11 17h.01M14 11h.01M17 16h.01"/></svg>
-                kitchen
-              </button>
-              </div>
-              <button class="portrait-window" id="portrait-open" type="button" aria-label="Expand portrait of Andre Weiss" aria-haspopup="dialog">
-                <span class="portrait-image-stage">
-                  <!-- Portrait derivatives and source mapping: docs/image-sources.json. -->
-                  <img id="about-portrait" src="/assets/images/about/_DSF0655.webp" srcset="/assets/images/about/_DSF0655-small.webp 427w, /assets/images/about/_DSF0655.webp 800w" sizes="(max-width: 700px) 34vw, 35vw" alt="Andre Weiss in a red racing jacket, photographed in falling snow" width="800" height="1200" loading="lazy" decoding="async">
-                </span>
-              </button>
-              <div class="portrait-controls" hidden>
-                <button id="portrait-prev" type="button" aria-label="Previous portrait"><span aria-hidden="true">←</span></button>
-                <span class="portrait-palette" id="portrait-palette" role="img" aria-label="Extracted color palette"></span>
-                <button id="portrait-next" type="button" aria-label="Next portrait"><span aria-hidden="true">→</span></button>
+            <div class="portrait-stack">
+              <nav class="portrait-tabs" aria-label="More from Andre">
+                <a class="baking-tab about-cv-tab" id="cv-open" href="/about?library=cv" aria-label="Read CV" aria-haspopup="dialog" aria-controls="about-library" hidden><span class="tab-symbol" aria-hidden="true">▤</span><span class="tab-label">CV</span></a>
+                <a class="baking-tab about-research-tab" id="research-open" href="/about?library=research" aria-label="Explore research" aria-haspopup="dialog" aria-controls="about-library" hidden><span class="tab-symbol" aria-hidden="true">⚗︎</span><span class="tab-label">research</span></a>
+                <a class="baking-tab about-design-tab" id="art-projects-open" href="/about?library=art-projects" aria-label="Explore art projects" aria-haspopup="dialog" aria-controls="about-library" hidden><span class="tab-symbol" aria-hidden="true">✎</span><span class="tab-label">art projects</span></a>
+                <button class="baking-tab" id="baking-open" type="button" aria-label="Kitchen: baking and cooking" aria-haspopup="dialog" aria-controls="baking-dialog" hidden><span class="tab-symbol" aria-hidden="true">♨︎</span><span class="tab-label">kitchen</span></button>
+              </nav>
+              <div class="portrait-frame">
+                <button class="portrait-window" id="portrait-open" type="button" aria-label="Expand portrait of Andre Weiss" aria-haspopup="dialog">
+                  <span class="portrait-image-stage">
+                    <!-- Portrait derivatives and source mapping: docs/image-sources.json. -->
+                    <img id="about-portrait" src="/assets/images/about/_DSF0655.webp" srcset="/assets/images/about/_DSF0655-small.webp 427w, /assets/images/about/_DSF0655.webp 800w" sizes="(max-width: 700px) 34vw, 35vw" alt="Andre Weiss in a red racing jacket, photographed in falling snow" width="800" height="1200" loading="lazy" decoding="async">
+                  </span>
+                </button>
+                <div class="portrait-controls" hidden>
+                  <button id="portrait-prev" type="button" aria-label="Previous portrait"><span aria-hidden="true">←</span></button>
+                  <span class="portrait-palette" id="portrait-palette" role="img" aria-label="Extracted color palette"></span>
+                  <button id="portrait-next" type="button" aria-label="Next portrait"><span aria-hidden="true">→</span></button>
+                </div>
               </div>
             </div>
             <figcaption class="sr-only" id="portrait-status" aria-live="polite" aria-atomic="true"></figcaption>
@@ -196,7 +196,28 @@
       <button class="library-dismiss" id="library-dismiss" type="button" aria-label="Close document collection"><span aria-hidden="true">×</span></button>
     </div>
     <p id="library-status" class="library-status" role="status" aria-live="polite"></p>
-    <div class="library-index" id="library-index" aria-label="Research documents"></div>
+    <section class="library-shelf" id="library-index" aria-labelledby="library-shelf-title" hidden>
+      <header class="collection-intro">
+        <h3 class="collection-headline" id="library-shelf-title"></h3>
+        <p id="library-shelf-caption"></p>
+        <svg class="collection-underline" viewBox="0 0 220 12" aria-hidden="true" focusable="false"><path d="M3 7Q88 1 214 5M37 10Q131 6 196 9"/></svg>
+      </header>
+      <div class="library-index" id="library-cards"></div>
+    </section>
+    <div class="library-listening" id="library-listening" hidden>
+      <figure class="listening-print">
+        <img src="/assets/media/graphic-design/calling-home.jpg" alt="Yellow Calling Home telephone mounted beside a chain-link fence" loading="lazy" width="500" height="890">
+        <figcaption>
+          <p>I wrote and recorded a personal account of gentrification in Allston for Krystle Brown’s telephone installation. I helped choose its location in Dorchester.</p>
+          <div class="listening-controls" id="library-player" hidden>
+            <button id="library-play" type="button" aria-label="Play recording"><span aria-hidden="true">▶</span></button>
+            <input id="library-seek" type="range" min="0" max="0" value="0" step="0.1" disabled aria-label="Recording position">
+            <span id="library-time">0:00</span>
+          </div>
+          <audio id="library-audio" controls preload="none" aria-label="Andre Weiss on gentrification in Allston" src="/assets/media/graphic-design/calling-home.mp3"></audio>
+        </figcaption>
+      </figure>
+    </div>
     <div class="library-reader" id="library-reader" hidden>
       <p id="library-help" class="sr-only">Scroll to read every page. Pinch or Control-scroll to zoom. Double-click to zoom in or reset. With the document focused, use plus and minus to zoom, and zero to fit.</p>
       <div class="library-viewport" id="library-viewport" tabindex="0" aria-label="Document pages" aria-describedby="library-help" aria-keyshortcuts="+ - 0" title="Pinch or Ctrl-scroll to zoom. Double-click to zoom in or reset.">
@@ -213,19 +234,21 @@
     </div>
   </dialog>
 
-  <dialog class="baking-dialog" id="baking-dialog" aria-labelledby="baking-title" aria-describedby="baking-intro" tabindex="-1">
-    <div class="baking-topbar">
-      <span>A NIBBLE ON THE SIDE</span>
+  <dialog class="baking-dialog" id="baking-dialog" aria-labelledby="kitchen-window-title" aria-describedby="baking-intro" tabindex="-1">
+    <div class="library-topbar">
+      <div class="library-heading">
+        <h2 id="kitchen-window-title">A nibble on the side</h2>
+        <p>Baking &amp; cooking</p>
+      </div>
       <div class="kitchen-actions">
         <button class="baking-dismiss" id="baking-dismiss" type="button" aria-label="Close kitchen"><span aria-hidden="true">×</span></button>
       </div>
     </div>
     <div class="baking-pages" tabindex="0" aria-label="Baking and cooking collection">
-      <header class="baking-heading">
-        <p class="baking-aside">baking + cooking</p>
-        <h2 id="baking-title">Made a little extra<span>.</span></h2>
+      <header class="collection-intro">
+        <h3 class="collection-headline" id="baking-title">Made a little extra<span>.</span></h3>
         <p id="baking-intro">Always yummy. Always shared.</p>
-        <svg class="kitchen-underline" viewBox="0 0 220 12" aria-hidden="true" focusable="false"><path d="M3 7Q88 1 214 5M37 10Q131 6 196 9"/></svg>
+        <svg class="collection-underline" viewBox="0 0 220 12" aria-hidden="true" focusable="false"><path d="M3 7Q88 1 214 5M37 10Q131 6 196 9"/></svg>
       </header>
       <p class="kitchen-status" id="kitchen-status" role="status" aria-live="polite"></p>
       <div class="baking-grid" id="kitchen-grid" aria-label="Dishes from the kitchen">
@@ -257,10 +280,10 @@
   <dialog class="background-dialog" id="background-dialog" aria-labelledby="background-title" tabindex="-1">
     <div class="background-heading"><h2 id="background-title">A little more background.</h2><button type="button" class="dismiss-button" id="background-dismiss" aria-label="Dismiss background"><span aria-hidden="true">×</span></button></div>
     <dl class="background-timeline" id="background-timeline" tabindex="0" aria-label="Experience timeline">
-      <div><dt>2026 — NOW</dt><dd><h3>Operations Lead, Product Strategy &amp; Marketing (part-time)</h3><p>ATLA Innovations</p></dd></div>
-      <div><dt>2021 — NOW</dt><dd><h3>Freelance Photographer &amp; Visual Designer</h3><p>Converse, ICA, City of Boston &amp; community projects</p></dd></div>
-      <div><dt>2023 — 2025</dt><dd><h3>Research Data Operations Lead</h3><p>Boston University · Quantitative Psychopathology Lab</p></dd></div>
-      <div><dt>2024 — 2025</dt><dd><h3>Organic Chemistry Teaching Assistant</h3><p>Boston University</p></dd></div>
+      <div><dt>2026 — NOW</dt><dd><h3>Co-Founder; Chief Operating and Creative Officer (Part-Time)</h3><p>ATLA Innovations</p></dd></div>
+      <div><dt>2021 — NOW</dt><dd><h3>Freelance Photographer, Visual Designer &amp; Creative Technologist</h3><p>Converse, ICA, City of Boston &amp; community projects</p></dd></div>
+      <div><dt>2023 — 2025</dt><dd><h3>Research Data Operations Analyst</h3><p>Boston University · Quantitative Psychopathology Lab</p></dd></div>
+      <div><dt>2024 — 2025</dt><dd><h3>Undergraduate Teaching Assistant, Organic Chemistry</h3><p>Boston University</p></dd></div>
       <div><dt>2022 — 2023</dt><dd><h3>Assistant Program Director</h3><p>One Bead</p></dd></div>
       <div><dt>2021</dt><dd><h3>Photography Program Coordinator</h3><p>Teen Empowerment</p></dd></div>
     </dl>
@@ -275,7 +298,7 @@
         <div class="gallery-controls"><button class="gallery-step" type="button" id="gallery-prev" aria-label="Previous photograph">Previous</button><span class="gallery-count" id="gallery-count" aria-live="polite" aria-atomic="true"></span><button class="gallery-step" type="button" id="gallery-next" aria-label="Next photograph">Next</button></div>
         <div class="gallery-thumbnails" id="gallery-thumbnails" aria-label="Project photographs"></div>
       </div>
-      <div class="dialog-story"><p class="section-label" id="dialog-meta"></p><h2 id="dialog-title"></h2><p class="dialog-summary" id="dialog-summary"></p><div class="dialog-palette-wrap"><span>COLOR STUDY</span><div class="dialog-palette" id="dialog-palette" role="img" aria-label="Palette extracted from this project"></div></div><div id="dialog-body"></div><div class="project-links" id="dialog-links"></div><dl class="project-facts" id="dialog-facts"></dl></div>
+      <div class="dialog-story"><p class="section-label" id="dialog-meta"></p><h2 id="dialog-title"></h2><p class="dialog-summary" id="dialog-summary"></p><div class="dialog-palette-wrap"><span>COLOR STUDY</span><div class="dialog-palette" id="dialog-palette" role="img" aria-label="Palette extracted from this project"></div></div><div id="dialog-body"></div><p id="converse-certificate-link" hidden><a id="converse-certificate-open" href="/about?library=converse-certificate" aria-haspopup="dialog" aria-controls="about-library">Certificate for Converse All Star Participation</a></p><div class="project-links" id="dialog-links"></div><dl class="project-facts" id="dialog-facts"></dl></div>
     </div>
   </dialog>
 

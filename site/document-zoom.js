@@ -73,6 +73,7 @@
     viewport.addEventListener('gestureend', () => { gesture = null; });
     viewport.addEventListener('pointerdown', event => {
       if (!enabled() || event.pointerType !== 'mouse' || event.button !== 0) return;
+      if (event.target?.closest('a')) return;
       viewport.focus({ preventScroll: true });
       if (scale <= 1.01) return;
       event.preventDefault();
