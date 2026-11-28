@@ -912,12 +912,8 @@ html[data-input="pointer"] :focus { outline: none !important; }
 .connect-footer .motion-controls { flex: 0 0 auto; justify-content: flex-end; gap: 18px; }
 .connect-footer .motion-controls button { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 8px 0; font-size: .6875rem; white-space: nowrap; }
 .connect-footer .motion-controls button[hidden] { display: none; }
-@media (max-width: 700px), (orientation: landscape) and (max-height: 600px) and (hover: none) and (pointer: coarse) {
- .connect-footer { top: 4px; }
-}
-
 @media (max-width: 700px) and (orientation: portrait) {
- .horizontal-layout .connect-section { padding-block: clamp(12px, 2dvh, 20px) clamp(16px, calc(12dvh - 66px), 32px); gap: 4px; }
+ .horizontal-layout .connect-section { padding-block: clamp(12px, 2dvh, 20px) 6px; gap: 4px; }
  .connect-layout {
   --about-row-gap: clamp(6px, 1.2cqh, 14px);
   flex: 1 0 auto;
@@ -975,7 +971,8 @@ html[data-input="pointer"] :focus { outline: none !important; }
  .connect-socials { margin: 0; }
 }
 @media (orientation: landscape) and (max-height: 600px) and (hover: none) and (pointer: coarse) {
- .horizontal-layout .connect-section { gap: 0; padding-bottom: 18px; }
+ .horizontal-layout .connect-section { gap: 0; padding-bottom: 10px; }
+ .connect-footer { top: 8px; }
 }
 
 /* Overflow reserves a footer for the cue. Hiding the cue at the end of the list
