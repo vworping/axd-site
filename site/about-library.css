@@ -17,13 +17,21 @@
   .portrait-tabs .baking-tab { flex: 1 1 44px; max-width: 44px; padding-inline: 0; }
 }
 @media (max-width: 700px), (orientation: landscape) and (max-height: 600px) {
+  .portrait-card { --tab-extension: 30px; padding-right: calc(var(--tab-extension) + 2px); }
+  .portrait-tabs {
+    position: absolute;
+    top: 3px;
+    left: calc(100% + var(--tab-extension));
+    width: min(176px, calc(100% - 6px));
+    margin: 0;
+    transform: rotate(90deg);
+    transform-origin: top left;
+  }
   .portrait-tabs .tab-label { display: none; }
-  .portrait-tabs .baking-tab { flex: 1 1 44px; max-width: 44px; padding-inline: 0; }
+  .portrait-tabs .baking-tab { flex: 1; padding: 0 0 10px; }
+  .portrait-tabs .tab-symbol { transform: rotate(-90deg); }
 }
 
-@media (orientation: landscape) and (max-height: 600px) {
-  .portrait-frame { --portrait-image-height: clamp(96px, min(calc(100cqh - 100px), calc(100dvh - 230px)), 250px); }
-}
 
 .about-library { --library-gutter: var(--about-window-gutter); position: fixed; width: var(--about-window-width); height: var(--about-window-height); max-width: none; max-height: var(--about-window-height); margin: auto; padding: 0; border: 1px solid #74665b; overflow: hidden; background: #302c29; color: #f0e8dc; color-scheme: dark; box-shadow: 0 24px 100px #0b111880; }
 .about-library[open] { display: flex; flex-direction: column; }

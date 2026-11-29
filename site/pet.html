@@ -37,12 +37,12 @@
   </header>
   <main id="story" class="wrap">
     <section class="pet-intro" aria-labelledby="pet-title">
-      <div class="pet-intro-copy"><p class="eyebrow">2026 / PERSONAL ENGAGEMENT TOOL</p><h1 id="pet-title">[pet.]</h1><div class="pet-intro-links project-intro-actions"><a href="#pet-os">Meet the prototype ↓</a><a href="#pet-build">The build &amp; what’s next ↓</a></div><p class="lead">A small device.<br> A more memorable hello.</p></div>
+      <div class="pet-intro-copy"><p class="eyebrow">2026 / PERSONAL ENGAGEMENT TOOL</p><h1 id="pet-title">[pet.]</h1><div class="pet-intro-links project-intro-actions"><a href="#pet-os">Meet the prototype ↓</a><a href="#pet-build">The build &amp; what’s next ↓</a></div><p class="lead">A portfolio I could<br>hand someone.</p></div>
       <figure class="pet-intro-device"><a class="pet-screen-link" href="#pet-os" aria-label="Try the interactive PET prototype"><img src="assets/images/pet/os-home.png" width="1088" height="637" alt="The current PET home screen, with a greeting and project shortcuts." fetchpriority="high"></a></figure>
     </section>
 
     <section class="os-section pet-live" id="pet-os" aria-labelledby="os-title">
-      <div class="section-heading"><div><h2 id="os-title">Go ahead. Say hello.</h2><p class="os-note">Tap the screen, or use <strong>Try Hello</strong> below for a guided introduction. <strong>Reset</strong> starts again.</p></div><button type="button" id="motion-toggle" aria-pressed="false" hidden>Pause motion</button></div>
+      <div class="section-heading"><div><h2 id="os-title">Go ahead. Say hello.</h2><p class="os-note">Tap to explore or use <strong>Try Hello</strong>. Phone replies and card taps are simulated. <strong>Reset</strong> starts over.</p></div><button type="button" id="motion-toggle" aria-pressed="false" hidden>Pause motion</button></div>
       <iframe id="os-preview" src="pet-preview/index.html" title="Interactive PET OS preview" loading="eager"></iframe>
     </section>
 
@@ -50,19 +50,19 @@
       <section class="case-section case-opening" aria-labelledby="why-title">
         <p class="case-label">01 / Why PET exists</p>
         <div class="case-split">
-          <h2 id="why-title" class="case-statement">A project to show.<br>A hello to remember.</h2>
-          <div class="case-copy"><p>I wanted to share what I’m making while talking to someone in person. PET puts the work in the conversation.</p>
-            <dl class="case-notes case-compact-notes"><div><dt>Today</dt><dd>A working touch-display prototype, a phone-based Hello flow, and tested NFC card links.</dd></div><div><dt>The possibility</dt><dd>A portable portfolio paired with customizable cards that remember how we met.</dd></div></dl>
+          <h2 id="why-title" class="case-statement">What can I show you<br>while we’re talking?</h2>
+          <div class="case-copy"><p>I wanted to put a photograph between us while I was there to tell its story. That’s where PET began.</p>
+            <dl class="case-notes case-compact-notes"><div><dt>Today</dt><dd>I can show you my work on the touchscreen, open Hello, and save our introduction to a card link.</dd></div><div><dt>The possibility</dt><dd>What could a card hold that would bring you back to what we talked about?</dd></div></dl>
           </div>
         </div>
-        <ol class="pet-exchange" aria-label="The Hello interaction"><li><span>On PET</span><strong>Open Hello.</strong></li><li><span>On your phone</span><strong>Scan. Introduce yourself.</strong></li><li><span>On the NFC card</span><strong>Carry the context forward.</strong></li></ol>
+        <ol class="pet-exchange" aria-label="The Hello interaction"><li><span>On PET</span><strong>Open Hello.</strong></li><li><span>On your phone</span><strong>Scan. Introduce yourself.</strong></li><li><span>On the NFC card</span><strong>Revisit our conversation.</strong></li></ol>
       </section>
 
       <section class="case-section" aria-labelledby="interaction-design-title">
         <p class="case-label">02 / Designing the interaction</p>
-        <h2 id="interaction-design-title" class="case-statement">Small screen.<br>Deliberate choices.</h2>
+        <h2 id="interaction-design-title" class="case-statement">Finding room<br>for a greeting.</h2>
         <div class="pet-design-row" data-study-switch data-view="landscape">
-          <div class="case-copy"><h3>Room for the work.</h3><p>Landscape gives projects and useful information room beside the greeting. A vertical layout stacks the same conversation into a narrower space.</p>
+          <div class="case-copy"><h3>Room for the work.</h3><p>I kept my name beside the greeting and put my projects in the row below. In the portrait study, all three stack vertically.</p>
             <fieldset class="study-switch"><legend class="sr-only">Compare screen orientation</legend><label><input type="radio" name="pet-orientation" value="landscape" checked><span>Landscape</span></label><label><input type="radio" name="pet-orientation" value="portrait"><span>Portrait</span></label></fieldset>
             <p class="case-caption">Layout comparison · portrait is a concept.</p>
           </div>
@@ -75,14 +75,14 @@
           </figure>
         </div>
         <div class="pet-design-row pet-display-row" data-study-switch data-view="color">
-          <div class="case-copy"><h3>Does a photograph need full color?</h3><p>Photography first drew me to a color LCD. But composition can hold its own in monochrome—opening a different display direction.</p>
+          <div class="case-copy"><h3>Does a photograph need full color?</h3><p>I chose a color LCD for my photographs. In grayscale I find myself looking at the shape of a face or the edge of a shadow.</p>
             <fieldset class="study-switch"><legend class="sr-only">Compare display treatments</legend><label><input type="radio" name="pet-display" value="color" checked><span>Color</span></label><label><input type="radio" name="pet-display" value="mono"><span>Monochrome</span></label></fieldset>
-            <p class="case-caption">A visual study, not an e-ink simulation.</p>
+            <p class="case-caption">A grayscale study on the same screen.</p>
           </div>
           <figure class="pet-screen-study pet-display-study"><img src="assets/images/pet/os-photography.png" width="1088" height="637" loading="lazy" alt="Current PET photography screen, showing four photographs and their color palettes."><figcaption>Current OS / the same photographs in another light.</figcaption></figure>
         </div>
         <div class="pet-nfc-note" data-nfc-card data-side="front" data-tag="ready">
-          <div class="case-copy"><h3>Let the card be the point of contact.</h3><p>The <a class="case-inline-link" href="https://www.nxp.com/docs/en/data-sheet/MFRC522.pdf" target="_blank" rel="noopener noreferrer">RC522</a> reads and writes tags; it doesn’t act as a phone-tappable card. A QR starts the introduction. The finished card becomes the tap point.</p><p>Each card opens a personal greeting and, with permission, the topic we connected over. A reminder of our conversation.</p>
+          <div class="case-copy"><h3>What goes on the card?</h3><p>I wired an <a class="case-inline-link" href="https://www.nxp.com/docs/en/data-sheet/MFRC522.pdf" target="_blank" rel="noopener noreferrer">RC522</a> reader to PET. Your phone scans a QR code to start our introduction. I use the reader to write a link to the sticker on your card.</p><p>Anyone with the link can open the page. You choose whether your name appears in the greeting and whether to share our topic.</p>
             <div class="pet-card-actions"><button type="button" data-nfc-place>Place the NFC tag ↘</button><button type="button" data-nfc-flip>See the back ↻</button></div>
             <p class="sr-only" data-nfc-status role="status" aria-live="polite"></p>
           </div>
@@ -99,22 +99,22 @@
 
       <section class="case-section" id="pet-build" aria-labelledby="build-title">
         <p class="case-label">03 / Building the prototype</p>
-        <div class="case-split"><h2 id="build-title" class="case-statement">Learning across<br>screens, wires, and a shell.</h2><div class="case-copy"><p>My first ESP project: HTML/CSS to try the screens, AI coding help for firmware, then wiring the NFC reader, testing card links, and revising the case in CAD.</p></div></div>
+        <div class="case-split"><h2 id="build-title" class="case-statement">Getting the electronics<br>into the shell.</h2><div class="case-copy"><p>This was my first ESP project. I tried the screens in a browser, used AI coding help with the firmware, and fitted the reader and battery behind the display.</p></div></div>
         <div class="device-gallery pet-build-gallery" aria-label="Enclosure design and printed prototype">
           <div class="pet-build-study">
             <figure class="device-print"><div class="paper">
-              <button type="button" class="image-button" data-gallery="device" data-title="The enclosure" data-description="Rendered from the final enclosure meshes with the current OS. The two views show the power switch and USB-C, SD, and service-button openings. Revised backing and switch still need a physical fit check." aria-label="Enlarge the final enclosure CAD render" disabled><img src="assets/images/pet/enclosure-final.webp" width="1800" height="825" alt="Front and rear CAD views of PET: centered rear AXD and NFC artwork, a side power switch, USB-C, SD, and two service-button openings." loading="lazy"></button>
+              <button type="button" class="image-button" data-gallery="device" data-title="The enclosure" data-description="Rendered from the final enclosure meshes with the current OS. The two views show the power switch and USB-C, SD, and service-button openings. The longer switch missed the lever in the print. The revised backing still needs a fit check." aria-label="Enlarge the final enclosure CAD render" disabled><img src="assets/images/pet/enclosure-final.webp" width="1800" height="825" alt="Front and rear CAD views of PET: centered rear AXD and NFC artwork, a side power switch, USB-C, SD, and two service-button openings." loading="lazy"></button>
               <figcaption>The enclosure / CAD</figcaption>
             </div></figure>
-            <details class="case-detail pet-hardware"><summary>Inside the build</summary><div class="case-detail-content"><p><strong>138 × 96 × 22.4 mm.</strong> The shell has been printed. This render uses the final CAD geometry with the current OS on screen.</p><p>The tighter backing and longer switch are CAD-checked revisions; their physical fit still needs testing.</p><p class="parts"><a href="https://www.amazon.com/dp/B0DD7N19FT" target="_blank" rel="noopener noreferrer">Waveshare touch display ↗</a><a href="https://www.amazon.com/dp/B0H8CGVYVV" target="_blank" rel="noopener noreferrer">RC522 NFC reader ↗</a><a href="https://www.amazon.com/dp/B0FT3C1WRP" target="_blank" rel="noopener noreferrer">3.7 V LiPo battery ↗</a><a href="https://www.amazon.com/dp/B0FXG1F7KD" target="_blank" rel="noopener noreferrer">Transparent NTAG213 stickers ↗</a></p></div></details>
+            <details class="case-detail pet-hardware"><summary>Inside the build</summary><div class="case-detail-content"><p><strong>138 × 96 × 22.4 mm.</strong> I printed the black shell. The render shows the case from the front and back, with the current OS on screen.</p><p>The tighter backing still needs a fit check. The longer switch missed the lever and was too tall for the slot.</p><p class="parts"><a href="https://www.amazon.com/dp/B0DD7N19FT" target="_blank" rel="noopener noreferrer">Waveshare touch display ↗</a><a href="https://www.amazon.com/dp/B0H8CGVYVV" target="_blank" rel="noopener noreferrer">RC522 NFC reader ↗</a><a href="https://www.amazon.com/dp/B0FT3C1WRP" target="_blank" rel="noopener noreferrer">3.7 V LiPo battery ↗</a><a href="https://www.amazon.com/dp/B0FXG1F7KD" target="_blank" rel="noopener noreferrer">Transparent NTAG213 stickers ↗</a></p></div></details>
           </div>
           <div class="pet-build-study pet-prototype-photos" data-pet-photos>
             <figure class="device-print" data-pet-photo><div class="paper">
-              <button type="button" class="image-button study-photo-window" data-gallery="device" data-title="The printed prototype / front" data-description="The physical enclosure and working display, photographed during development." aria-label="Enlarge the front of the printed prototype" disabled><img src="assets/images/pet/enclosure-front.webp" width="1400" height="1050" alt="The real black PET enclosure on a wooden table, with the working home screen." loading="lazy"></button>
+              <button type="button" class="image-button study-photo-window" data-gallery="device" data-title="The printed prototype / front" data-description="My printed prototype, powered on. The five-inch touchscreen sits in the black shell." aria-label="Enlarge the front of the printed prototype" disabled><img src="assets/images/pet/enclosure-front.webp" width="1400" height="1050" alt="The real black PET enclosure on a wooden table, with the working home screen." loading="lazy"></button>
               <figcaption><button type="button" data-prototype-step="-1" aria-label="Previous prototype photograph">←</button><span>Printed prototype / front</span><button type="button" data-prototype-step="1" aria-label="Next prototype photograph">→</button></figcaption>
             </div></figure>
             <figure class="device-print" data-pet-photo hidden><div class="paper">
-              <button type="button" class="image-button study-photo-window" data-gallery="device" data-title="The printed prototype / back" data-description="The physical black backing, with white AXD and NFC graphics." aria-label="Enlarge the back of the printed prototype" disabled><img src="assets/images/pet/enclosure-back.webp" width="1400" height="1050" alt="The rear of the real black PET enclosure, with white AXD lettering and the NFC symbol." loading="lazy"></button>
+              <button type="button" class="image-button study-photo-window" data-gallery="device" data-title="The printed prototype / back" data-description="The NFC mark on the printed backing shows where to hold a card." aria-label="Enlarge the back of the printed prototype" disabled><img src="assets/images/pet/enclosure-back.webp" width="1400" height="1050" alt="The rear of the real black PET enclosure, with white AXD lettering and the NFC symbol." loading="lazy"></button>
               <figcaption><button type="button" data-prototype-step="-1" aria-label="Previous prototype photograph">←</button><span>Printed prototype / back</span><button type="button" data-prototype-step="1" aria-label="Next prototype photograph">→</button></figcaption>
             </div></figure>
             <p class="sr-only" data-prototype-status role="status" aria-live="polite"></p>
@@ -124,9 +124,9 @@
 
       <section class="case-section case-field" aria-labelledby="field-title">
         <p class="case-label">04 / Testing in the field</p>
-        <div class="case-split"><h2 id="field-title" class="case-statement">What happens when<br>everyone says hello?</h2><div class="case-copy"><p>Peer testing and a demo at an Accenture networking event brought PET into real conversations. Simultaneous introductions exposed an unfinished interaction.</p></div></div>
-        <dl class="case-sequence"><div><dt>Observation</dt><dd>Several hellos can arrive at once.</dd></div><div><dt>Design implication</dt><dd>Each person needs a clear acknowledgment.</dd></div><div><dt>Open question</dt><dd>How do we keep every exchange distinct?</dd></div></dl>
-        <div class="pet-next" id="pet-v2"><h3 id="v2-title">Working toward V2.</h3><p>Development hasn’t started. Display choice, card design, and concurrent hellos remain open.</p><a class="case-return" href="#pet-os">Try the current prototype ↑</a></div>
+        <div class="case-split"><h2 id="field-title" class="case-statement">What happens when<br>everyone says hello?</h2><div class="case-copy"><p>I tried PET with peers and took it to an Accenture networking event. I’d designed Hello around one person, one topic, and one card. At the event, several people could scan at once.</p></div></div>
+        <dl class="case-sequence"><div><dt>Observation</dt><dd>Several hellos can arrive at once.</dd></div><div><dt>What I noticed</dt><dd>Each guest needs to know their hello reached me.</dd></div><div><dt>Open question</dt><dd>How do I know which card belongs to whom?</dd></div></dl>
+        <div class="pet-next" id="pet-v2"><h3 id="v2-title">Working toward V2.</h3><p>I haven’t started V2. I’d like to try another display, a revised card, and a hello for two people at once.</p><a class="case-return" href="#pet-os">Try the current prototype ↑</a></div>
       </section>
     </div>
   </main>
