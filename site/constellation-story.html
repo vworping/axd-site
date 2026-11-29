@@ -2,8 +2,8 @@
   <section class="case-section case-opening" aria-labelledby="project-story-title">
     <p class="case-label">01 / The question</p>
     <div class="case-split">
-      <h2 id="project-story-title" class="case-statement">Different photographs.<br>A shared sense of color?</h2>
-      <div class="case-copy"><p>I kept noticing dark tones in my photography. Were there color relationships I couldn’t immediately see?</p><p>A question explored through 150 photographs, made between 2020 and 2025.</p></div>
+      <h2 id="project-story-title" class="case-statement">Six years of portraits.<br>Which colors return?</h2>
+      <div class="case-copy"><p>I kept noticing how often I came back to dark tones. What else was I repeating without knowing it?</p><p>I chose 25 portraits from each year, 2020 to 2025. That gave me 150.</p></div>
     </div>
   </section>
 
@@ -26,12 +26,12 @@
         <button type="button" class="palette-explore" data-guess-explore hidden>Explore this photograph’s closest palettes ↗</button>
       </div>
     </div>
-    <details class="case-detail"><summary>How five colors become a comparison</summary><div class="case-detail-content"><p>The width of each band represents its share of sampled pixels. Those pixels are grouped into five colors in <a class="case-inline-link" href="https://cie.co.at/eilvterm/17-23-076" target="_blank" rel="noopener noreferrer">CIELAB ↗</a>, which approximates perceived color differences. The extraction filters extreme shadows and highlights when enough pixels remain, so the bar describes that retained sample.</p><p>A palette keeps the colors and their proportions, but loses their positions in the photograph. There is no meaningful “first color”: Wasserstein distance compares these weighted distributions, allowing one color’s share to match across several others.</p></div></details>
+    <details class="case-detail"><summary>How five colors become a comparison</summary><div class="case-detail-content"><p>I sample pixels from each photograph and group similar colors into five swatches in <a class="case-inline-link" href="https://cie.co.at/eilvterm/17-23-076" target="_blank" rel="noopener noreferrer">CIELAB ↗</a>. When enough pixels remain, I leave out the deepest shadows and brightest highlights. Each swatch is as wide as its share of the pixels I kept.</p><p>In 9578 / 2025, pixels from the blue wall and jacket can end up in the same swatch. Transport, or Wasserstein distance, lets a wide band of blue in one photograph match two narrower blues in another.</p></div></details>
   </section>
 
   <section class="case-section" aria-labelledby="tradeoffs-title">
-    <p class="case-label">03 / The extraction changes the relationship</p>
-    <div class="case-split"><h2 id="tradeoffs-title" class="case-statement">The pixels you keep<br>change the match.</h2><div class="case-copy"><p>Wasserstein comparisons felt more interpretable during experimentation. But the extraction mattered too: filtering extreme shadows made this dark image match a bright one.</p></div></div>
+    <p class="case-label">03 / A closer look at one match</p>
+    <div class="case-split"><h2 id="tradeoffs-title" class="case-statement">Where did the white<br>background go?</h2><div class="case-copy"><p>The closest match for my night portrait (9536 / 2025) was a figure against white (5546 / 2021). Which pixels had I left out?</p></div></div>
     <div class="extraction-study" data-study-switch data-view="filtered">
       <fieldset class="study-switch"><legend>Follow-up extraction experiment</legend><label><input type="radio" name="extraction" value="filtered" checked><span>Extremes filtered</span></label><label><input type="radio" name="extraction" value="retained"><span>Extremes retained</span></label></fieldset>
       <div class="extraction-pair">
@@ -42,28 +42,28 @@
         </div>
       </div>
       <p class="sr-only" data-extraction-status role="status"></p>
-      <p class="case-caption">Keeping shadows and highlights changed the closest match. One diagnostic example—not proof that every match improved. The map above retains the original extraction.</p>
+      <p class="case-caption">Keeping the shadows and highlights brought up 6063 / 2024, a dark interior with a blue seat. The map above still uses the original palettes.</p>
     </div>
-    <details class="case-detail"><summary>What changed, and what didn’t</summary><div class="case-detail-content"><p>The audit kept five CIELAB colors and Transport comparison, then re-extracted palettes without brightness clipping. A paired control used the same sampled pixels; neither variant filtered skin tones.</p><p>Separately, “Matched weighted” pairs colors one-to-one. Transport allows split matches and accounts for changes in proportions. Both remain available in the map.</p></div></details>
+    <details class="case-detail"><summary>How I checked this match</summary><div class="case-detail-content"><p>I drew one pixel sample per photograph and made two palettes from it, one with the lightness filter and one without. I kept the five clusters and the Transport comparison the same.</p><p>With the filter on, 5546 / 2021 ranked second in this check. With the extremes back in, it fell to 136th out of 149 possible matches.</p></div></details>
   </section>
 
   <section class="case-section case-observations" aria-labelledby="observations-title">
     <p class="case-label">04 / Observations</p>
-    <div class="case-split"><h2 id="observations-title" class="case-statement">Recurring tones.<br>An open interpretation.</h2><div class="case-copy"><p>Darker palettes and red- and blue-oriented colors recurred. A distribution analysis added a nuance: five extracted colors often describe variations of one hue, or mostly neutrals.</p><p class="case-emphasis">Patterns worth exploring. Not a definitive photographic signature.</p></div></div>
+    <div class="case-split"><h2 id="observations-title" class="case-statement">Which palettes<br>do I keep making?</h2><div class="case-copy"><p>In the bathroom portrait (9578 / 2025), all five swatches read as blue. I found 60 portraits whose swatches stayed close to one hue. Another 46 drew mostly on neutrals.</p><p class="case-emphasis">Would I see the same pattern in another set of portraits?</p></div></div>
     <div class="case-distribution" data-analysis-examples><!-- STUDY_DISTRIBUTION --></div>
-    <p class="case-caption">Exploratory labels for these 150 photographs, based on palette weights and hue families. Changing the thresholds can change the labels.</p>
-    <details class="case-detail"><summary>How to read these categories</summary><div class="case-detail-content"><p>“Single-hue distributed” describes colors spread across several clusters but concentrated in a hue family or closely aligned hues. “Neutral dominated” requires at least 65% neutral weight, after checking for a single cluster with at least 70% weight.</p><p>The remaining categories describe balanced mixtures, two-family palettes, or dominance by one extracted cluster. Each photograph receives one label; these are descriptive rules, not validated aesthetic judgments.</p></div></details>
+    <p class="case-caption">I chose these boundaries by looking at hue families and swatch widths. Moving a cutoff can put the same portrait in a different group.</p>
+    <details class="case-detail"><summary>How to read these categories</summary><div class="case-detail-content"><p>I call a palette “single-hue distributed” when several swatches stay close to one hue. For “neutral dominated,” at least 65% of the strip has to be close to gray, and no single swatch can reach 70%.</p><p>One swatch fills 68% of the strip in 5546 / 2021 and 74% in 6724 / 2024. You can see what my 70% cutoff does by looking at the two portraits on either side of it.</p></div></details>
   </section>
 
   <section class="case-section case-future" aria-labelledby="relationships-title">
     <p class="case-label">05 / From exploration to possibility</p>
     <div class="case-split">
-      <h2 id="relationships-title" class="case-statement">The map invites exploration.<br>The palettes make the comparison.</h2>
-      <div class="case-copy"><p>t-SNE, UMAP, and MDS offer different approximate views. Nearby points needn’t have equally close original color distances.</p><p>“Closest palettes” uses the underlying comparisons, not the distance between points on screen.</p><a class="case-return" href="#explorer">Explore the layouts ↑</a></div>
+      <h2 id="relationships-title" class="case-statement">How close are two dots?<br>How close are their colors?</h2>
+      <div class="case-copy"><p>I use t-SNE to browse. Switch to UMAP or MDS and the same portraits move, even though their palettes stay the same.</p><p>For the three “Closest palettes” cards, I go back to the distances between the palettes themselves.</p><a class="case-return" href="#explorer">Explore the layouts ↑</a></div>
     </div>
     <div class="case-possibilities">
-      <div><p class="case-status">Potential applications</p><h3>Start with the map.<br>Follow a color connection.</h3></div>
-      <div class="case-copy"><p>A related photograph could become the start of a sequence, a mood, or a new direction for an edit.</p><dl class="case-notes"><div><dt>Curate a collection.</dt><dd>Explore a neighborhood of photographs, compare their palettes, then choose by subject, composition, and story.</dd></div><div><dt>Find a starting point for a brief.</dt><dd>A future version could use a design palette to find a way into the map and narrow a selection for an editorial, website, or campaign.</dd></div></dl><p class="case-caption">Possibilities to test: does color similarity help make a selection, and when does it miss the mood?</p></div>
+      <div><p class="case-status">Potential applications</p><h3>Start with a color.<br>See what belongs together.</h3></div>
+      <div class="case-copy"><p>A color I keep coming back to in one photograph could give me a place to start an edit.</p><dl class="case-notes"><div><dt>Build a sequence.</dt><dd>I could lay out a few nearby photographs and see how the subject, light, or gesture carries from one frame to the next.</dd></div><div><dt>Work from a brief.</dt><dd>I’d like to try starting with the colors in a design brief. Which photographs would I pull for a website, an editorial, or a campaign?</dd></div></dl><p class="case-caption">When would a similar palette help me find the right mood? When would I choose something else?</p></div>
     </div>
   </section>
 </div>

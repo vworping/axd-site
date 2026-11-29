@@ -6,7 +6,7 @@ window.PROJECTS = [
     "meta": "Converse / ICA",
     "year": "2022",
     "role": "Photography, process documentation, artist collaboration",
-    "description": "Photographed Abel Teclemariam's East Coast All-Star jersey process for Converse through an ICA teen creative pathway.",
+    "description": "I photographed Cambridge artist Abel Teclemariam as he designed the East Coast All-Star jersey for Converse.",
     "tags": [
       "creative process",
       "visual storytelling",
@@ -112,11 +112,11 @@ window.PROJECTS = [
     "wash": "#302b33",
     "caseStudy": {
       "title": "Converse All-Star Creative",
-      "summary": "Photography, creative coordination, and visual storytelling inside an artist-led jersey process.",
+      "summary": "I worked alongside Abel Teclemariam and photographed the East Coast jersey as it took shape.",
       "body": [
-        "At the end of high school, the Institute of Contemporary Art connected me with Converse to document the creation of the East Coast team's jersey for the Celebrity All-Star Basketball Game. Cambridge-based artist Abel Teclemariam was designing the jersey, and my job was to capture the process while working directly alongside him and the team around him.",
-        "I was inside the creative process, adapting in real time to a live collaborative environment and helping shape how the story got told.",
-        "The project later led to my selection for Converse's All-Star creative community, opening the door to ongoing projects and mentorship."
+        "Near the end of high school, the Institute of Contemporary Art connected me with Converse. Cambridge artist Abel Teclemariam was designing the East Coast team’s jersey for the Celebrity All-Star Basketball Game. I joined Abel and the team around him to photograph how the design came together.",
+        "I wanted the photographs to show something of Abel at work. Being there with him meant I could follow the design as it was taking shape.",
+        "After the project, Converse invited me to join its All-Star creative community. I stayed involved through other projects and mentorship."
       ],
       "facts": [
         {
@@ -149,7 +149,7 @@ window.PROJECTS = [
     "meta": "ICA / City of Boston",
     "year": "2026",
     "role": "Headshot photography, participant coordination, image delivery",
-    "description": "Coordinated and photographed professional headshots for young people connecting with employers and youth resources at a City of Boston career event.",
+    "description": "I worked with the ICA and the City of Boston to give young people at a career event a portrait they could use for a profile or job application.",
     "tags": [
       "headshots",
       "career access",
@@ -255,17 +255,12 @@ window.PROJECTS = [
     "wash": "#b38d67",
     "caseStudy": {
       "title": "ICA x City of Boston Headshots",
-      "summary": "A headshot station for youth and young adults navigating work, resources, and first professional impressions.",
-      "links": [
-        {
-          "label": "View more portraits on Google Drive",
-          "url": "https://drive.google.com/drive/folders/1luqL2aOkXu6qTk9IWoEJnFsTswF0gINZ?usp=sharing"
-        }
-      ],
+      "summary": "Young people could stop for a headshot between meeting employers and taking a workshop.",
+      "links": [],
       "body": [
-        "The ICA and City of Boston brought youth and young adults into a free career-focused event with employers, workshops, resources, performances, food, raffles, and giveaways. Inside that larger environment, I helped coordinate a headshot station so participants could leave with a useful image for applications, profiles, and future opportunities.",
-        "I worked with ICA Teen Director Betsy Gibbons on the headshot flow and the later dispersal of images. The project asked for more than a clean portrait; it required making a quick, public setup feel calm enough for people to step in, be seen, and leave with something practical.",
-        "The image set follows Nurys S., Daphnee F., Elka G., and Jasmine T. with a friend across the numbered files, turning a resource table into a compact portrait archive."
+        "The ICA and the City of Boston held a free career event where young people could meet employers, take a workshop, or find out about local resources. I was there to make portraits. Someone coming in to talk about a job could also leave with a photograph to use when they applied.",
+        "I worked with Betsy Gibbons, the ICA’s Teen Director, on getting people through the headshot station and getting their pictures back to them afterward. In a busy room, I wanted each person to have a moment to settle in before I took their photograph.",
+        "These portraits are of Nurys S., Daphnee F., Elka G., and Jasmine T. with a friend. In photograph 01 / 2026, there’s room in the frame for a big brown dog, too."
       ],
       "facts": [
         {
@@ -298,7 +293,7 @@ window.PROJECTS = [
     "meta": "City of Boston MOIA",
     "year": "2022",
     "role": "Event photography, staff coordination, image export",
-    "description": "Photographed the Immigrants Lead Boston graduation for MOIA's 2022 cohort of local immigrant residents completing a civic leadership program.",
+    "description": "I photographed Boston residents graduating from Immigrants Lead Boston, a program for people taking on leadership roles in their communities.",
     "tags": [
       "civic leadership",
       "community",
@@ -404,11 +399,11 @@ window.PROJECTS = [
     "wash": "#41445d",
     "caseStudy": {
       "title": "Immigrants Lead Boston Graduation",
-      "summary": "Event documentation for MOIA's civic ownership and leadership development graduation.",
+      "summary": "I joined the 2022 Immigrants Lead Boston graduates and their families to photograph the ceremony.",
       "body": [
-        "The Mayor's Office for Immigrant Advancement held the Immigrants Lead Boston graduation for its 2022 cohort on February 17, 2022. The cohort brought together local immigrant residents who had completed a civic ownership and leadership development program focused on serving and leading within immigrant communities.",
-        "I photographed the graduation ceremony and worked with ILB staff around the export and delivery of the final images. The work centered on documenting a public milestone with enough care to preserve the formality of the ceremony and the warmth of the people in the room.",
-        "The resulting image set sits between civic record and community portrait: speakers, graduates, families, and staff sharing a room built around leadership, belonging, and local impact."
+        "On February 17, 2022, I joined the Mayor’s Office for Immigrant Advancement for the Immigrants Lead Boston graduation. The graduates were Boston residents who had spent time together learning how to take part in city government and lead in their own immigrant communities.",
+        "I photographed the ceremony and worked with the program staff to get the finished pictures back to them. I wanted the graduates to have photographs of the people who shared the day with them, along with a record of the ceremony itself.",
+        "The photographs move between the podium and the people stepping away from it. In photograph 02 / 2022, a graduate smiles with his folder in hand while the speakers are still at the podium behind him."
       ],
       "facts": [
         {
@@ -441,7 +436,7 @@ window.PROJECTS = [
     "meta": "Community Event",
     "year": "2025",
     "role": "Event photography, room-reading, image sequencing",
-    "description": "Photographed eighth graders receiving hair touch-ups from Madison Park Vocational Technical High School students before graduation.",
+    "description": "I photographed Madison Park students giving eighth graders hair touch-ups as they got ready for graduation.",
     "tags": [
       "event documentation",
       "community",
@@ -547,11 +542,11 @@ window.PROJECTS = [
     "wash": "#896f62",
     "caseStudy": {
       "title": "Glow Up for Graduation",
-      "summary": "Event documentation of a graduation-prep room built around care, confidence, and community skill-sharing.",
+      "summary": "Before graduation, eighth graders sat for hair touch-ups with students from Madison Park.",
       "body": [
-        "Glow Up for Graduation centered eighth graders preparing for graduation with hair touch-ups from Madison Park Vocational Technical High School students. The room had the feel of a working salon and a small ceremony at once: practical care, peer attention, and the quiet anticipation before a milestone.",
-        "My role was to photograph the event while reading the room carefully, moving between process details, portraits, and the moments where students settled into being seen. What mattered was the exchange of care that made the day feel held.",
-        "The final sequence emphasizes hands, mirrors, expressions, and the small gestures that turn a school event into a memory."
+        "At Glow Up for Graduation, students from Madison Park Vocational Technical High School brought their salon skills to a group of graduating eighth graders. I came to photograph the time they spent together before graduation, with one student doing the styling and another sitting for a touch-up.",
+        "I moved between the students doing the hair and the people in their chairs. Sometimes the picture I wanted was a close look at someone’s hands. Other times it was a portrait, with just enough of the room to see who else was there.",
+        "I kept the handwritten notes on the mirror in the series (photograph 04 / 2025). They say something about the room that I couldn’t get in a portrait."
       ],
       "facts": [
         {
