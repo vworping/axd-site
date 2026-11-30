@@ -1,9 +1,30 @@
 (() => {
   'use strict';
+  const chapter = document.getElementById('about');
+  if (chapter && 'ResizeObserver' in window) {
+    const landscapePhone = matchMedia('(orientation: landscape) and (max-height: 600px) and (max-width: 1100px)');
+    const copy = chapter.querySelector('.connect-copy');
+    const footer = chapter.querySelector('.connect-footer');
+    // Measure the regular rows with the loaded fonts and the chapter's actual
+    // content height. The compact layout keeps that content box the same size.
+    window.addEventListener('load', async () => {
+      await document.fonts.ready;
+      let frame;
+      const observer = new ResizeObserver(([entry]) => {
+        cancelAnimationFrame(frame);
+        chapter.removeAttribute('data-compact');
+        if (!landscapePhone.matches) return;
+        const available = entry.contentRect.height;
+        frame = requestAnimationFrame(() => {
+          if (copy.offsetHeight + footer.offsetHeight > available) chapter.setAttribute('data-compact', '');
+        });
+      });
+      observer.observe(chapter);
+    }, { once: true });
+  }
   const photos = window.ABOUT_PORTRAITS || [];
   let image = document.getElementById('about-portrait');
   if (!image || photos.length < 2) return;
-  const chapter = document.getElementById('about');
   const card = image.closest('.portrait-card');
   const stage = image.parentElement;
   const palette = document.getElementById('portrait-palette');

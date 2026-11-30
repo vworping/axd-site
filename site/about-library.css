@@ -32,6 +32,36 @@
   .portrait-tabs .tab-symbol { transform: rotate(-90deg); }
 }
 
+/* CV and research sit across the top. Art and kitchen share the right
+   edge above the lower corner mark. */
+.connect-section[data-compact] .portrait-tabs {
+  --top-tab-width: clamp(24px, 22cqh, 38px);
+  top: 2px;
+  bottom: 24px;
+  left: calc(100% - 4px);
+  width: calc(var(--tab-extension) + 4px);
+  display: grid;
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  justify-content: stretch;
+  transform: none;
+}
+.connect-section[data-compact] .portrait-tabs .baking-tab {
+  min-height: 0;
+  margin: 0;
+  padding: 0 0 0 4px;
+  transform: none;
+}
+.connect-section[data-compact] .portrait-tabs .tab-symbol { font-size: .875rem; line-height: 1; transform: none; }
+.connect-section[data-compact] .portrait-tabs .baking-tab:nth-child(n + 3)::before { border-radius: 0 5px 5px 0; }
+.connect-section[data-compact] .portrait-tabs :is(.about-cv-tab, .about-research-tab) {
+  position: absolute;
+  inset: auto 100% calc(100% - 4px) auto;
+  width: var(--top-tab-width);
+  height: calc(var(--tab-rise) + 6px);
+  padding: 0 0 5px;
+}
+.connect-section[data-compact] .portrait-tabs .about-cv-tab { right: calc(100% + var(--top-tab-width)); }
 
 .about-library { --library-gutter: var(--about-window-gutter); position: fixed; width: var(--about-window-width); height: var(--about-window-height); max-width: none; max-height: var(--about-window-height); margin: auto; padding: 0; border: 1px solid #74665b; overflow: hidden; background: #302c29; color: #f0e8dc; color-scheme: dark; box-shadow: 0 24px 100px #0b111880; }
 .about-library[open] { display: flex; flex-direction: column; }

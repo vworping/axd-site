@@ -991,6 +991,37 @@ html[data-input="pointer"] :focus { outline: none !important; }
  .connect-footer { grid-column: 2; grid-row: 2; flex-wrap: wrap-reverse; gap: 0 14px; margin: 0; }
  .connect-footer > span { line-height: var(--credit-line); padding-block: var(--credit-bottom-inset); }
  .connect-footer .motion-controls button { min-height: var(--footer-control-height); }
+
+ /* The footer and the portrait corner move together when the toolbar takes space. */
+ .horizontal-layout .connect-section[data-compact] { --footer-lift: 5px; --footer-control-height: clamp(24px, 20cqh, 32px); grid-template-rows: minmax(0, 1fr) auto; }
+ .connect-section[data-compact] .connect-footer { grid-column: 1 / -1; justify-self: end; margin-bottom: var(--footer-lift); }
+ .connect-section[data-compact] .motion-controls button { padding-block: 0; }
+ .connect-section[data-compact] .portrait-card { --tab-rise: 23px; --tab-extension: 34px; padding-top: calc(10px + var(--tab-rise)); margin-bottom: calc(var(--credit-bottom-inset) + var(--footer-lift)); }
+ .connect-section[data-compact] .portrait-frame {
+  --portrait-inset: 5px;
+  --portrait-image-height: clamp(48px, calc(100cqh - var(--tab-rise) - 22px - 2 * (var(--portrait-inset) + 1px) - var(--credit-bottom-inset) - var(--footer-lift)), 276px);
+ }
+ .connect-section[data-compact] .portrait-controls { grid-template-rows: auto minmax(0, 1fr) auto; gap: 2px; }
+ .connect-section[data-compact] .portrait-controls button { height: min(28px, 15cqh); }
+ .connect-section[data-compact] .connect-copy {
+  display: grid;
+  grid-template-columns: clamp(120px, 31%, 178px) minmax(0, 1fr);
+  grid-template-areas: 'greeting bio' 'more bio' 'hello bio' 'socials bio';
+  align-self: end;
+  align-items: center;
+  column-gap: clamp(14px, 3vw, 28px);
+  max-height: 100%;
+  min-height: 0;
+  overflow-y: auto;
+ }
+ .connect-section[data-compact] #about-title { grid-area: greeting; align-self: start; font-size: clamp(1.125rem, 3vw, 1.6rem); flex-wrap: nowrap; }
+ .connect-section[data-compact] .background-button { grid-area: more; margin: 0; min-height: clamp(22px, 18cqh, 34px); padding-block: 0; gap: 4px; }
+ .connect-section[data-compact] .background-button > span { font-size: 1.125rem; }
+ .connect-section[data-compact] .connect-copy > p { grid-area: bio; align-self: start; margin: 0; font-size: .9375rem; line-height: 1.5; }
+ .connect-section[data-compact] .connect-contact { display: contents; }
+ .connect-section[data-compact] .connect-hello { grid-area: hello; min-height: clamp(22px, 19cqh, 34px); justify-content: flex-start; gap: 5px; font-size: clamp(1rem, 2.65vw, 1.5rem); }
+ .connect-section[data-compact] .connect-socials { grid-area: socials; justify-self: start; margin: 2px 0 0; }
+ .connect-section[data-compact] .connect-socials a { width: clamp(27px, 20cqh, 36px); height: clamp(24px, 20cqh, 36px); }
 }
 
 /* Leave room for the footer when a landscape browser toolbar is open. */
