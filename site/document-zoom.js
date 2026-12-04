@@ -1,7 +1,7 @@
 (() => {
   'use strict';
   window.AXDDocumentZoom = ({ viewport, canvas, onZoom, enabled = () => true, maxZoom = () => 4 }) => {
-    let scale = 1, touch, gesture, drag;
+    let scale = 1, touch, gesture, drag, zoomedOnFirstClick = false;
     const point = (x, y) => {
       const rect = canvas.getBoundingClientRect();
       return { x: (x - rect.left) / Math.max(1, rect.width), y: (y - rect.top) / Math.max(1, rect.height) };
@@ -28,10 +28,22 @@
       const pixels = event.deltaY * (event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? viewport.clientHeight : 1);
       zoom(scale * Math.exp(-pixels * .008), event.clientX, event.clientY);
     }, { passive: false });
+    const plainClick = event => enabled() && event.button === 0 &&
+      !event.ctrlKey && !event.metaKey && !event.altKey && !event.shiftKey &&
+      !event.target?.closest?.('a');
+    viewport.addEventListener('click', event => {
+      if (event.detail !== 1) return;
+      zoomedOnFirstClick = false;
+      if (!plainClick(event) || scale > 1.01 || !event.target?.closest?.('.library-page img')) return;
+      zoomedOnFirstClick = true;
+      zoom(2, event.clientX, event.clientY);
+    });
     viewport.addEventListener('dblclick', event => {
-      if (!enabled() || event.button !== 0) return;
+      if (!plainClick(event)) return;
       event.preventDefault();
-      zoom(scale > 1.01 ? 1 : 2, event.clientX, event.clientY);
+      // A double click that started at fit already zoomed on its first click.
+      if (!zoomedOnFirstClick) zoom(scale > 1.01 ? 1 : 2, event.clientX, event.clientY);
+      zoomedOnFirstClick = false;
     });
     viewport.addEventListener('keydown', event => {
       if (!enabled() || event.ctrlKey || event.metaKey || event.altKey) return;
@@ -94,7 +106,7 @@
       get scale() { return scale; },
       set: zoom,
       reset() {
-        scale = 1; touch = null; gesture = null; endDrag();
+        scale = 1; touch = null; gesture = null; zoomedOnFirstClick = false; endDrag();
         viewport.dataset.zoomed = 'false';
         onZoom(1);
       },
