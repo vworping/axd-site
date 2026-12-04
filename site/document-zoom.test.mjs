@@ -54,3 +54,45 @@ test('keyboard zoom is bounded, zero resets, and ordinary reading keys are untou
   assert.equal(page.emit('keydown', { key: 'ArrowDown' }).prevented, undefined);
   assert.equal(page.emit('keydown', { key: '+', metaKey: true }).prevented, undefined);
 });
+
+const target = (...selectors) => ({ closest: selector => selectors.includes(selector) ? {} : null });
+test('a single click on a fitted page zooms in around that point', () => {
+  const page = reader();
+  const anchor = { x: (200 - 12) / 376, y: (250 - 12) / 1200 };
+  page.emit('click', { detail: 1, target: target('.library-page img') });
+  assert.equal(page.controller.scale, 2);
+  assert.equal(page.viewport.dataset.zoomed, 'true');
+  assert.ok(Math.abs(12 - page.viewport.scrollLeft + anchor.x * 376 * 2 - 200) < .001);
+  assert.ok(Math.abs(12 - page.viewport.scrollTop + anchor.y * 1200 * 2 - 250) < .001);
+});
+
+test('page links, gutters, and modified clicks do not trigger single-click zoom', () => {
+  const page = reader();
+  const link = target('a');
+  for (const extra of [
+    { target: link },
+    { target: target() },
+    { target: target('.library-page img'), metaKey: true },
+    { target: target('.library-page img'), button: 1 },
+  ]) {
+    assert.equal(page.emit('click', { detail: 1, ...extra }).prevented, undefined);
+    assert.equal(page.controller.scale, 1);
+  }
+  assert.equal(page.emit('dblclick', { target: link }).prevented, undefined);
+  assert.equal(page.controller.scale, 1);
+});
+
+test('double click from fit does not cancel its own zoom, and double click from zoom resets', () => {
+  const page = reader(), image = target('.library-page img');
+  const doubleClick = () => {
+    page.emit('click', { detail: 1, target: image });
+    page.emit('click', { detail: 2, target: image });
+    page.emit('dblclick', { detail: 2, target: image });
+  };
+  doubleClick();
+  assert.equal(page.controller.scale, 2);
+  page.emit('click', { detail: 1, target: image });
+  assert.equal(page.controller.scale, 2);
+  doubleClick();
+  assert.equal(page.controller.scale, 1);
+});
