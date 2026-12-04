@@ -84,29 +84,46 @@
   function scheduleCount() {
     if (!countFrame) countFrame = requestAnimationFrame(countPages);
   }
-  // The shell never changes size between the shelf, poster, paper, and CV.
-  // Only the document scales inside it; a single poster starts fully in view.
-  function layout(scale = zoom.scale) {
-    if (!selected || reader.hidden || !dialog.open) return;
+  function paperSize() {
     const style = getComputedStyle(viewport);
-    const width = Math.max(1, viewport.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight));
-    const height = Math.max(1, viewport.clientHeight - parseFloat(style.paddingTop) - parseFloat(style.paddingBottom));
+    const paddingX = parseFloat(style.paddingLeft) + parseFloat(style.paddingRight);
+    const paddingY = parseFloat(style.paddingTop) + parseFloat(style.paddingBottom);
+    const width = Math.max(1, viewport.clientWidth - paddingX);
+    const height = Math.max(1, viewport.clientHeight - paddingY);
+    // Base the percent on a shared width, not on the PDF's aspect ratio,
+    // toolbar height, or scrollbar. Fit remains specific to the document.
+    const available = Math.max(1, viewport.offsetWidth - paddingX);
+    const reference = Math.min(available, Math.max(520, available * .55));
     const ratio = selected.pages[0].width / selected.pages[0].height;
+    return { height, reference, ratio, fittedWidth: Math.min(width, height * ratio) };
+  }
+  const fitScale = () => {
+    if (!selected?.pages?.length) return 1;
+    const { fittedWidth, reference } = paperSize();
+    return fittedWidth / reference;
+  };
+  const maximumScale = () => selected?.pages.length === 1 ? 6 : 4;
+  function layout(scale) {
+    if (!selected || reader.hidden || !dialog.open) return;
+    const { height, ratio, reference, fittedWidth } = paperSize();
+    const level = scale ?? zoom.scale;
+    const fitted = zoom.fitted;
+    const paperWidth = fitted ? fittedWidth : reference * level;
     const single = selected.pages.length === 1;
-    const base = Math.min(width, height * ratio);
-    canvas.style.width = `${base * scale}px`;
-    canvas.style.marginTop = `${single ? Math.max(0, (height - base * scale / ratio) / 2) : 0}px`;
-    canvas.style.setProperty('--document-zoom', scale);
-    fit.querySelector('span').textContent = `${Math.round(scale * 100)}%`;
+    canvas.style.width = `${paperWidth}px`;
+    canvas.style.marginTop = `${single ? Math.max(0, (height - paperWidth / ratio) / 2) : 0}px`;
+    canvas.style.setProperty('--document-zoom', paperWidth / fittedWidth);
+    fit.querySelector('span').textContent = fitted ? 'Fit' : `${Math.round(level * 100)}%`;
+    viewport.dataset.zoomed = String(!fitted);
     const focused = document.activeElement;
-    zoomOut.disabled = scale <= 1;
-    zoomIn.disabled = scale >= (single ? 6 : 4);
+    zoomOut.disabled = fitted;
+    zoomIn.disabled = level >= maximumScale();
     if ((focused === zoomOut || focused === zoomIn) && focused.disabled) fit.focus({ preventScroll: true });
     scheduleCount();
   }
   const zoom = window.AXDDocumentZoom({ viewport, canvas, onZoom: layout,
     enabled: () => dialog.open && !!selected && !reader.hidden,
-    maxZoom: () => selected?.pages.length === 1 ? 6 : 4,
+    minZoom: fitScale, maxZoom: maximumScale,
   });
   async function shutter(opening) {
     if (!moving()) return;
@@ -294,7 +311,7 @@
   });
   zoomIn.addEventListener('click', () => zoom.set(zoom.scale * 1.25));
   zoomOut.addEventListener('click', () => zoom.set(zoom.scale / 1.25));
-  fit.addEventListener('click', () => zoom.set(1));
+  fit.addEventListener('click', () => zoom.set(fitScale()));
   viewport.addEventListener('scroll', scheduleCount, { passive: true });
   const resized = () => {
     cancelAnimationFrame(resizeFrame);

@@ -4,8 +4,8 @@ import { readFile } from 'node:fs/promises';
 import { runInNewContext } from 'node:vm';
 
 const source = await readFile(new URL('./document-zoom.js', import.meta.url), 'utf8');
-function reader() {
-  let scale = 1;
+function reader(minZoom = () => 1) {
+  let scale = minZoom();
   const handlers = new Map(), window = {};
   const viewport = { dataset: {}, clientWidth: 400, clientHeight: 500, scrollLeft: 0, scrollTop: 0,
     addEventListener: (name, fn) => handlers.set(name, fn), focus() {}, setPointerCapture() {},
@@ -13,7 +13,7 @@ function reader() {
   };
   const canvas = { getBoundingClientRect: () => ({ left: 12 - viewport.scrollLeft, top: 12 - viewport.scrollTop, width: 376 * scale, height: 1200 * scale }) };
   runInNewContext(source, { window });
-  const controller = window.AXDDocumentZoom({ viewport, canvas, onZoom: value => { scale = value; } });
+  const controller = window.AXDDocumentZoom({ viewport, canvas, minZoom, onZoom: value => { scale = value; } });
   return { viewport, controller, emit(name, extra = {}) {
     const event = { clientX: 200, clientY: 250, deltaMode: 0, button: 0, preventDefault() { this.prevented = true; }, stopPropagation() {}, ...extra };
     handlers.get(name)(event); return event;
@@ -106,4 +106,34 @@ test('double click from fit does not cancel its own zoom, and double click from 
   assert.equal(page.controller.scale, 2);
   doubleClick();
   assert.equal(page.controller.scale, 1);
+});
+
+
+test('different fit levels share the same explicit 200% and reset to their own fit', () => {
+  for (const minimum of [.84, 1.12, 1.75]) {
+    const page = reader(() => minimum);
+    const image = target('.library-page img');
+    assert.equal(page.controller.scale, minimum);
+    assert.equal(page.controller.fitted, true);
+    page.emit('click', { detail: 1, target: image });
+    assert.equal(page.controller.scale, 2);
+    assert.equal(page.controller.fitted, false);
+    page.emit('keydown', { key: '0' });
+    assert.equal(page.controller.scale, minimum);
+    assert.equal(page.controller.fitted, true);
+    page.controller.set(minimum / 2);
+    assert.equal(page.controller.scale, minimum);
+  }
+});
+
+test('fit follows the available dimensions without changing explicit zoom percentages', () => {
+  let minimum = .9;
+  const page = reader(() => minimum);
+  minimum = 1.2;
+  assert.equal(page.controller.scale, 1.2);
+  page.controller.set(2);
+  minimum = 1.35;
+  assert.equal(page.controller.scale, 2);
+  page.controller.reset();
+  assert.equal(page.controller.scale, 1.35);
 });

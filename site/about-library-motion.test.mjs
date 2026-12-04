@@ -11,7 +11,7 @@ function library({ reduced = false } = {}) {
   class Element {
     constructor(tag = 'div') { this.tag = tag; }
     events = new Map(); children = []; dataset = {}; style = { setProperty() {} }; attributes = new Map();
-    hidden = false; open = false; clientWidth = 770; clientHeight = 510;
+    hidden = false; open = false; clientWidth = 770; offsetWidth = 770; clientHeight = 510;
     textContent = ''; scrollTop = 0; scrollLeft = 0;
     addEventListener(type, fn) { this.events.set(type, fn); }
     emit(type, values = {}) { return this.events.get(type)?.({ preventDefault() {}, stopPropagation() {}, ...values }); }
@@ -51,7 +51,7 @@ function library({ reduced = false } = {}) {
   const history = { pushState(_state, _title, value) { const url = new URL(value); location.href = url.href; location.search = url.search; }, replaceState(...args) { this.pushState(...args); } };
   const window = Object.assign(new Element(), {
     AXDDialogs: { open(el) { el.open = true; outerOpens++; }, close(el) { el.open = false; el.emit('close'); } },
-    AXDDocumentZoom: ({ onZoom }) => ({ scale: 1, reset() { onZoom(1); } }),
+    AXDDocumentZoom: ({ onZoom }) => ({ scale: 1, fitted: true, reset() { onZoom(1); } }),
     AXDSnapshot(el, opening) {
       let finish;
       const animation = { el, opening, finished: new Promise(resolve => { finish = resolve; }), finish: () => finish(), cancel: () => finish() };
