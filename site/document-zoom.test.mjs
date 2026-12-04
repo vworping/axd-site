@@ -56,14 +56,25 @@ test('keyboard zoom is bounded, zero resets, and ordinary reading keys are untou
 });
 
 const target = (...selectors) => ({ closest: selector => selectors.includes(selector) ? {} : null });
-test('a single click on a fitted page zooms in around that point', () => {
+test('off-center page click centers horizontally and preserves the vertical reading point', () => {
   const page = reader();
-  const anchor = { x: (200 - 12) / 376, y: (250 - 12) / 1200 };
-  page.emit('click', { detail: 1, target: target('.library-page img') });
+  const anchorY = (250 - 12) / 1200;
+  page.emit('click', { detail: 1, clientX: 85, target: target('.library-page img') });
   assert.equal(page.controller.scale, 2);
   assert.equal(page.viewport.dataset.zoomed, 'true');
-  assert.ok(Math.abs(12 - page.viewport.scrollLeft + anchor.x * 376 * 2 - 200) < .001);
-  assert.ok(Math.abs(12 - page.viewport.scrollTop + anchor.y * 1200 * 2 - 250) < .001);
+  assert.ok(Math.abs(12 - page.viewport.scrollLeft + .5 * 376 * 2 - 200) < .001);
+  assert.ok(Math.abs(12 - page.viewport.scrollTop + anchorY * 1200 * 2 - 250) < .001);
+});
+
+test('toolbar and keyboard zoom center the sheet even after a horizontal pan', () => {
+  const page = reader();
+  page.controller.set(2);
+  page.viewport.scrollLeft -= 120;
+  page.controller.set(3);
+  assert.equal(12 - page.viewport.scrollLeft + .5 * 376 * 3, 200);
+  page.viewport.scrollLeft += 80;
+  page.emit('keydown', { key: '+' });
+  assert.equal(12 - page.viewport.scrollLeft + .5 * 376 * 3.75, 200);
 });
 
 test('page links, gutters, and modified clicks do not trigger single-click zoom', () => {

@@ -15,12 +15,18 @@
       scale = Math.max(1, Math.min(maxZoom(), value));
       onZoom(scale);
       viewport.dataset.zoomed = String(scale > 1.01);
-      // Preserve the point under the pointer, including when centered pages
+      // Preserve the selected anchor, including when centered pages
       // become wider than the viewport. Page gaps scale with the document.
       const rect = canvas.getBoundingClientRect();
       viewport.scrollLeft += rect.left + anchor.x * rect.width - x;
       viewport.scrollTop += rect.top + anchor.y * rect.height - y;
     }
+    // Discrete zoom keeps equal space or clipping on either side. Keep the
+    // reading position vertically, without pulling the sheet toward the click.
+    const zoomCentered = (value, y = center().y) => {
+      const { x } = center();
+      zoom(value, x, y, { ...point(x, y), x: .5 });
+    };
     viewport.addEventListener('wheel', event => {
       if (!enabled() || (!event.ctrlKey && !event.metaKey)) return;
       event.preventDefault();
@@ -36,20 +42,20 @@
       zoomedOnFirstClick = false;
       if (!plainClick(event) || scale > 1.01 || !event.target?.closest?.('.library-page img')) return;
       zoomedOnFirstClick = true;
-      zoom(2, event.clientX, event.clientY);
+      zoomCentered(2, event.clientY);
     });
     viewport.addEventListener('dblclick', event => {
       if (!plainClick(event)) return;
       event.preventDefault();
       // A double click that started at fit already zoomed on its first click.
-      if (!zoomedOnFirstClick) zoom(scale > 1.01 ? 1 : 2, event.clientX, event.clientY);
+      if (!zoomedOnFirstClick) zoomCentered(scale > 1.01 ? 1 : 2, event.clientY);
       zoomedOnFirstClick = false;
     });
     viewport.addEventListener('keydown', event => {
       if (!enabled() || event.ctrlKey || event.metaKey || event.altKey) return;
       if (!['+', '=', '-', '0'].includes(event.key)) return;
       event.preventDefault();
-      zoom(event.key === '0' ? 1 : scale * (event.key === '-' ? 1 / 1.25 : 1.25));
+      zoomCentered(event.key === '0' ? 1 : scale * (event.key === '-' ? 1 / 1.25 : 1.25));
     });
     const fingers = touches => ({
       x: (touches[0].clientX + touches[1].clientX) / 2,
@@ -104,7 +110,7 @@
     viewport.addEventListener('lostpointercapture', endDrag);
     return {
       get scale() { return scale; },
-      set: zoom,
+      set: zoomCentered,
       reset() {
         scale = 1; touch = null; gesture = null; zoomedOnFirstClick = false; endDrag();
         viewport.dataset.zoomed = 'false';
