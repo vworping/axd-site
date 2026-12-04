@@ -2,6 +2,71 @@
   "version": 1,
   "entries": [
     {
+      "id": "75f6a2b2-220e-407c-a145-7787e0a3b81b",
+      "submissionId": "75f6a2b2-220e-407c-a145-7787e0a3b81b",
+      "title": "dark chocolate raspberry cheesecake with a brown butter biscoff crust",
+      "description": "brown butter biscoff crust\n1. line the bottom of a 9-inch springform pan with parchment and lightly grease the sides\n2. crush 250 g biscoff cookies into fine crumbs; brown 113 g unsalted butter until the milk solids are golden and smell nutty\n3. mix the crumbs with the browned butter, including the browned bits, and ¼ tsp fine salt\n4. press firmly into the pan, bake at 350°f for 8–10 minutes and cool; lower the oven to 325°f\n\nraspberry swirl\n1. simmer 8 oz raspberries, 2 tbsp granulated sugar and 1 tbsp lemon juice for 8–12 minutes, crushing the berries as they soften\n2. blend and strain out the seeds; return to the pan and simmer until the sauce falls from a spoon in a slow ribbon\n3. cool completely and reserve a handful of extra fresh raspberries for the top\n\nchocolate cheesecake filling\n1. gently melt 4 oz semisweet chocolate and let it cool until lukewarm\n2. whisk ⅔ cup granulated sugar, 2 tbsp unsweetened cocoa powder, 1 tbsp cornstarch and ¼ tsp fine salt\n3. beat 32 oz softened cream cheese on low until smooth; add the cocoa mixture, 8 oz sour cream, ½ cup heavy cream and 2 tsp vanilla\n4. stir a few spoonfuls of batter into the melted chocolate, then mix it back into the bowl\n5. add 4 eggs one at a time on low and stop mixing as soon as each disappears\n6. pour half the batter over the crust, dot with cooled raspberry sauce and swirl lightly; pour on the remaining batter and feather a little more sauce across the top\n\nbake & chill\n1. wrap the outside of the springform pan tightly in heavy-duty foil and sit it in a roasting pan\n2. pour hot water into the outer pan until it reaches halfway up the springform pan, below the top of the foil\n3. bake at 325°f; start checking at 65 minutes and expect 75–90 minutes, until the edges are set and the center wobbles gently as one piece\n4. turn off the oven and leave the door ajar for 45–60 minutes; remove the cake from the water bath, loosen the edges and let it cool before refrigerating overnight\n5. release the pan when cold and finish with fresh raspberries; wipe a warm knife between slices",
+      "kind": "baking",
+      "createdAt": "2026-12-04T14:44:59.125Z",
+      "media": [
+        {
+          "type": "video",
+          "src": "/assets/media/kitchen/75f6a2b2-220e-407c-a145-7787e0a3b81b-2.mp4",
+          "width": 826,
+          "height": 826,
+          "alt": "chocolate raspberry cheesecake with fresh raspberries and a brown butter biscoff crust"
+        },
+        {
+          "type": "image",
+          "src": "/assets/media/kitchen/75f6a2b2-220e-407c-a145-7787e0a3b81b-1.webp",
+          "width": 1128,
+          "height": 1128,
+          "alt": "chocolate raspberry cheesecake with fresh raspberries and a brown butter biscoff crust"
+        }
+      ]
+    },
+    {
+      "id": "b64da649-a647-4760-8cb2-aa56a053ed8c",
+      "submissionId": "b64da649-a647-4760-8cb2-aa56a053ed8c",
+      "title": "korean honey-garlic fried chicken",
+      "description": "buttermilk marinade\n1. cut 4½ lb boneless, skinless chicken thighs into 1½–2-inch pieces\n2. whisk 2½ cups buttermilk, 5 tbsp plain vodka, 2 tbsp low-sodium soy sauce, 2 tsp kosher salt, 1 tbsp each garlic and onion powder, and 1 tsp each ground ginger, black pepper and paprika\n3. add the chicken, cover and refrigerate for 60–120 minutes\n\nhoney-garlic glaze\n1. melt 2 tbsp unsalted butter over medium-low heat and stir in 10–12 minced garlic cloves for about 1 minute without browning\n2. add ½ cup honey, ¼ cup low-sodium soy sauce, 2 tbsp brown sugar, 4 tsp apple cider vinegar, 1 tsp toasted sesame oil and ¼ cup water\n3. simmer gently for 3–5 minutes; for a thicker glaze, stir in 2 tsp potato starch mixed with 2 tbsp cold water, a little at a time, and remove from the heat once it coats the back of a spoon\n\npotato starch dredge & double fry\n1. whisk 2 cups all-purpose flour, 2 cups potato starch and 4 tsp baking powder; season with a little salt, black pepper, garlic powder and paprika\n2. drizzle 2 tsp vodka and a small splash of fresh buttermilk over the dredge and rub between your fingers to make small clumps; most of the mix should stay dry\n3. let excess marinade drip off the chicken; press each piece into the dredge, shake off loose flour and rest for 5–10 minutes\n4. heat neutral oil to 350°f in a dutch oven no more than half full; fry in small batches at 335–350°f for 4–6 minutes, until the thickest pieces reach at least 165°f\n5. drain uncovered on a wire rack for at least 5–10 minutes; skim loose crumbs out of the oil between batches and let the temperature recover\n6. raise the oil to 375°f and fry again at 365–375°f for 1–3 minutes, until the coating is deep golden and crisp\n7. toss lightly with the warm glaze just before serving; add toasted sesame seeds if you like",
+      "kind": "cooking",
+      "createdAt": "2026-12-04T14:44:59.156Z",
+      "media": [
+        {
+          "type": "image",
+          "src": "/assets/media/kitchen/b64da649-a647-4760-8cb2-aa56a053ed8c-1.webp",
+          "width": 1151,
+          "height": 1114,
+          "alt": "honey-garlic fried chicken thighs with a golden potato-starch crust"
+        }
+      ]
+    },
+    {
+      "id": "e8e18ddd-9ef9-40c5-9842-e144a2f626f9",
+      "submissionId": "e8e18ddd-9ef9-40c5-9842-e144a2f626f9",
+      "title": "brown butter cinnamon rolls with cream cheese frosting",
+      "description": "enriched dough\n1. combine 250 ml warm milk (100–110°f), 50 g granulated sugar and 7 g yeast; let sit for 5–10 minutes\n2. whisk in 2 medium eggs and 1 tsp vanilla; work in 480 g all-purpose flour mixed with 6 g fine salt\n3. once the dough comes together, work in 85 g softened unsalted butter a tablespoon at a time\n4. knead until soft, stretchy and a little tacky; if it keeps tearing, cover and rest briefly rather than adding more flour\n5. cover in a lightly greased bowl and let rise in a warm spot until roughly doubled, about 60–90 minutes\n\nbrown butter cinnamon filling\n1. brown 113 g unsalted butter; pour into a bowl with the browned bits, stir in ½ tsp vanilla and cool until spreadable\n2. mix 115 g light brown sugar, 35 g dark brown sugar, 16 g ground cinnamon and ¼ tsp fine salt\n3. roll the dough into an 18 × 14-inch rectangle; spread the brown butter over it and sprinkle on the cinnamon sugar, leaving a small border along one long edge\n4. roll up from the opposite long edge, pinch the seam and cut into 12 with a sharp knife or unflavored floss\n5. set in buttered baking pans with room to expand; cover and proof until visibly puffy, about 35–60 minutes\n\nbake & frost\n1. pour about 80 g lukewarm heavy cream around and between the rolls just before baking\n2. bake at 350°f for 25–30 minutes, until lightly golden and the center rolls reach about 190°f\n3. beat 113 g softened cream cheese with 28 g softened unsalted butter; mix in 80–100 g powdered sugar, 1 tsp vanilla and a pinch of salt\n4. add 15–30 g fresh heavy cream a little at a time until thick but spreadable\n5. cool the rolls for 10–15 minutes, then spread the frosting over them while still warm",
+      "kind": "baking",
+      "createdAt": "2026-12-04T14:44:59.028Z",
+      "media": [
+        {
+          "type": "video",
+          "src": "/assets/media/kitchen/e8e18ddd-9ef9-40c5-9842-e144a2f626f9-2.mp4",
+          "width": 1080,
+          "height": 1080,
+          "alt": "brown butter cinnamon rolls with swirls of cinnamon sugar and cream cheese frosting"
+        },
+        {
+          "type": "image",
+          "src": "/assets/media/kitchen/e8e18ddd-9ef9-40c5-9842-e144a2f626f9-1.webp",
+          "width": 1320,
+          "height": 1320,
+          "alt": "brown butter cinnamon rolls with swirls of cinnamon sugar and cream cheese frosting"
+        }
+      ]
+    },
+    {
       "id": "44591634-6459-4bbd-b748-e72616f520d7",
       "submissionId": "44591634-6459-4bbd-b748-e72616f520d7",
       "title": "apple pie",
