@@ -1,7 +1,9 @@
 (() => {
   'use strict';
-  window.AXDDocumentZoom = ({ viewport, canvas, onZoom, enabled = () => true, maxZoom = () => 4 }) => {
-    let scale = 1, touch, gesture, drag, zoomedOnFirstClick = false;
+  window.AXDDocumentZoom = ({ viewport, canvas, onZoom, enabled = () => true, minZoom = () => 1, maxZoom = () => 4 }) => {
+    let scale = null, touch, gesture, drag, zoomedOnFirstClick = false;
+    const currentScale = () => Math.max(minZoom(), scale ?? 0);
+    const isFitted = () => scale === null || scale <= minZoom();
     const point = (x, y) => {
       const rect = canvas.getBoundingClientRect();
       return { x: (x - rect.left) / Math.max(1, rect.width), y: (y - rect.top) / Math.max(1, rect.height) };
@@ -12,9 +14,11 @@
     };
     function zoom(value, x = center().x, y = center().y, anchor = point(x, y)) {
       if (!enabled()) return;
-      scale = Math.max(1, Math.min(maxZoom(), value));
-      onZoom(scale);
-      viewport.dataset.zoomed = String(scale > 1.01);
+      const minimum = minZoom();
+      const next = Math.max(minimum, Math.min(maxZoom(), value));
+      scale = next <= minimum ? null : next;
+      onZoom(next);
+      viewport.dataset.zoomed = String(!isFitted());
       // Preserve the selected anchor, including when centered pages
       // become wider than the viewport. Page gaps scale with the document.
       const rect = canvas.getBoundingClientRect();
@@ -32,7 +36,7 @@
       event.preventDefault();
       event.stopPropagation();
       const pixels = event.deltaY * (event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? viewport.clientHeight : 1);
-      zoom(scale * Math.exp(-pixels * .008), event.clientX, event.clientY);
+      zoom(currentScale() * Math.exp(-pixels * .008), event.clientX, event.clientY);
     }, { passive: false });
     const plainClick = event => enabled() && event.button === 0 &&
       !event.ctrlKey && !event.metaKey && !event.altKey && !event.shiftKey &&
@@ -40,7 +44,7 @@
     viewport.addEventListener('click', event => {
       if (event.detail !== 1) return;
       zoomedOnFirstClick = false;
-      if (!plainClick(event) || scale > 1.01 || !event.target?.closest?.('.library-page img')) return;
+      if (!plainClick(event) || !isFitted() || !event.target?.closest?.('.library-page img')) return;
       zoomedOnFirstClick = true;
       zoomCentered(2, event.clientY);
     });
@@ -48,14 +52,14 @@
       if (!plainClick(event)) return;
       event.preventDefault();
       // A double click that started at fit already zoomed on its first click.
-      if (!zoomedOnFirstClick) zoomCentered(scale > 1.01 ? 1 : 2, event.clientY);
+      if (!zoomedOnFirstClick) zoomCentered(isFitted() ? 2 : minZoom(), event.clientY);
       zoomedOnFirstClick = false;
     });
     viewport.addEventListener('keydown', event => {
       if (!enabled() || event.ctrlKey || event.metaKey || event.altKey) return;
       if (!['+', '=', '-', '0'].includes(event.key)) return;
       event.preventDefault();
-      zoomCentered(event.key === '0' ? 1 : scale * (event.key === '-' ? 1 / 1.25 : 1.25));
+      zoomCentered(event.key === '0' ? minZoom() : currentScale() * (event.key === '-' ? 1 / 1.25 : 1.25));
     });
     const fingers = touches => ({
       x: (touches[0].clientX + touches[1].clientX) / 2,
@@ -66,7 +70,7 @@
       if (!enabled() || event.touches.length !== 2) return;
       event.preventDefault();
       const middle = fingers(event.touches);
-      touch = { ...middle, scale, anchor: point(middle.x, middle.y) };
+      touch = { ...middle, scale: currentScale(), anchor: point(middle.x, middle.y) };
     }, { passive: false });
     viewport.addEventListener('touchmove', event => {
       if (!touch || event.touches.length !== 2) return;
@@ -81,7 +85,7 @@
     viewport.addEventListener('gesturestart', event => {
       if (!enabled()) return;
       event.preventDefault();
-      if (!touch) gesture = { scale, anchor: point(event.clientX ?? center().x, event.clientY ?? center().y) };
+      if (!touch) gesture = { scale: currentScale(), anchor: point(event.clientX ?? center().x, event.clientY ?? center().y) };
     }, { passive: false });
     viewport.addEventListener('gesturechange', event => {
       if (!gesture || touch) return;
@@ -93,7 +97,7 @@
       if (!enabled() || event.pointerType !== 'mouse' || event.button !== 0) return;
       if (event.target?.closest('a')) return;
       viewport.focus({ preventScroll: true });
-      if (scale <= 1.01) return;
+      if (isFitted()) return;
       event.preventDefault();
       drag = { id: event.pointerId, x: event.clientX, y: event.clientY, left: viewport.scrollLeft, top: viewport.scrollTop };
       viewport.setPointerCapture(event.pointerId);
@@ -109,12 +113,13 @@
     viewport.addEventListener('pointercancel', endDrag);
     viewport.addEventListener('lostpointercapture', endDrag);
     return {
-      get scale() { return scale; },
+      get scale() { return currentScale(); },
+      get fitted() { return isFitted(); },
       set: zoomCentered,
       reset() {
-        scale = 1; touch = null; gesture = null; zoomedOnFirstClick = false; endDrag();
+        scale = null; touch = null; gesture = null; zoomedOnFirstClick = false; endDrag();
         viewport.dataset.zoomed = 'false';
-        onZoom(1);
+        onZoom(currentScale());
       },
     };
   };
