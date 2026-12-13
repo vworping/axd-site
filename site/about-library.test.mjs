@@ -21,11 +21,16 @@ test('each document has its own complete readable page set', async () => {
   }
 });
 
-test('the complete source archive stays separate from the public download folder', async () => {
+test('the public reader includes only the images in its current catalogue', async () => {
+  const prefix = '/assets/images/about-documents/';
+  const images = await readdir(new URL('dist' + prefix, root), { recursive: true });
+  const published = images.filter(path => path.endsWith('.webp')).map(path => prefix + path);
+  const current = catalogue.documents.flatMap(doc => [doc.cover, ...doc.pages.map(page => page.src)]);
+  assert.deepEqual(published.sort(), current.sort());
+});
+
+test('source document paths stay outside the public download folder', async () => {
   for (const name of ['andre-weiss-cv.pdf', 'ps326-poster.pptx', 'ps326-poster.pdf', 'orthopedic-procedure-extraction.pdf']) {
-    const bytes = await readFile(new URL(`../documents/about/${name}`, root));
-    assert.ok(bytes.length > 10000);
-    assert.equal(bytes.toString('ascii', 0, name.endsWith('.pdf') ? 4 : 2), name.endsWith('.pdf') ? '%PDF' : 'PK');
     await assert.rejects(access(new URL(`dist/documents/about/${name}`, root)), { code: 'ENOENT' });
     await assert.rejects(access(new URL(`dist/assets/${name}`, root)), { code: 'ENOENT' });
   }

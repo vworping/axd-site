@@ -107,6 +107,8 @@ def main():
             manifest['documents'].append(previous[spec['id']])
             continue
         source = ARCHIVE / spec['file']
+        if not source.is_file():
+            source = ROOT / '.local-archive/portfolio-maintenance/documents/about' / spec['file']
         reader = PdfReader(source)
         target = OUTPUT / spec['id']
         target.mkdir(parents=True, exist_ok=True)

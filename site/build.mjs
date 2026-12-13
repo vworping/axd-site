@@ -1,21 +1,31 @@
 import { cp, lstat, mkdir, rm, readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { basename } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { composeChapters } from './compose-chapters.mjs';
 import { chapterRoutes, chapterMetadata } from './chapter-routes.mjs';
 const root = new URL('./', import.meta.url);
 const output = new URL('./dist/', root);
+const documentCatalogue = JSON.parse(await readFile(new URL('assets/data/about-documents.json', root), 'utf8'));
+const documentImages = fileURLToPath(new URL('assets/images/about-documents/', root));
+const currentPages = new Set(documentCatalogue.documents.flatMap(doc =>
+  [doc.cover, ...doc.pages.map(page => page.src)].map(src => fileURLToPath(new URL('.' + src, root)))
+));
 await rm(output, { recursive: true, force: true });
 await mkdir(output, { recursive: true });
 for (const file of ['index.html', 'constellation', 'pet-preview', 'favicon.ico', 'styles.css', 'layout.css', 'chapters.css', 'theme.css', 'baking.css', 'about-library.css', 'document-zoom.js', 'about-library.js', 'chapter-experience.js', 'cue-path.js', 'script.js', 'story-shelf.js', 'dialog-motion.js', 'logo-motion.js', 'photo-deck.js', 'about-portraits.js', 'kitchen-text.js', 'kitchen-video.js', 'baking.js', 'name-motion.js', 'section-navigation.js', 'image-downloads.js', 'assets']) {
   await cp(new URL(file, root), new URL(file, output), {
     recursive: true,
-    filter: async path => !basename(path).startsWith('.') && !(await lstat(path)).isSymbolicLink(),
+    filter: async path => {
+      if (basename(path).startsWith('.')) return false;
+      const entry = await lstat(path);
+      if (entry.isSymbolicLink()) return false;
+      return !path.startsWith(documentImages) || entry.isDirectory() || currentPages.has(path);
+    },
   });
 }
 // Only the listed documents are offered as downloads. Keep the source PPTX and
 // research manuscript in the project archive; never copy that folder wholesale.
-const documentCatalogue = JSON.parse(await readFile(new URL('assets/data/about-documents.json', output), 'utf8'));
 await mkdir(new URL('assets/documents/', output), { recursive: true });
 for (const [id, source, name] of [
   ['cv', 'andre-weiss-cv.pdf', 'Andre-Weiss-CV.pdf'],

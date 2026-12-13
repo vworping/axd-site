@@ -14,3 +14,22 @@ __pycache__/
 *.save
 
 site/.generated/
+
+# Local exports, scratch work and maintenance notes
+/output/
+/tmp/
+/docs/EDITING.md
+/docs/DEPLOYMENT.md
+/docs/CONSTELLATION.md
+/docs/PET-EXPERIENCE.md
+/site/kitchen-editor.*
+/site/kitchen-store*.mjs
+
+# Track only the source PDFs offered as portfolio downloads.
+/documents/about/**
+!/documents/about/andre-weiss-cv.pdf
+!/documents/about/abct-presentation.pdf
+!/documents/about/ps326-poster.pdf
+!/documents/about/graphic-design/
+!/documents/about/graphic-design/when-we-see-each-other/
+!/documents/about/graphic-design/when-we-see-each-other/posters.pdf

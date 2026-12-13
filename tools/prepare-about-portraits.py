@@ -1,6 +1,6 @@
 """Build About web copies and run the existing Perceptual Palette Drift extractor.
 
-Run with that project's Python environment; see docs/EDITING.md for the command.
+Run with the palette project's Python environment.
 Full-resolution originals stay in the ignored local archive, outside public assets.
 """
 import argparse
@@ -61,10 +61,10 @@ for name, source, alt, label in records:
     with Image.open(assets / f'{name}.webp') as web:
         width, height = web.size
     photos.append(dict(src='/' + path, width=width, height=height, alt=alt, label=label, palette=palette))
-    sources.append(dict(src=path, source=str(source.relative_to(ROOT)), source_sha256=source_hash,
+    sources.append(dict(src=path, source=source.name, source_sha256=source_hash,
                         width=width, height=height, processing='Existing derivatives retained.' if name == '_DSF0655' else
                         'EXIF orientation applied; converted to sRGB; uncropped WebP at 1200 and 640 pixels on the long edge; metadata removed.'))
-    provenance[path] = dict(source=str(source.relative_to(ROOT)), source_sha256=source_hash,
+    provenance[path] = dict(source=source.name, source_sha256=source_hash,
                            method='Perceptual Palette Drift: sample_lab_pixels + extract_palette; CIELAB MiniBatchKMeans, descending cluster weights, LAB centroids converted to sRGB.',
                            extractor='perceptual-palette-drift/src/extract_palettes.py',
                            extractor_sha256=hashlib.sha256(extractor_path.read_bytes()).hexdigest(),
@@ -75,10 +75,5 @@ for name, source, alt, label in records:
 for filename, changes in [('palette-provenance.json', provenance), ('image-sources.json', {'about': sources})]:
     path = ROOT / 'docs' / filename
     existing = json.loads(path.read_text())
-    # Retain the historical original path without pretending it is available.
-    if filename == 'image-sources.json' and isinstance(existing.get('about'), dict):
-        sources[0]['original_source_record'] = existing['about']['source']
-    elif filename == 'image-sources.json':
-        sources[0]['original_source_record'] = existing['about'][0].get('original_source_record', '')
     existing.update(changes)
     path.write_text(json.dumps(existing, indent=2) + '\n')
