@@ -10,7 +10,7 @@
 .portrait-tabs .about-research-tab { --tab-paper: #c1ced5; --tab-edge: #7d919e; }
 .portrait-tabs .about-design-tab { --tab-paper: #d6c6de; --tab-edge: #9d87a6; transform: rotate(-1deg); }
 .portrait-tabs .baking-tab + .baking-tab { margin-left: -3px; }
-.portrait-tabs .tab-symbol { font: 1.125rem/1 "Apple Symbols", "Segoe UI Symbol", sans-serif; font-variant-emoji: text; color: #171717; filter: grayscale(1) brightness(.25); }
+.portrait-tabs .tab-symbol { flex: none; width: 1.125rem; height: 1.125rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .portrait-tabs .baking-tab:is(:hover,:focus-visible) { z-index: 2; transform: translateY(-4px); }
 @container (max-width: 300px) {
   .portrait-tabs .tab-label { display: none; }
@@ -52,7 +52,7 @@
   padding: 0 0 0 4px;
   transform: none;
 }
-.connect-section[data-compact] .portrait-tabs .tab-symbol { font-size: .875rem; line-height: 1; transform: none; }
+.connect-section[data-compact] .portrait-tabs .tab-symbol { width: .875rem; height: .875rem; transform: none; }
 .connect-section[data-compact] .portrait-tabs .baking-tab:nth-child(n + 3)::before { border-radius: 0 5px 5px 0; }
 .connect-section[data-compact] .portrait-tabs :is(.about-cv-tab, .about-research-tab) {
   position: absolute;

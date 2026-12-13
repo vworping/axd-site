@@ -17,6 +17,13 @@ const routes = {
   '/pet-preview/index.html': 'pet-preview/index.html',
 };
 
+test('public assets exclude hidden files, hidden directories and symbolic links', async () => {
+  const entries = await readdir(new URL('./dist/', import.meta.url), { recursive: true, withFileTypes: true });
+  for (const entry of entries) {
+    assert.ok(!entry.name.startsWith('.') && !entry.isSymbolicLink(), `Unexpected public asset: ${entry.name}`);
+  }
+});
+
 test('public builds contain the kitchen display but no editor or write handler', async () => {
   const files = await readdir(new URL('./dist/', import.meta.url));
   for (const file of ['kitchen-editor.html', 'kitchen-editor.js', 'kitchen-store.mjs', 'preview.mjs']) assert.ok(!files.includes(file));

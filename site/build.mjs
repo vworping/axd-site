@@ -1,5 +1,6 @@
-import { cp, mkdir, rm, readFile, writeFile } from 'node:fs/promises';
+import { cp, lstat, mkdir, rm, readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
+import { basename } from 'node:path';
 import { composeChapters } from './compose-chapters.mjs';
 import { chapterRoutes, chapterMetadata } from './chapter-routes.mjs';
 const root = new URL('./', import.meta.url);
@@ -7,7 +8,10 @@ const output = new URL('./dist/', root);
 await rm(output, { recursive: true, force: true });
 await mkdir(output, { recursive: true });
 for (const file of ['index.html', 'constellation', 'pet-preview', 'favicon.ico', 'styles.css', 'layout.css', 'chapters.css', 'theme.css', 'baking.css', 'about-library.css', 'document-zoom.js', 'about-library.js', 'chapter-experience.js', 'cue-path.js', 'script.js', 'story-shelf.js', 'dialog-motion.js', 'logo-motion.js', 'photo-deck.js', 'about-portraits.js', 'kitchen-text.js', 'kitchen-video.js', 'baking.js', 'name-motion.js', 'section-navigation.js', 'image-downloads.js', 'assets']) {
-  await cp(new URL(file, root), new URL(file, output), { recursive: true, filter: path => !path.endsWith('/.DS_Store') });
+  await cp(new URL(file, root), new URL(file, output), {
+    recursive: true,
+    filter: async path => !basename(path).startsWith('.') && !(await lstat(path)).isSymbolicLink(),
+  });
 }
 // Only the listed documents are offered as downloads. Keep the source PPTX and
 // research manuscript in the project archive; never copy that folder wholesale.
