@@ -22,11 +22,25 @@ site/.generated/
 /site/kitchen-editor.*
 /site/kitchen-store*.mjs
 
-# Track only the source PDFs offered as portfolio downloads.
-/documents/about/**
-!/documents/about/andre-weiss-cv.pdf
-!/documents/about/abct-presentation.pdf
-!/documents/about/ps326-poster.pdf
-!/documents/about/graphic-design/
-!/documents/about/graphic-design/when-we-see-each-other/
-!/documents/about/graphic-design/when-we-see-each-other/posters.pdf
+# Decrypted working files
+/documents/
+/site/assets/images/
+/site/assets/media/
+/site/constellation/assets/images/
+/site/assets/data/
+/site/study-data/
+*.pdf
+*.pptx
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.avif
+*.gif
+*.svg
+*.ico
+*.mp4
+*.webm
+*.mp3
+*.wav
+/.portfolio-assets/*.tmp

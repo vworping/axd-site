@@ -4,6 +4,9 @@ import { basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { composeChapters } from './compose-chapters.mjs';
 import { chapterRoutes, chapterMetadata } from './chapter-routes.mjs';
+import { restorePortfolioAssets } from '../tools/portfolio-assets.mjs';
+
+restorePortfolioAssets();
 const root = new URL('./', import.meta.url);
 const output = new URL('./dist/', root);
 const documentCatalogue = JSON.parse(await readFile(new URL('assets/data/about-documents.json', root), 'utf8'));
