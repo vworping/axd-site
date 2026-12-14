@@ -1,26 +1,13 @@
 # Mind of AXD
 
-[Visit the portfolio](https://mindofaxd.com/)
+[Visit mindofaxd.com](https://mindofaxd.com/)
 
-Mind of AXD is Andre Weiss’s portfolio of photography, research, and design. It opens on a stack of prints and moves sideways through five chapters.
+When I look through my portraits, I tend to notice the dark tones first. What else was I coming back to without realizing it? I went back through six years of portraits, picked 25 from each year, and pulled five colors from every photograph. In Constellation, you can pick one of those colors and see which portraits turn up together. Two portraits taken years apart can end up beside each other. Picking a different color changes the company they keep.
 
-| Chapter | What you’ll find |
-| --- | --- |
-| [Photography](https://mindofaxd.com/) | A deck of photographs, each paired with its measured palette. |
-| [Constellation](https://mindofaxd.com/constellation) | Pick a color to find matching photographs, guess a print’s palette, or explore the relationships among 150 images. |
-| [PET](https://mindofaxd.com/PET) | A wearable prototype designed to start a conversation. Explore the enclosure, prototype photographs, and interactive OS preview. |
-| [Collaborations](https://mindofaxd.com/collaborations) | Photo stories from projects with Converse, the Institute of Contemporary Art, and the City of Boston. |
-| [About](https://mindofaxd.com/about) | Andre’s CV, research, art projects, and contact information. The Kitchen tab opens a collection of baking and cooking photographs, videos, and recipes. |
+The first thing you see on the homepage is a small stack of prints. Click the top photograph and the next one comes forward. The five colors underneath change with it. I wanted you to have a moment to look at the photograph for yourself before I got into how I chose those colors.
 
-## Run locally
+Some photographs need the story around them. In Collaborations, I wrote about following Abel Teclemariam as he worked on the East Coast All-Star jersey for Converse. PET grew out of a different part of taking portraits. When I meet someone, I often want to show them the photograph we’re already talking about. I built a small touchscreen I could hand them. You can try its Hello screen on the site.
 
-The site uses HTML, CSS, and JavaScript. With Node.js 23.11 or later, run these commands from the repository root.
+About is where I keep my research, art projects, and CV. The Kitchen tab beside my portrait is where I share what I’ve been baking and cooking lately. If you came for the photographs and stayed for the cheesecake, I’m glad you found it.
 
-```sh
-node site/build.mjs
-node site/preview.mjs
-```
-
-Open [the local portfolio](http://127.0.0.1:6767/). After building, run `node --test site/*.test.mjs` to check the site.
-
-Photography and site content © Andre Weiss. Font licenses accompany the font files.
+[Constellation](https://mindofaxd.com/constellation) · [PET](https://mindofaxd.com/PET) · [Collaborations](https://mindofaxd.com/collaborations) · [About](https://mindofaxd.com/about)

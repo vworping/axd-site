@@ -73,7 +73,7 @@ for name, source, alt, label in records:
     print(name, palette)
 (ROOT / 'site/assets/data/about-portraits.js').write_text('// Measured palettes; regenerate with tools/prepare-about-portraits.py.\nwindow.ABOUT_PORTRAITS = ' + json.dumps(photos, indent=2) + ';\n')
 for filename, changes in [('palette-provenance.json', provenance), ('image-sources.json', {'about': sources})]:
-    path = ROOT / 'docs' / filename
+    path = ROOT / '.local-archive/portfolio-maintenance/docs' / filename
     existing = json.loads(path.read_text())
     existing.update(changes)
     path.write_text(json.dumps(existing, indent=2) + '\n')

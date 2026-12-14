@@ -18,10 +18,7 @@ site/.generated/
 # Local exports, scratch work and maintenance notes
 /output/
 /tmp/
-/docs/EDITING.md
-/docs/DEPLOYMENT.md
-/docs/CONSTELLATION.md
-/docs/PET-EXPERIENCE.md
+/docs/
 /site/kitchen-editor.*
 /site/kitchen-store*.mjs
 

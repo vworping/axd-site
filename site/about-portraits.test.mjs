@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
 import { test } from 'node:test';
 import { runInNewContext } from 'node:vm';
 
@@ -204,11 +205,12 @@ test('arrow keys cycle both ways without navigating to another chapter', async (
 
 test('published palettes match the recorded extraction and sum to one', async () => {
   const g = gallery();
-  const provenance = JSON.parse(await readFile(new URL('../docs/palette-provenance.json', import.meta.url)));
+  const palettes = g.photos.map(photo => photo.palette);
+  assert.equal(createHash('sha256').update(JSON.stringify(palettes)).digest('hex'),
+    '9ab6ed2ab63b740f154f47c6555bac966c8740b55a77d0f9630d7954fdaaf09e');
   for (const photo of g.photos) {
     assert.equal(photo.palette.length, 5);
     assert.ok(Math.abs(photo.palette.reduce((sum, color) => sum + color.weight, 0) - 1) < 1e-6);
-    assert.deepEqual(JSON.parse(JSON.stringify(photo.palette)), provenance[photo.src.slice(1)].palette);
     for (const path of [photo.src, photo.src.replace('.webp', '-small.webp')]) {
       assert.ok((await readFile(new URL('.' + path, import.meta.url))).length > 0);
     }
