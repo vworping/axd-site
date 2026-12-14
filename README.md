@@ -1,8 +1,8 @@
-# Andre's Portfolio [Mind Palace]
+# Andre's Portfolio
 
 [Open the portfolio](https://mindofaxd.com/)
 
-I’m Andre. This is where I share my photography, design projects, and research, along with some of the work I’ve done around Boston. The site moves sideways through five chapters. Use the arrows at the bottom to visit them in order, or pick a chapter from the menu at the top.
+This is where I share my photography, design projects, and research, along with some of the work I’ve done around Boston. The site moves sideways through five chapters. Use the arrows at the bottom to visit them in order, or pick a chapter from the menu at the top.
 
 ## Photography
 
