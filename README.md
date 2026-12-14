@@ -1,4 +1,4 @@
-# Andre's Portfolio
+# my portfolio
 
 this is my haven of projects where i share my photography, design projects, and research, along with some of the work i’ve done around boston. the site moves sideways through five chapters. use the arrows at the bottom to visit them in order, or pick a chapter from the menu at the top.
 
