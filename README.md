@@ -1,13 +1,25 @@
-# Mind of AXD
+# Andre's Portfolio [Mind Palace]
 
-[Visit mindofaxd.com](https://mindofaxd.com/)
+[Open the portfolio](https://mindofaxd.com/)
 
-When I look through my portraits, I tend to notice the dark tones first. What else was I coming back to without realizing it? I went back through six years of portraits, picked 25 from each year, and pulled five colors from every photograph. In Constellation, you can pick one of those colors and see which portraits turn up together. Two portraits taken years apart can end up beside each other. Picking a different color changes the company they keep.
+I’m Andre. This is where I share my photography, design projects, and research, along with some of the work I’ve done around Boston. The site moves sideways through five chapters. Use the arrows at the bottom to visit them in order, or pick a chapter from the menu at the top.
 
-The first thing you see on the homepage is a small stack of prints. Click the top photograph and the next one comes forward. The five colors underneath change with it. I wanted you to have a moment to look at the photograph for yourself before I got into how I chose those colors.
+## Photography
 
-Some photographs need the story around them. In Collaborations, I wrote about following Abel Teclemariam as he worked on the East Coast All-Star jersey for Converse. PET grew out of a different part of taking portraits. When I meet someone, I often want to show them the photograph we’re already talking about. I built a small touchscreen I could hand them. You can try its Hello screen on the site.
+Start with the upside-down portrait on the homepage. Click or tap the top print to flip through the stack. Each print has a strip of five colors along its bottom edge, all taken from that photograph.
 
-About is where I keep my research, art projects, and CV. The Kitchen tab beside my portrait is where I share what I’ve been baking and cooking lately. If you came for the photographs and stayed for the cheesecake, I’m glad you found it.
+## [Constellation](https://mindofaxd.com/constellation)
 
-[Constellation](https://mindofaxd.com/constellation) · [PET](https://mindofaxd.com/PET) · [Collaborations](https://mindofaxd.com/collaborations) · [About](https://mindofaxd.com/about)
+Pick a color on the wheel to see which of my portraits match it. On the map, each dot represents one of 150 photographs. Open a dot to compare that photograph with the three closest palettes. Farther down, try guessing which palette belongs to a black-and-white portrait. Pick the right one and watch its colors come back.
+
+## [PET](https://mindofaxd.com/PET)
+
+PET is a touchscreen badge I built so I could show someone my work while we’re talking. You can use the on-screen version yourself. Tap **Try Hello** to walk through a sample introduction, from scanning a QR code to a simulated card tap. Scroll down to see the printed case and try the same photo in color and grayscale.
+
+## [Collaborations](https://mindofaxd.com/collaborations)
+
+Choose a project, then click its stack of prints to open the gallery. In the Converse project, you can follow along as Abel Teclemariam designs the East Coast All-Star jersey. In the ICA and City of Boston project, you can look through headshots I took at a career event for young people. Use the thumbnails to move between shots or click a photograph to see it larger.
+
+## [About](https://mindofaxd.com/about)
+
+The tabs beside my portrait open my CV, research, art projects, and Kitchen. You can zoom in to read a research poster, scroll through a comic, or watch a clip of something I’ve been cooking. If you want to get in touch, **Say Hello** opens an email draft.
