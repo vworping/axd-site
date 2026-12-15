@@ -891,6 +891,28 @@ html[data-input="pointer"] :focus { outline: none !important; }
 .connect-socials a { display: grid; place-items: center; flex: none; width: 44px; height: 44px; border: 1px solid #27313f60; color: var(--ink); transition: background .2s, border-color .2s; }
 .connect-socials a:hover { background: #27313f0d; border-color: currentColor; }
 .connect-socials svg { width: 23px; height: 23px; }
+/* Equal outer tracks keep the copy on the page centerline as the portrait resizes. */
+@media (min-width: 3440px) and (min-aspect-ratio: 21/9) and (min-height: 601px) {
+ .connect-layout {
+  grid-template-columns: minmax(0, 1fr) min(50%, 120dvh, 105rem) minmax(0, 1fr);
+  column-gap: clamp(36px, 2.5vw, 7rem);
+  padding-inline-end: var(--about-optical-inset, 3px);
+ }
+ .connect-copy {
+  text-align: left;
+  font-size: clamp(1rem, min(1.16vw, 2.5dvh), 2.25rem);
+ }
+ .connect-hello { justify-content: flex-start; }
+ .connect-copy h2, .connect-hello { font-size: 4.5em; }
+ .connect-copy > p { margin-top: .7em; font-size: 1.25em; text-wrap: balance; }
+ .background-button { width: min(100%, 14em); gap: .8em; margin-top: 1em; padding-block: .5em; font-size: 1.125em; }
+ .background-button > span { font-size: 1.35em; }
+ .connect-contact { margin-top: 1.125em; }
+ .connect-hello { gap: .2em; }
+ .connect-socials { gap: .75em; margin-top: 1em; }
+ .connect-socials a { width: 2.75em; height: 2.75em; }
+ .connect-socials svg { width: 52%; height: 52%; }
+}
 .connect-footer {
  position: relative;
  top: 0;
